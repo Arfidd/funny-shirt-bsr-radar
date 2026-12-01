@@ -1,55 +1,203 @@
 {
-  "last_updated": "2026-11-30T20:40:22Z",
-  "run_started": "2026-11-30T20:34:24Z",
+  "last_updated": "2026-12-01T12:47:55Z",
+  "run_started": "2026-12-01T12:32:23Z",
   "source_url": "https://www.amazon.com/s?k=funny+shirt&rh=p_6%3AATVPDKIKX0DER&s=date-desc-rank&dc",
-  "count": 289,
+  "count": 333,
   "stats": {
     "search_results": 144,
-    "new_listings": 28,
-    "checked": 28,
-    "with_bsr": 12,
-    "no_bsr": 16,
+    "new_listings": 95,
+    "checked": 95,
+    "with_bsr": 58,
+    "no_bsr": 37,
     "blocked": true,
-    "watching": 96
+    "watching": 104
   },
   "shirts": [
     {
-      "asin": "B0HQP8TJC4",
-      "first_seen": "2026-11-17T05:23:26Z",
-      "title": "Not the Worst Employee Coworker Xmas Office Ugly Sweater Long Sleeve T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71nMPbzFHEL._AC_UL320_.jpg",
-      "price": "$23.99",
-      "price_value": 23.99,
-      "url": "https://www.amazon.com/dp/B0HQP8TJC4",
-      "search_position": 106,
+      "asin": "B0HSRZTY1R",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Deer Hunting Trail Cam Funny Hunter Christmas Dad Men T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71MwE18h1OL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HSRZTY1R",
+      "search_position": 65,
       "sponsored": false,
-      "brand": "Not The Worst Employee Christmas Office Sweater",
-      "bsr": 260044,
+      "brand": "Funny Hunting Deer Hunting Christmas Gift.",
+      "bsr": 86739,
       "bsr_category": "Clothing, Shoes & Jewelry",
       "sub_ranks": [
         {
-          "rank": 3501,
-          "category": "Women's Novelty T-Shirts"
+          "rank": 935,
+          "category": "Men's T-Shirts"
         },
         {
-          "rank": 4794,
-          "category": "Men's Novelty T-Shirts"
+          "rank": 5892,
+          "category": "Boys' Fashion"
+        },
+        {
+          "rank": 7072,
+          "category": "Girls' Fashion"
         }
       ],
-      "date_first_available": "2026-11-06",
-      "date_first_available_raw": "November 6, 2026",
-      "last_checked": "2026-11-30T04:47:30Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:47:30Z",
-      "bsr_first_seen": "2026-11-17T05:24:17Z",
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:40:55Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:40:55Z",
+      "bsr_first_seen": "2026-12-01T12:40:55Z",
       "bsr_history": [
         {
-          "t": "2026-11-17T05:24:17Z",
-          "bsr": 1024712
+          "t": "2026-12-01T12:40:55Z",
+          "bsr": 86739
+        }
+      ]
+    },
+    {
+      "asin": "B0HT2JPRJQ",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Off to Cause A Kerfuffle Funny Viking Warrior Retro T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71QJXBRtJmL._AC_UL320_.jpg",
+      "price": "$24.95",
+      "price_value": 24.95,
+      "url": "https://www.amazon.com/dp/B0HT2JPRJQ",
+      "search_position": 17,
+      "sponsored": false,
+      "brand": "Off To Cause A Kerfuffle Funny Viking Warrior Tee",
+      "bsr": 131271,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 3733,
+          "category": "Women's T-Shirts"
         },
         {
-          "t": "2026-11-30T04:47:30Z",
-          "bsr": 260044
+          "rank": 10774,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 30536,
+          "category": "Men's Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-27",
+      "date_first_available_raw": "November 27, 2026",
+      "last_checked": "2026-12-01T12:34:40Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:34:40Z",
+      "bsr_first_seen": "2026-12-01T12:34:40Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:34:40Z",
+          "bsr": 131271
+        }
+      ]
+    },
+    {
+      "asin": "B0HSVPK2XF",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Jason Gator Howling At The Moon Crocodile Meme Christmas T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/717Zm35cz5L._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HSVPK2XF",
+      "search_position": 40,
+      "sponsored": false,
+      "brand": "Funny Christmas Alligator Howling To The Moon",
+      "bsr": 181922,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 2153,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 5160,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:37:38Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:37:38Z",
+      "bsr_first_seen": "2026-12-01T12:37:38Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:37:38Z",
+          "bsr": 181922
+        }
+      ]
+    },
+    {
+      "asin": "B0HSPF8GQN",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Santa is a Republican Funny Christmas T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71Pjehz-dfL._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HSPF8GQN",
+      "search_position": 78,
+      "sponsored": false,
+      "brand": "Merry Christmas Santa Humor",
+      "bsr": 258298,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 3244,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 7352,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-23",
+      "date_first_available_raw": "November 23, 2026",
+      "last_checked": "2026-12-01T12:42:48Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:42:48Z",
+      "bsr_first_seen": "2026-12-01T12:42:48Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:42:48Z",
+          "bsr": 258298
+        }
+      ]
+    },
+    {
+      "asin": "B0HSL4Z7SW",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Awesome Like My Son's Girlfriend Funny Dad Saying T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71b6mfVGXwL._AC_UL320_.jpg",
+      "price": "$15.99",
+      "price_value": 15.99,
+      "url": "https://www.amazon.com/dp/B0HSL4Z7SW",
+      "search_position": 91,
+      "sponsored": false,
+      "brand": "Funny Parent Family Humor",
+      "bsr": 287089,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 8126,
+          "category": "Women's T-Shirts"
+        },
+        {
+          "rank": 69948,
+          "category": "Men's Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-22",
+      "date_first_available_raw": "November 22, 2026",
+      "last_checked": "2026-12-01T12:44:43Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:44:43Z",
+      "bsr_first_seen": "2026-12-01T12:44:43Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:44:43Z",
+          "bsr": 287089
         }
       ]
     },
@@ -61,7 +209,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HSJR8WJG",
-      "search_position": 18,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Elf Buddy Christmas Holiday",
       "bsr": 334360,
@@ -90,6 +238,78 @@
       ]
     },
     {
+      "asin": "B0HT14VBH3",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Ice Cream Sandwich Assistant for Thanksgiving T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71u85UOgImL._AC_UL320_.jpg",
+      "price": "$17.97",
+      "price_value": 17.97,
+      "url": "https://www.amazon.com/dp/B0HT14VBH3",
+      "search_position": 19,
+      "sponsored": false,
+      "brand": "Ice Cream Sandwich Assistant Shirt",
+      "bsr": 404970,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 5538,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 11332,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-26",
+      "date_first_available_raw": "November 26, 2026",
+      "last_checked": "2026-12-01T12:34:57Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:34:57Z",
+      "bsr_first_seen": "2026-12-01T12:34:57Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:34:57Z",
+          "bsr": 404970
+        }
+      ]
+    },
+    {
+      "asin": "B0HSTFDRLL",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Funny Christmas Shirts for Men Women Being All Festive T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71XqWjvP5dL._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HSTFDRLL",
+      "search_position": 55,
+      "sponsored": false,
+      "brand": "Funny christmas pajamas shirts for men women",
+      "bsr": 425293,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 5849,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 11833,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:39:41Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:39:41Z",
+      "bsr_first_seen": "2026-12-01T12:39:41Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:39:41Z",
+          "bsr": 425293
+        }
+      ]
+    },
+    {
       "asin": "B0HR48MB4T",
       "first_seen": "2026-11-23T19:34:19Z",
       "title": "Everyone Knows Our Team Sleighs Funny Raccoon Office Team Long Sleeve T-Shirt",
@@ -97,7 +317,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HR48MB4T",
-      "search_position": 83,
+      "search_position": null,
       "sponsored": false,
       "brand": "Christmas Holiday Pajamas Matching Men Women Tees",
       "bsr": 436195,
@@ -205,7 +425,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0HR41VZ33",
-      "search_position": 84,
+      "search_position": null,
       "sponsored": false,
       "brand": "Santa Knows You Failed The Phishing Exercise",
       "bsr": 455015,
@@ -234,6 +454,42 @@
       ]
     },
     {
+      "asin": "B0HST7BNXQ",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Guinea Pig Howling At The Moon Fantasy Forest Nature Funny T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/81t1Cl96jML._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HST7BNXQ",
+      "search_position": 57,
+      "sponsored": false,
+      "brand": "Guinea Pig Howling Moon Funny Animal Retro",
+      "bsr": 471540,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 6636,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 13014,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:40:01Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:40:01Z",
+      "bsr_first_seen": "2026-12-01T12:40:01Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:40:01Z",
+          "bsr": 471540
+        }
+      ]
+    },
+    {
       "asin": "B0HR9QDP9J",
       "first_seen": "2026-11-30T20:34:24Z",
       "title": "Women's Santa Claus Cocktail Funny Christmas Santa in Martini Glass V-Neck T-Shirt",
@@ -241,7 +497,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HR9QDP9J",
-      "search_position": 73,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Christmas Santa in Martini Glass",
       "bsr": 474692,
@@ -277,7 +533,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HQ3GHDGX",
-      "search_position": 144,
+      "search_position": 142,
       "sponsored": false,
       "brand": "Christmas Green Face Ew People Funny Green Elf",
       "bsr": 488207,
@@ -313,7 +569,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HQ7JWNTD",
-      "search_position": 131,
+      "search_position": 132,
       "sponsored": false,
       "brand": "Funny Gingerbread Christmas & Holiday Humor",
       "bsr": 496783,
@@ -338,6 +594,46 @@
         {
           "t": "2026-11-28T05:11:21Z",
           "bsr": 496783
+        }
+      ]
+    },
+    {
+      "asin": "B0HSSHL7ST",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Some Siblings are Cut from The Same Cloth My Sister and I T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71FaZ8YY54L._AC_UL320_.jpg",
+      "price": "$24.95",
+      "price_value": 24.95,
+      "url": "https://www.amazon.com/dp/B0HSSHL7ST",
+      "search_position": 61,
+      "sponsored": false,
+      "brand": "Some Siblings Are Cut From Same Cloth Funny Tee",
+      "bsr": 514585,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 14084,
+          "category": "Women's T-Shirts"
+        },
+        {
+          "rank": 41014,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 134917,
+          "category": "Men's Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:40:18Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:40:18Z",
+      "bsr_first_seen": "2026-12-01T12:40:18Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:40:18Z",
+          "bsr": 514585
         }
       ]
     },
@@ -378,6 +674,42 @@
       ]
     },
     {
+      "asin": "B0HSMW9VXF",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Inappropriate All I Want for Christmas is A Hug Adult Humor T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71IPuNZ-+OL._AC_UL320_.jpg",
+      "price": "$15.99",
+      "price_value": 15.99,
+      "url": "https://www.amazon.com/dp/B0HSMW9VXF",
+      "search_position": 83,
+      "sponsored": false,
+      "brand": "All I Want for Christmas is A Hug Adult Humor",
+      "bsr": 551744,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 8052,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 15027,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-23",
+      "date_first_available_raw": "November 23, 2026",
+      "last_checked": "2026-12-01T12:43:28Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:43:28Z",
+      "bsr_first_seen": "2026-12-01T12:43:28Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:43:28Z",
+          "bsr": 551744
+        }
+      ]
+    },
+    {
       "asin": "B0HQ6NM467",
       "first_seen": "2026-11-25T03:12:54Z",
       "title": "Thankful for You F ckers Thanksgiving Funny Retro Distressed Long Sleeve T-Shirt",
@@ -410,6 +742,78 @@
         {
           "t": "2026-11-25T03:15:33Z",
           "bsr": 579158
+        }
+      ]
+    },
+    {
+      "asin": "B0HSJ2DYYC",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Paper Beats Rock Funny Rock Paper Scissors Game T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71WPz-SIDQL._AC_UL320_.jpg",
+      "price": "$15.99",
+      "price_value": 15.99,
+      "url": "https://www.amazon.com/dp/B0HSJ2DYYC",
+      "search_position": 94,
+      "sponsored": false,
+      "brand": "Retro Rock Paper Scissors Humor Apparel",
+      "bsr": 579237,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 8553,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 15717,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-21",
+      "date_first_available_raw": "November 21, 2026",
+      "last_checked": "2026-12-01T12:45:09Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:45:09Z",
+      "bsr_first_seen": "2026-12-01T12:45:09Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:45:09Z",
+          "bsr": 579237
+        }
+      ]
+    },
+    {
+      "asin": "B0HSTZKCLG",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Santa Fueling a Reindeer Gas Station Christmas Humor Joke T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71sLzejFdcL._AC_UL320_.jpg",
+      "price": "$15.97",
+      "price_value": 15.97,
+      "url": "https://www.amazon.com/dp/B0HSTZKCLG",
+      "search_position": 49,
+      "sponsored": false,
+      "brand": "Funny Santa Fueling a Reindeer Vintage Christmas",
+      "bsr": 582462,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 8634,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 15801,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:38:59Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:38:59Z",
+      "bsr_first_seen": "2026-12-01T12:38:59Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:38:59Z",
+          "bsr": 582462
         }
       ]
     },
@@ -450,6 +854,118 @@
       ]
     },
     {
+      "asin": "B0HSNJ3LNN",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Feral Appalachian Funny Appalachia Mountain Quote T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61JaVXmicKL._AC_UL320_.jpg",
+      "price": "$16.94",
+      "price_value": 16.94,
+      "url": "https://www.amazon.com/dp/B0HSNJ3LNN",
+      "search_position": 80,
+      "sponsored": false,
+      "brand": "Feral Appalachian Mountain Humor Shirt",
+      "bsr": 604735,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 9042,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 16391,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-23",
+      "date_first_available_raw": "November 23, 2026",
+      "last_checked": "2026-12-01T12:43:03Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:43:03Z",
+      "bsr_first_seen": "2026-12-01T12:43:03Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:43:03Z",
+          "bsr": 604735
+        }
+      ]
+    },
+    {
+      "asin": "B0HT6M9SNR",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Funny Christmas Viral Chihuahua Dog Singing Chinese Song T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71ythcNLZ5L._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HT6M9SNR",
+      "search_position": 7,
+      "sponsored": false,
+      "brand": "Funny Christmas Viral Chihuahua Dog Singing Tee",
+      "bsr": 614178,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 16654,
+          "category": "Women's T-Shirts"
+        },
+        {
+          "rank": 49023,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 165631,
+          "category": "Men's Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-28",
+      "date_first_available_raw": "November 28, 2026",
+      "last_checked": "2026-12-01T12:33:31Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:33:31Z",
+      "bsr_first_seen": "2026-12-01T12:33:31Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:33:31Z",
+          "bsr": 614178
+        }
+      ]
+    },
+    {
+      "asin": "B0HSYVC7PR",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "I Created Monsters My Monsters Created Mini Monsters T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61Y02I2qGaL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HSYVC7PR",
+      "search_position": 23,
+      "sponsored": false,
+      "brand": "Funny Retro Now They Call Me Nana",
+      "bsr": 614328,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 9235,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 16656,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-26",
+      "date_first_available_raw": "November 26, 2026",
+      "last_checked": "2026-12-01T12:35:35Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:35:35Z",
+      "bsr_first_seen": "2026-12-01T12:35:35Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:35:35Z",
+          "bsr": 614328
+        }
+      ]
+    },
+    {
       "asin": "B0HSCMGBH9",
       "first_seen": "2026-11-25T03:12:54Z",
       "title": "4AM Bad Decisions Club Funny Christmas Friday Shopping Crew Long Sleeve T-Shirt",
@@ -457,7 +973,7 @@
       "price": "$23.99",
       "price_value": 23.99,
       "url": "https://www.amazon.com/dp/B0HSCMGBH9",
-      "search_position": 24,
+      "search_position": null,
       "sponsored": false,
       "brand": "Bestie Shopping Squad Christmas Holiday Shopping",
       "bsr": 638191,
@@ -493,7 +1009,7 @@
       "price": "$19.95",
       "price_value": 19.95,
       "url": "https://www.amazon.com/dp/B0HQGKZKGP",
-      "search_position": 121,
+      "search_position": 123,
       "sponsored": false,
       "brand": "Merry Christmas Santa Claus Xmas Vacation Apparel",
       "bsr": 646507,
@@ -533,7 +1049,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HQ1GMX9J",
-      "search_position": null,
+      "search_position": 143,
       "sponsored": false,
       "brand": "Jimothy Raccoon of Seattle Merch",
       "bsr": 652437,
@@ -558,6 +1074,118 @@
         {
           "t": "2026-11-20T12:19:25Z",
           "bsr": 652437
+        }
+      ]
+    },
+    {
+      "asin": "B0HSVY79QR",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "You're Telling Me A Chicken Fried This Rice Funny Food Joke T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61eZ8qkHD8L._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HSVY79QR",
+      "search_position": 38,
+      "sponsored": false,
+      "brand": "You're Telling Me A Chicken Fried This Rice Co.",
+      "bsr": 665322,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 10163,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 17961,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:37:24Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:37:24Z",
+      "bsr_first_seen": "2026-12-01T12:37:24Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:37:24Z",
+          "bsr": 665322
+        }
+      ]
+    },
+    {
+      "asin": "B0HT3KK54Y",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "My Sister and I were Raised The Same Way Funny Sibling T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71GFZHglI2L._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HT3KK54Y",
+      "search_position": 15,
+      "sponsored": false,
+      "brand": "My Sister And I Were Raised The Same Way Funny Tee",
+      "bsr": 671257,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 18123,
+          "category": "Women's T-Shirts"
+        },
+        {
+          "rank": 53612,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 183564,
+          "category": "Men's Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-27",
+      "date_first_available_raw": "November 27, 2026",
+      "last_checked": "2026-12-01T12:34:23Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:34:23Z",
+      "bsr_first_seen": "2026-12-01T12:34:23Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:34:23Z",
+          "bsr": 671257
+        }
+      ]
+    },
+    {
+      "asin": "B0HSW2SHK8",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Funny Five Layer Burrito Mexican Food Lover Humor 5 Layer T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71f0k+pK3yL._AC_UL320_.jpg",
+      "price": "$19.95",
+      "price_value": 19.95,
+      "url": "https://www.amazon.com/dp/B0HSW2SHK8",
+      "search_position": 34,
+      "sponsored": false,
+      "brand": "Funny Gag Gifts Sarcastic Tee for Men Women",
+      "bsr": 674106,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 10356,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 18206,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:36:58Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:36:58Z",
+      "bsr_first_seen": "2026-12-01T12:36:58Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:36:58Z",
+          "bsr": 674106
         }
       ]
     },
@@ -602,6 +1230,78 @@
       ]
     },
     {
+      "asin": "B0HSLQCF3M",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Gothic Retro Funny Krampus Yule Cat Mari Lwyd Eating Cookies T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71eFE6UIABL._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HSLQCF3M",
+      "search_position": 87,
+      "sponsored": false,
+      "brand": "Krampus Yule Cat Mari Lwyd Eating Cookie Women Men",
+      "bsr": 676125,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 10400,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 18248,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-22",
+      "date_first_available_raw": "November 22, 2026",
+      "last_checked": "2026-12-01T12:44:03Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:44:03Z",
+      "bsr_first_seen": "2026-12-01T12:44:03Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:44:03Z",
+          "bsr": 676125
+        }
+      ]
+    },
+    {
+      "asin": "B0HSXHWGVZ",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Off to Cause A Kerfuffle Funny Viking Warrior T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/712k30Imo7L._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HSXHWGVZ",
+      "search_position": 32,
+      "sponsored": false,
+      "brand": "Medieval Norse Warrior Humor",
+      "bsr": 676655,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 10421,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 18271,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-26",
+      "date_first_available_raw": "November 26, 2026",
+      "last_checked": "2026-12-01T12:36:41Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:36:41Z",
+      "bsr_first_seen": "2026-12-01T12:36:41Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:36:41Z",
+          "bsr": 676655
+        }
+      ]
+    },
+    {
       "asin": "B0HR17VYDD",
       "first_seen": "2026-11-22T12:04:09Z",
       "title": "Thanksgiving Parade NYC Turkey Float Retro Holiday Fall Long Sleeve T-Shirt",
@@ -638,50 +1338,6 @@
       ]
     },
     {
-      "asin": "B0HPM8595L",
-      "first_seen": "2026-11-17T05:23:26Z",
-      "title": "Tip Toeing Rumpelstiltskin Christmas Funny Meme Performance T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/710hXmjhnvL._AC_UL320_.jpg",
-      "price": "$17.99",
-      "price_value": 17.99,
-      "url": "https://www.amazon.com/dp/B0HPM8595L",
-      "search_position": null,
-      "sponsored": false,
-      "brand": "Tiptoeing Memes",
-      "bsr": 705687,
-      "bsr_category": "Clothing, Shoes & Jewelry",
-      "sub_ranks": [
-        {
-          "rank": 18053,
-          "category": "Boys' Novelty T-Shirts"
-        },
-        {
-          "rank": 18299,
-          "category": "Girls' Novelty T-Shirts"
-        },
-        {
-          "rank": 36346,
-          "category": "Men's Novelty T-Shirts"
-        }
-      ],
-      "date_first_available": "2026-10-28",
-      "date_first_available_raw": "October 28, 2026",
-      "last_checked": "2026-11-30T04:48:11Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:48:11Z",
-      "bsr_first_seen": "2026-11-17T05:25:40Z",
-      "bsr_history": [
-        {
-          "t": "2026-11-17T05:25:40Z",
-          "bsr": 957841
-        },
-        {
-          "t": "2026-11-30T04:48:11Z",
-          "bsr": 705687
-        }
-      ]
-    },
-    {
       "asin": "B0HQ14QRDW",
       "first_seen": "2026-11-22T12:04:09Z",
       "title": "Christmas Tree The Season Jesus Cross The Reason Xmas Long Sleeve T-Shirt",
@@ -689,7 +1345,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HQ14QRDW",
-      "search_position": null,
+      "search_position": 144,
       "sponsored": false,
       "brand": "Merry Christmas Apparel Funny Men Women Kids Tees",
       "bsr": 726012,
@@ -725,7 +1381,7 @@
       "price": "$23.99",
       "price_value": 23.99,
       "url": "https://www.amazon.com/dp/B0HQD53QTC",
-      "search_position": 123,
+      "search_position": 126,
       "sponsored": false,
       "brand": "You Know What Rhymes With Christmas Tees",
       "bsr": 739422,
@@ -750,6 +1406,78 @@
         {
           "t": "2026-11-30T04:44:35Z",
           "bsr": 739422
+        }
+      ]
+    },
+    {
+      "asin": "B0HSKYNPB6",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Deck The Halls with Guns and Ammo String Lights Christmas T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/81UeJ4tKtML._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HSKYNPB6",
+      "search_position": 95,
+      "sponsored": false,
+      "brand": "Deck The Halls with Guns Ammo Funny Christmas Tee",
+      "bsr": 745957,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 11783,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 19985,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-22",
+      "date_first_available_raw": "November 22, 2026",
+      "last_checked": "2026-12-01T12:45:20Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:45:20Z",
+      "bsr_first_seen": "2026-12-01T12:45:20Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:45:20Z",
+          "bsr": 745957
+        }
+      ]
+    },
+    {
+      "asin": "B0HSNJZCP1",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/710BTzO-GiL._AC_UL320_.jpg",
+      "price": "$15.99",
+      "price_value": 15.99,
+      "url": "https://www.amazon.com/dp/B0HSNJZCP1",
+      "search_position": 79,
+      "sponsored": false,
+      "brand": "Probable Claus Funny Santa Mugshot Christmas",
+      "bsr": 747583,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 11815,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 20027,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-23",
+      "date_first_available_raw": "November 23, 2026",
+      "last_checked": "2026-12-01T12:42:56Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:42:56Z",
+      "bsr_first_seen": "2026-12-01T12:42:56Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:42:56Z",
+          "bsr": 747583
         }
       ]
     },
@@ -826,6 +1554,42 @@
       ]
     },
     {
+      "asin": "B0HSTGBR5P",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "It's Fine I'm Fine Funny Christmas Shirts for Men Women T-Shirt",
+      "brand": "Funny Christmas shirts for men women",
+      "image": "https://m.media-amazon.com/images/I/71vDeOgVaiL._AC_UL320_.jpg",
+      "price": "$20.98",
+      "price_value": 20.98,
+      "url": "https://www.amazon.com/dp/B0HSTGBR5P",
+      "search_position": 52,
+      "sponsored": false,
+      "bsr": 757648,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 12046,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 20274,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:39:16Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:39:16Z",
+      "bsr_first_seen": "2026-12-01T12:39:16Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:39:16Z",
+          "bsr": 757648
+        }
+      ]
+    },
+    {
       "asin": "B0HQCVHMCM",
       "first_seen": "2026-11-24T19:09:05Z",
       "title": "JD Habibi Funny Political Quote JD Habibi Long Sleeve T-Shirt",
@@ -833,7 +1597,7 @@
       "price": "$22.99",
       "price_value": 22.99,
       "url": "https://www.amazon.com/dp/B0HQCVHMCM",
-      "search_position": 128,
+      "search_position": 131,
       "sponsored": false,
       "brand": "Funny Political Quote JD habibi",
       "bsr": 770339,
@@ -858,6 +1622,38 @@
         {
           "t": "2026-11-24T19:11:51Z",
           "bsr": 770339
+        }
+      ]
+    },
+    {
+      "asin": "B0HSRYRTTS",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Funny Hunting Deer Antler T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/611ZkjRt+pL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HSRYRTTS",
+      "search_position": 63,
+      "sponsored": false,
+      "brand": "Men Hunting Joke Outfit",
+      "bsr": 777051,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 12461,
+          "category": "Men's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:40:35Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:40:35Z",
+      "bsr_first_seen": "2026-12-01T12:40:35Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:40:35Z",
+          "bsr": 777051
         }
       ]
     },
@@ -905,7 +1701,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HSKY8R5B",
-      "search_position": 14,
+      "search_position": null,
       "sponsored": false,
       "brand": "Electrician Voltage Humor Electrical Worker Tees",
       "bsr": 781670,
@@ -941,7 +1737,7 @@
       "price": "$24.99",
       "price_value": 24.99,
       "url": "https://www.amazon.com/dp/B0HQMJP1ZX",
-      "search_position": 109,
+      "search_position": 113,
       "sponsored": false,
       "brand": "Reindeer Christmas Wine",
       "bsr": 785345,
@@ -970,42 +1766,74 @@
       ]
     },
     {
-      "asin": "B0HPTGMV4B",
-      "first_seen": "2026-11-17T05:23:26Z",
-      "title": "Bigfoot Running After Black Labrador Dog Selfie Forest Long Sleeve T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71rSX8yx35L._AC_UL320_.jpg",
-      "price": "$21.99",
-      "price_value": 21.99,
-      "url": "https://www.amazon.com/dp/B0HPTGMV4B",
-      "search_position": null,
+      "asin": "B0HSW3G126",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Gator Howling Moon Funny Vintage 90s Alligator Moon T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71af0UNUNxL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HSW3G126",
+      "search_position": 36,
       "sponsored": false,
-      "brand": "Funny Labrador Selfie Forest Creature Dog Outdoors",
-      "bsr": 810469,
+      "brand": "Vintage Retro Alligator Howling at Moon",
+      "bsr": 806122,
       "bsr_category": "Clothing, Shoes & Jewelry",
       "sub_ranks": [
         {
-          "rank": 40029,
-          "category": "Women's Novelty T-Shirts"
+          "rank": 13043,
+          "category": "Men's T-Shirts"
         },
         {
-          "rank": 48296,
-          "category": "Men's Novelty T-Shirts"
+          "rank": 21517,
+          "category": "Women's T-Shirts"
         }
       ],
-      "date_first_available": "2026-10-30",
-      "date_first_available_raw": "October 30, 2026",
-      "last_checked": "2026-11-30T04:48:00Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:48:00Z",
-      "bsr_first_seen": "2026-11-17T05:25:06Z",
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:37:16Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:37:16Z",
+      "bsr_first_seen": "2026-12-01T12:37:16Z",
       "bsr_history": [
         {
-          "t": "2026-11-17T05:25:06Z",
-          "bsr": 934112
+          "t": "2026-12-01T12:37:16Z",
+          "bsr": 806122
+        }
+      ]
+    },
+    {
+      "asin": "B0HSY3X2R7",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Vintage Funny Folklore Krampus Boop Yule Cat Meme Christmas T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/81C8eMOKBML._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HSY3X2R7",
+      "search_position": 27,
+      "sponsored": false,
+      "brand": "Krampus Boop Yule Cat Merry Xmas Women Men Kids",
+      "bsr": 806124,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 13044,
+          "category": "Men's T-Shirts"
         },
         {
-          "t": "2026-11-30T04:48:00Z",
-          "bsr": 810469
+          "rank": 21518,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-26",
+      "date_first_available_raw": "November 26, 2026",
+      "last_checked": "2026-12-01T12:36:02Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:36:02Z",
+      "bsr_first_seen": "2026-12-01T12:36:02Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:36:02Z",
+          "bsr": 806124
         }
       ]
     },
@@ -1017,7 +1845,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HS84BS2Q",
-      "search_position": 34,
+      "search_position": null,
       "sponsored": false,
       "brand": "Cute Animal Christmas Xmas Apparel",
       "bsr": 817987,
@@ -1053,7 +1881,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HRL7WC47",
-      "search_position": 62,
+      "search_position": null,
       "sponsored": false,
       "brand": "Santa Dinosaur Christmas Holiday Humor",
       "bsr": 827234,
@@ -1082,6 +1910,42 @@
       ]
     },
     {
+      "asin": "B0HSL95MXZ",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Off to Game Gamer Goose Video Game Controller Gaming Humor T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61la8nyg1ML._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HSL95MXZ",
+      "search_position": 88,
+      "sponsored": false,
+      "brand": "Off To Game Gamer Goose Video Game Lovers",
+      "bsr": 828223,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 13461,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 22074,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-22",
+      "date_first_available_raw": "November 22, 2026",
+      "last_checked": "2026-12-01T12:44:14Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:44:14Z",
+      "bsr_first_seen": "2026-12-01T12:44:14Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:44:14Z",
+          "bsr": 828223
+        }
+      ]
+    },
+    {
       "asin": "B0HSD6JRW9",
       "first_seen": "2026-11-28T16:27:21Z",
       "title": "Blox Dandy Christmas Bobette Game Men Women Kids | Funny Performance T-Shirt",
@@ -1089,7 +1953,7 @@
       "price": "$15.99",
       "price_value": 15.99,
       "url": "https://www.amazon.com/dp/B0HSD6JRW9",
-      "search_position": 22,
+      "search_position": null,
       "sponsored": false,
       "brand": "Blox Monster Dandy",
       "bsr": 832282,
@@ -1158,6 +2022,46 @@
       ]
     },
     {
+      "asin": "B0HSV19MD4",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Husband Dad Grandpa I Don't Get Promoted Getting Bosses T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71xAyZssE5L._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HSV19MD4",
+      "search_position": 46,
+      "sponsored": false,
+      "brand": "Husband Dad Grandpa I Don't Get Promoted Funny Tee",
+      "bsr": 837691,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 22322,
+          "category": "Women's T-Shirts"
+        },
+        {
+          "rank": 67602,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 238389,
+          "category": "Men's Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:38:36Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:38:36Z",
+      "bsr_first_seen": "2026-12-01T12:38:36Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:38:36Z",
+          "bsr": 837691
+        }
+      ]
+    },
+    {
       "asin": "B0HRM62494",
       "first_seen": "2026-11-27T23:47:29Z",
       "title": "Men's Bald Man Ugly Christmas Sweater Funny Hairy Balls Xmas Performance T-Shirt",
@@ -1165,7 +2069,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HRM62494",
-      "search_position": 58,
+      "search_position": null,
       "sponsored": false,
       "brand": "Bald Guy Christmas Humor Gifts",
       "bsr": 838326,
@@ -1201,7 +2105,7 @@
       "price": "$17.97",
       "price_value": 17.97,
       "url": "https://www.amazon.com/dp/B0HQWCXJ69",
-      "search_position": 97,
+      "search_position": null,
       "sponsored": false,
       "brand": "Christmas Bartender Gifts Idea Bartenders",
       "bsr": 839933,
@@ -1266,6 +2170,42 @@
       ]
     },
     {
+      "asin": "B0HSL3WP86",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Vintage Funny Gangster Smoking Reindeer Santa Middle Finger T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71lKAaF0+qL._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HSL3WP86",
+      "search_position": 96,
+      "sponsored": false,
+      "brand": "Reindeer Santa Middle Finger Christmas Women Men",
+      "bsr": 844607,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 13782,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 22490,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-22",
+      "date_first_available_raw": "November 22, 2026",
+      "last_checked": "2026-12-01T12:45:29Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:45:29Z",
+      "bsr_first_seen": "2026-12-01T12:45:29Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:45:29Z",
+          "bsr": 844607
+        }
+      ]
+    },
+    {
       "asin": "B0HQMND9GZ",
       "first_seen": "2026-11-18T01:55:04Z",
       "title": "Women's Winedeer Funny Christmas Wine Lover V-Neck T-Shirt",
@@ -1273,7 +2213,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0HQMND9GZ",
-      "search_position": 108,
+      "search_position": 112,
       "sponsored": false,
       "brand": "Reindeer Christmas Wine",
       "bsr": 846430,
@@ -1313,7 +2253,7 @@
       "price": "$15.99",
       "price_value": 15.99,
       "url": "https://www.amazon.com/dp/B0HR7L59ML",
-      "search_position": 77,
+      "search_position": null,
       "sponsored": false,
       "brand": "Blox Monster Dandy",
       "bsr": 848943,
@@ -1389,7 +2329,7 @@
       "price": "$15.99",
       "price_value": 15.99,
       "url": "https://www.amazon.com/dp/B0HR7SWRSN",
-      "search_position": 76,
+      "search_position": null,
       "sponsored": false,
       "brand": "Blox Monster Dandy",
       "bsr": 862363,
@@ -1494,6 +2434,158 @@
       ]
     },
     {
+      "asin": "B0HSQYVKHR",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Holiday Party T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71IVkvGiDFL._AC_UL320_.jpg",
+      "price": "$15.99",
+      "price_value": 15.99,
+      "url": "https://www.amazon.com/dp/B0HSQYVKHR",
+      "search_position": 71,
+      "sponsored": false,
+      "brand": "Mandatory Christmas Participation Funny Santa",
+      "bsr": 863906,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 14270,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 22999,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:41:48Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:41:48Z",
+      "bsr_first_seen": "2026-12-01T12:41:48Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:41:48Z",
+          "bsr": 863906
+        }
+      ]
+    },
+    {
+      "asin": "B0HSTNYW5H",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Funny Christmas Shirts for Men Boys Fishing Fisher Fish Xmas T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/81jk6S1VX2L._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HSTNYW5H",
+      "search_position": 51,
+      "sponsored": false,
+      "brand": "Christmas shirts for men boys",
+      "bsr": 876446,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 14614,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 71373,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 73979,
+          "category": "Boys' Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:39:08Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:39:08Z",
+      "bsr_first_seen": "2026-12-01T12:39:08Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:39:08Z",
+          "bsr": 876446
+        }
+      ]
+    },
+    {
+      "asin": "B0HSZNBYZS",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Retro Funny Witch Baba Yaga Checken Leg Hut Graphic Xmas T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71eQ-bkCGHL._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HSZNBYZS",
+      "search_position": 22,
+      "sponsored": false,
+      "brand": "Baba Yaga Checken Leg Hut Christmas Women Men Kids",
+      "bsr": 876472,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 14618,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 23352,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-26",
+      "date_first_available_raw": "November 26, 2026",
+      "last_checked": "2026-12-01T12:35:24Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:35:24Z",
+      "bsr_first_seen": "2026-12-01T12:35:24Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:35:24Z",
+          "bsr": 876472
+        }
+      ]
+    },
+    {
+      "asin": "B0HT63PH15",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Off to Cause A Kerfuffle Viking Warrior Funny T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/7129ahrSyGL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HT63PH15",
+      "search_position": 9,
+      "sponsored": false,
+      "brand": "Off To Cause A Kerfuffle Viking Warrior Funny Tee",
+      "bsr": 876487,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 23355,
+          "category": "Women's T-Shirts"
+        },
+        {
+          "rank": 71381,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 252432,
+          "category": "Men's Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-28",
+      "date_first_available_raw": "November 28, 2026",
+      "last_checked": "2026-12-01T12:33:47Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:33:47Z",
+      "bsr_first_seen": "2026-12-01T12:33:47Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:33:47Z",
+          "bsr": 876487
+        }
+      ]
+    },
+    {
       "asin": "B0HSHWSSHJ",
       "first_seen": "2026-11-29T00:52:03Z",
       "title": "Funny Deer Hunting Trail Cam Sticking Tongue Out Hunter Men Long Sleeve T-Shirt",
@@ -1501,7 +2593,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HSHWSSHJ",
-      "search_position": 20,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Deer Hunting Humor Apparel",
       "bsr": 879645,
@@ -1537,7 +2629,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HQN8G69Q",
-      "search_position": 110,
+      "search_position": 114,
       "sponsored": false,
       "brand": "Christmas Sport Pickleball Snowman Player Pajamas",
       "bsr": 885356,
@@ -1573,7 +2665,7 @@
       "price": "$24.99",
       "price_value": 24.99,
       "url": "https://www.amazon.com/dp/B0HRKQ4R3Y",
-      "search_position": 61,
+      "search_position": null,
       "sponsored": false,
       "brand": "Tipsy Jingle Holiday Tees",
       "bsr": 895336,
@@ -1598,6 +2690,42 @@
         {
           "t": "2026-11-26T17:57:23Z",
           "bsr": 895336
+        }
+      ]
+    },
+    {
+      "asin": "B0HSRT1MBH",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Deck The Halls and Not Your Customers Funny Christmas T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71B6uM0JNlL._AC_UL320_.jpg",
+      "price": "$16.99",
+      "price_value": 16.99,
+      "url": "https://www.amazon.com/dp/B0HSRT1MBH",
+      "search_position": 66,
+      "sponsored": false,
+      "brand": "Candy Cane Christmas Retail Worker Humor",
+      "bsr": 906719,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 15239,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 24115,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:41:03Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:41:03Z",
+      "bsr_first_seen": "2026-12-01T12:41:03Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:41:03Z",
+          "bsr": 906719
         }
       ]
     },
@@ -1746,6 +2874,42 @@
       ]
     },
     {
+      "asin": "B0HSS9XV5S",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Stop Staring At My Balls Funny Dirty Christmas Xmas Women T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/711gn--aJEL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HSS9XV5S",
+      "search_position": 62,
+      "sponsored": false,
+      "brand": "Funny Dirty Christmas Rude Shirts For Men Women",
+      "bsr": 953128,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 25303,
+          "category": "Women's T-Shirts"
+        },
+        {
+          "rank": 279647,
+          "category": "Men's Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:40:24Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:40:24Z",
+      "bsr_first_seen": "2026-12-01T12:40:24Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:40:24Z",
+          "bsr": 953128
+        }
+      ]
+    },
+    {
       "asin": "B0HR998KHN",
       "first_seen": "2026-11-25T13:40:20Z",
       "title": "Christmas Couple Humor Matching Bend Over & I’ll Show You Long Sleeve T-Shirt",
@@ -1789,7 +2953,7 @@
       "price": "$24.99",
       "price_value": 24.99,
       "url": "https://www.amazon.com/dp/B0HQK621RP",
-      "search_position": 116,
+      "search_position": 119,
       "sponsored": false,
       "brand": "Dungeon Crawler Carl",
       "bsr": 967308,
@@ -1829,7 +2993,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HR1BQ1L5",
-      "search_position": 89,
+      "search_position": null,
       "sponsored": false,
       "brand": "I Gave It To God Coffee Monster Bible Faith",
       "bsr": 976991,
@@ -1941,7 +3105,7 @@
       "price": "$23.00",
       "price_value": 23.0,
       "url": "https://www.amazon.com/dp/B0HQDBGH4G",
-      "search_position": 124,
+      "search_position": 127,
       "sponsored": false,
       "brand": "Off to Make Matters Worse Ren Faire Fantasy",
       "bsr": 1005609,
@@ -2053,7 +3217,7 @@
       "price": "$25.95",
       "price_value": 25.95,
       "url": "https://www.amazon.com/dp/B0HR5FDSS9",
-      "search_position": 81,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Winedeer & Brewdolph Christmas Beer And Wine",
       "bsr": 1014756,
@@ -2125,7 +3289,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HS8M6LNF",
-      "search_position": 28,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Cybersecurity Christmas Apparel",
       "bsr": 1015632,
@@ -2150,6 +3314,42 @@
         {
           "t": "2026-11-27T13:15:50Z",
           "bsr": 1015632
+        }
+      ]
+    },
+    {
+      "asin": "B0HSRTSQYM",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Deck The Halls and Not Your Customers Funny Christmas T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71koRgcy4JL._AC_UL320_.jpg",
+      "price": "$16.99",
+      "price_value": 16.99,
+      "url": "https://www.amazon.com/dp/B0HSRTSQYM",
+      "search_position": 67,
+      "sponsored": false,
+      "brand": "Retro Christmas Retail Employee Customer Humor",
+      "bsr": 1019999,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 17851,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 27011,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:41:14Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:41:14Z",
+      "bsr_first_seen": "2026-12-01T12:41:14Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:41:14Z",
+          "bsr": 1019999
         }
       ]
     },
@@ -2269,7 +3469,7 @@
       "price": "$27.99",
       "price_value": 27.99,
       "url": "https://www.amazon.com/dp/B0HQN4VFP6",
-      "search_position": 107,
+      "search_position": 111,
       "sponsored": false,
       "brand": "Funny Raccoon Meme Xmas Holiday Gift",
       "bsr": 1031386,
@@ -2341,7 +3541,7 @@
       "price": "$23.99",
       "price_value": 23.99,
       "url": "https://www.amazon.com/dp/B0HRM1JCJQ",
-      "search_position": 59,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Christmas Cybersecurity Ugly Tech Sweater",
       "bsr": 1036121,
@@ -2366,6 +3566,42 @@
         {
           "t": "2026-11-19T04:42:46Z",
           "bsr": 1036121
+        }
+      ]
+    },
+    {
+      "asin": "B0HSY7L6YV",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Feed Eggs I Think You Should Leave Comedy T-Shirt",
+      "brand": "Feed Eggs I Think You Should Leave Comedy",
+      "image": "https://m.media-amazon.com/images/I/61Oz5pa9OVL._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HSY7L6YV",
+      "search_position": 28,
+      "sponsored": false,
+      "bsr": 1043263,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 18414,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 27595,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-26",
+      "date_first_available_raw": "November 26, 2026",
+      "last_checked": "2026-12-01T12:36:11Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:36:11Z",
+      "bsr_first_seen": "2026-12-01T12:36:11Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:36:11Z",
+          "bsr": 1043263
         }
       ]
     },
@@ -2546,6 +3782,82 @@
         {
           "t": "2026-11-28T16:29:27Z",
           "bsr": 1070661
+        }
+      ]
+    },
+    {
+      "asin": "B0HSLZCQV1",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Bruh It's Christmas Funny Xmas Santa Sunglasses Men Boys Kid T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61lpjjmVpVL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HSLZCQV1",
+      "search_position": 86,
+      "sponsored": false,
+      "brand": "Christmas Shirts Xmas Pajama Pj Men Women Kids",
+      "bsr": 1078946,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 19336,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 91111,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 98924,
+          "category": "Boys' Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-22",
+      "date_first_available_raw": "November 22, 2026",
+      "last_checked": "2026-12-01T12:43:53Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:43:53Z",
+      "bsr_first_seen": "2026-12-01T12:43:53Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:43:53Z",
+          "bsr": 1078946
+        }
+      ]
+    },
+    {
+      "asin": "B0HSQVXV3W",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Funny Coquito Christmas T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71-22W4AgdL._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HSQVXV3W",
+      "search_position": 77,
+      "sponsored": false,
+      "brand": "Coquito Christmas Tees and More",
+      "bsr": 1078955,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 19338,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 28559,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-23",
+      "date_first_available_raw": "November 23, 2026",
+      "last_checked": "2026-12-01T12:42:40Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:42:40Z",
+      "bsr_first_seen": "2026-12-01T12:42:40Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:42:40Z",
+          "bsr": 1078955
         }
       ]
     },
@@ -2741,7 +4053,7 @@
       "price": "$28.99",
       "price_value": 28.99,
       "url": "https://www.amazon.com/dp/B0HS1BVWVK",
-      "search_position": 39,
+      "search_position": null,
       "sponsored": false,
       "brand": "Dungeon Crawler Carl",
       "bsr": 1105772,
@@ -2817,7 +4129,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HRSDPQNK",
-      "search_position": 48,
+      "search_position": null,
       "sponsored": false,
       "brand": "Santa Claus Drinking Whiskey Cigar Christmas",
       "bsr": 1118123,
@@ -2889,7 +4201,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HR1P4H1K",
-      "search_position": 91,
+      "search_position": null,
       "sponsored": false,
       "brand": "Habibi Definition Funny JD, Habibi Political Quote",
       "bsr": 1131678,
@@ -2961,7 +4273,7 @@
       "price": "$23.99",
       "price_value": 23.99,
       "url": "https://www.amazon.com/dp/B0HR2ZH9SK",
-      "search_position": 86,
+      "search_position": null,
       "sponsored": false,
       "brand": "Not the Worst Employee Coworker Ugly Xmas Tee",
       "bsr": 1141131,
@@ -3026,42 +4338,78 @@
       ]
     },
     {
-      "asin": "B0GK7QVQQ1",
-      "first_seen": "2026-11-17T05:23:26Z",
-      "title": "My Favorite Turkeys Calls Me Grandma Cute Thanksgiving Fall T-Shirt",
-      "brand": "Thanksgiving",
-      "image": "https://m.media-amazon.com/images/I/81pPz2qzm9L._AC_UL320_.jpg",
-      "price": "$15.29",
-      "price_value": 15.29,
-      "url": "https://www.amazon.com/dp/B0GK7QVQQ1",
-      "search_position": null,
+      "asin": "B0HSQYVDLP",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Bestie T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/715NIf8wiZL._AC_UL320_.jpg",
+      "price": "$16.95",
+      "price_value": 16.95,
+      "url": "https://www.amazon.com/dp/B0HSQYVDLP",
+      "search_position": 74,
       "sponsored": false,
-      "bsr": 1159391,
+      "brand": "My Best Friend Is Older Im Basically Her Caregiver",
+      "bsr": 1172722,
       "bsr_category": "Clothing, Shoes & Jewelry",
       "sub_ranks": [
         {
-          "rank": 94936,
-          "category": "Women's Novelty T-Shirts"
+          "rank": 22391,
+          "category": "Men's T-Shirts"
         },
         {
-          "rank": 717306,
-          "category": "Women's Fashion"
+          "rank": 31435,
+          "category": "Women's T-Shirts"
         }
       ],
-      "date_first_available": "2026-01-28",
-      "date_first_available_raw": "January 28, 2026",
-      "last_checked": "2026-11-30T04:47:51Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:47:51Z",
-      "bsr_first_seen": "2026-11-17T05:24:43Z",
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:42:15Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:42:15Z",
+      "bsr_first_seen": "2026-12-01T12:42:15Z",
       "bsr_history": [
         {
-          "t": "2026-11-17T05:24:43Z",
-          "bsr": 432474
+          "t": "2026-12-01T12:42:15Z",
+          "bsr": 1172722
+        }
+      ]
+    },
+    {
+      "asin": "B0HSRT3KNY",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Jesus and Santa Claus We Saw that Funny Christmas Men Women T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/716Qfu7bU6L._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HSRT3KNY",
+      "search_position": 64,
+      "sponsored": false,
+      "brand": "Christmas Men Women Girl Boy Kid Family Store",
+      "bsr": 1172723,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 22392,
+          "category": "Men's T-Shirts"
         },
         {
-          "t": "2026-11-30T04:47:51Z",
-          "bsr": 1159391
+          "rank": 102637,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 115841,
+          "category": "Boys' Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:40:45Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:40:45Z",
+      "bsr_first_seen": "2026-12-01T12:40:45Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:40:45Z",
+          "bsr": 1172723
         }
       ]
     },
@@ -3181,7 +4529,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HQPNZW4W",
-      "search_position": 104,
+      "search_position": 106,
       "sponsored": false,
       "brand": "Pumpkin Pie Whipped Cream Boop Thanksgiving Tees",
       "bsr": 1199588,
@@ -3250,6 +4598,46 @@
       ]
     },
     {
+      "asin": "B0HSNJGGZ1",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Santa Selfie Reindeer Selfie Christmas Family Men Women Kids T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/711DcDFjokL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HSNJGGZ1",
+      "search_position": 82,
+      "sponsored": false,
+      "brand": "Christmas Men Women Girl Boy Kid Family Store",
+      "bsr": 1200661,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 22946,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 104983,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 118696,
+          "category": "Boys' Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-23",
+      "date_first_available_raw": "November 23, 2026",
+      "last_checked": "2026-12-01T12:43:19Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:43:19Z",
+      "bsr_first_seen": "2026-12-01T12:43:19Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:43:19Z",
+          "bsr": 1200661
+        }
+      ]
+    },
+    {
       "asin": "B0HSSZG18T",
       "first_seen": "2026-11-27T23:47:29Z",
       "title": "Men's Dogs just Want to Have Fun Premium Tri-Blend T-Shirt",
@@ -3293,7 +4681,7 @@
       "price": "$21.96",
       "price_value": 21.96,
       "url": "https://www.amazon.com/dp/B0HQT7TTGW",
-      "search_position": 101,
+      "search_position": 99,
       "sponsored": false,
       "brand": "JD Habibi funny meme Shirt",
       "bsr": 1225267,
@@ -3318,6 +4706,46 @@
         {
           "t": "2026-11-27T23:51:33Z",
           "bsr": 1225267
+        }
+      ]
+    },
+    {
+      "asin": "B0HSTWXGM8",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Being Related to Me Funny Christmas Shirts for Men Women T-Shirt",
+      "brand": "Funny Christmas shirts for men women",
+      "image": "https://m.media-amazon.com/images/I/71sgG7RaiLL._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HSTWXGM8",
+      "search_position": 53,
+      "sponsored": false,
+      "bsr": 1225374,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 23548,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 107393,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 121732,
+          "category": "Boys' Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:39:24Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:39:24Z",
+      "bsr_first_seen": "2026-12-01T12:39:24Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:39:24Z",
+          "bsr": 1225374
         }
       ]
     },
@@ -3437,7 +4865,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0HS8FBQCF",
-      "search_position": 30,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Christmas Teacher Gift",
       "bsr": 1242168,
@@ -3474,7 +4902,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HQTQT7BB",
-      "search_position": 100,
+      "search_position": 98,
       "sponsored": false,
       "bsr": 1248536,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -3498,6 +4926,42 @@
         {
           "t": "2026-11-27T23:51:24Z",
           "bsr": 1248536
+        }
+      ]
+    },
+    {
+      "asin": "B0HSJ2N4GP",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Graphic T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71V-CcXBSrL._AC_UL320_.jpg",
+      "price": "$16.95",
+      "price_value": 16.95,
+      "url": "https://www.amazon.com/dp/B0HSJ2N4GP",
+      "search_position": 93,
+      "sponsored": false,
+      "brand": "Paper Beats Rock Funny Hand Game Minimalist",
+      "bsr": 1249124,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 23999,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 33535,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-21",
+      "date_first_available_raw": "November 21, 2026",
+      "last_checked": "2026-12-01T12:44:59Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:44:59Z",
+      "bsr_first_seen": "2026-12-01T12:44:59Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:44:59Z",
+          "bsr": 1249124
         }
       ]
     },
@@ -3581,7 +5045,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HR7NW7YQ",
-      "search_position": 78,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Wolf Christmas Apparel",
       "bsr": 1260583,
@@ -3682,46 +5146,6 @@
       ]
     },
     {
-      "asin": "B0HQ7R3HPQ",
-      "first_seen": "2026-11-16T23:52:59Z",
-      "title": "Men's This Is My Rowing Pajama Shirt Funny Hobbyist Sleepwear Gift T-Shirt",
-      "brand": "Mademark",
-      "image": "https://m.media-amazon.com/images/I/61nCrnLPuUL._AC_UL320_.jpg",
-      "price": "$12.99",
-      "price_value": 12.99,
-      "url": "https://www.amazon.com/dp/B0HQ7R3HPQ",
-      "search_position": null,
-      "sponsored": false,
-      "bsr": 1278947,
-      "bsr_category": "Clothing, Shoes & Jewelry",
-      "sub_ranks": [
-        {
-          "rank": 299398,
-          "category": "Men's Novelty T-Shirts"
-        },
-        {
-          "rank": 410698,
-          "category": "Men's Fashion"
-        }
-      ],
-      "date_first_available": "2026-11-03",
-      "date_first_available_raw": "November 3, 2026",
-      "last_checked": "2026-11-30T04:46:39Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:46:39Z",
-      "bsr_first_seen": "2026-11-16T23:54:37Z",
-      "bsr_history": [
-        {
-          "t": "2026-11-16T23:54:37Z",
-          "bsr": 1306251
-        },
-        {
-          "t": "2026-11-30T04:46:39Z",
-          "bsr": 1278947
-        }
-      ]
-    },
-    {
       "asin": "B0HRQ6GCTR",
       "first_seen": "2026-11-20T22:25:01Z",
       "title": "Vinyl St Nick Funny Santa Claus Vinyl Record Lover Christmas Long Sleeve T-Shirt",
@@ -3801,7 +5225,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HRX9QGLV",
-      "search_position": 45,
+      "search_position": null,
       "sponsored": false,
       "brand": "All Is Calm That Is Suspicious Xmas Teacher",
       "bsr": 1288296,
@@ -3873,7 +5297,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HS8G5RSF",
-      "search_position": 29,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Office Christmas Humor Gifts",
       "bsr": 1295833,
@@ -4089,7 +5513,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HR1DBQCQ",
-      "search_position": 88,
+      "search_position": null,
       "sponsored": false,
       "brand": "JD Habibi Call Me Senator 2026 Funny Midterm",
       "bsr": 1321788,
@@ -4154,50 +5578,6 @@
         {
           "t": "2026-11-29T00:53:24Z",
           "bsr": 1327742
-        }
-      ]
-    },
-    {
-      "asin": "B0HQ1M4XBR",
-      "first_seen": "2026-11-16T23:52:59Z",
-      "title": "Kids Birthday Boy 9 Years Race Car 9th Birthday Racing Car Performance T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71439Negm1L._AC_UL320_.jpg",
-      "price": "$20.99",
-      "price_value": 20.99,
-      "url": "https://www.amazon.com/dp/B0HQ1M4XBR",
-      "search_position": null,
-      "sponsored": false,
-      "brand": "Funny Racing Birthday Boys Party Outfit",
-      "bsr": 1331386,
-      "bsr_category": "Clothing, Shoes & Jewelry",
-      "sub_ranks": [
-        {
-          "rank": 65318,
-          "category": "Boys' Novelty T-Shirts"
-        },
-        {
-          "rank": 66277,
-          "category": "Girls' Novelty T-Shirts"
-        },
-        {
-          "rank": 132013,
-          "category": "Men's Novelty T-Shirts"
-        }
-      ],
-      "date_first_available": "2026-11-01",
-      "date_first_available_raw": "November 1, 2026",
-      "last_checked": "2026-11-30T04:46:57Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:46:57Z",
-      "bsr_first_seen": "2026-11-16T23:55:06Z",
-      "bsr_history": [
-        {
-          "t": "2026-11-16T23:55:06Z",
-          "bsr": 3305133
-        },
-        {
-          "t": "2026-11-30T04:46:57Z",
-          "bsr": 1331386
         }
       ]
     },
@@ -4426,6 +5806,46 @@
       ]
     },
     {
+      "asin": "B0HSVC3T3S",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Jimothy Raccoon Festive and Feral Funny Christmas Men Women T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/81bSUkr1iYL._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HSVC3T3S",
+      "search_position": 44,
+      "sponsored": false,
+      "brand": "Funny Christmas Jimothy Raccoon Meme shirts",
+      "bsr": 1367339,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 26733,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 120462,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 138363,
+          "category": "Boys' Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:38:15Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:38:15Z",
+      "bsr_first_seen": "2026-12-01T12:38:15Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:38:15Z",
+          "bsr": 1367339
+        }
+      ]
+    },
+    {
       "asin": "B0HQ2NWPLM",
       "first_seen": "2026-11-24T04:36:57Z",
       "title": "I'm Not an Elf I'm Just Short Funny Christmas Long Sleeve T-Shirt",
@@ -4545,7 +5965,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HQDCFNSW",
-      "search_position": 125,
+      "search_position": 128,
       "sponsored": false,
       "brand": "Funny & Cute Christmas 2026 Gifts",
       "bsr": 1388248,
@@ -4642,6 +6062,154 @@
         {
           "t": "2026-11-27T23:48:31Z",
           "bsr": 1449390
+        }
+      ]
+    },
+    {
+      "asin": "B0HSRPLTSP",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Women's Rock Paper Scissors Title Fight Distressed Funny Cat Lover T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/81A-ZrUZoLL._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HSRPLTSP",
+      "search_position": 69,
+      "sponsored": false,
+      "bsr": 1458061,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 39719,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:41:33Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:41:33Z",
+      "bsr_first_seen": "2026-12-01T12:41:33Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:41:33Z",
+          "bsr": 1458061
+        }
+      ]
+    },
+    {
+      "asin": "B0HSTS62R7",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Christmas Baseball Snowman Boys Baseball Christmas Men Kids T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71mTNk4TjvL._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HSTS62R7",
+      "search_position": 48,
+      "sponsored": false,
+      "brand": "Christmas Baseball Shirt Kids Boys Pajamas",
+      "bsr": 1458139,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 29974,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 131364,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 154701,
+          "category": "Boys' Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:38:51Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:38:51Z",
+      "bsr_first_seen": "2026-12-01T12:38:51Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:38:51Z",
+          "bsr": 1458139
+        }
+      ]
+    },
+    {
+      "asin": "B0HSZS4FX1",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Christmas Game Day Gingerbread Man Santa Hat Xmas Football T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/81hrmYrTrDL._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HSZS4FX1",
+      "search_position": 21,
+      "sponsored": false,
+      "brand": "Funny Gingerbread Man Pajamas & PJs Xmas Holiday",
+      "bsr": 1458279,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 29991,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 154728,
+          "category": "Boys' Fashion"
+        },
+        {
+          "rank": 873123,
+          "category": "Women's Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-26",
+      "date_first_available_raw": "November 26, 2026",
+      "last_checked": "2026-12-01T12:35:15Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:35:15Z",
+      "bsr_first_seen": "2026-12-01T12:35:15Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:35:15Z",
+          "bsr": 1458279
+        }
+      ]
+    },
+    {
+      "asin": "B0HT3KSKBT",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "I'm Here for The Lights Mothman Cryptid Christmas Holiday T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/81CCzRGuvwL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HT3KSKBT",
+      "search_position": 14,
+      "sponsored": false,
+      "brand": "Funny Cryptid Christmas Mothman Yule Christmas",
+      "bsr": 1458325,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 30001,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 39749,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-27",
+      "date_first_available_raw": "November 27, 2026",
+      "last_checked": "2026-12-01T12:34:16Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:34:16Z",
+      "bsr_first_seen": "2026-12-01T12:34:16Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:34:16Z",
+          "bsr": 1458325
         }
       ]
     },
@@ -4801,7 +6369,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HRQSTW22",
-      "search_position": 50,
+      "search_position": null,
       "sponsored": false,
       "brand": "Christmas Leopard Santa Face PJ Tee",
       "bsr": 1485089,
@@ -4837,7 +6405,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HSK3SSPS",
-      "search_position": 17,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Family Humor Mom Dad Favorite Child Tee",
       "bsr": 1485960,
@@ -4873,7 +6441,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HSN7N21M",
-      "search_position": 11,
+      "search_position": null,
       "sponsored": false,
       "brand": "Christmas FA (LA)8 Math Teacher Xmas Pajamas Humor",
       "bsr": 1486066,
@@ -5046,6 +6614,42 @@
         {
           "t": "2026-11-23T04:17:23Z",
           "bsr": 1498223
+        }
+      ]
+    },
+    {
+      "asin": "B0HQSXR6KY",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Fluff Around and Find Out Funny Rabbit Bunny Graphic Pun Art Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71YV8O-nVcL._AC_UL320_.jpg",
+      "price": "$25.00",
+      "price_value": 25.0,
+      "url": "https://www.amazon.com/dp/B0HQSXR6KY",
+      "search_position": 102,
+      "sponsored": false,
+      "brand": "Fluff Around And Find Out Funny Rabbit Bunny Merch",
+      "bsr": 1503595,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 138465,
+          "category": "Women's Novelty T-Shirts"
+        },
+        {
+          "rank": 157680,
+          "category": "Men's Novelty T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-07",
+      "date_first_available_raw": "November 7, 2026",
+      "last_checked": "2026-12-01T12:45:37Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:45:37Z",
+      "bsr_first_seen": "2026-12-01T12:45:37Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:45:37Z",
+          "bsr": 1503595
         }
       ]
     },
@@ -5273,7 +6877,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HRPXQF7C",
-      "search_position": 55,
+      "search_position": null,
       "sponsored": false,
       "brand": "Flooring Installer Hourly Rate Gifts",
       "bsr": 1547519,
@@ -5345,7 +6949,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HS18D74T",
-      "search_position": 40,
+      "search_position": null,
       "sponsored": false,
       "brand": "Sea Creatures Krill Ocean Crustacean Humor",
       "bsr": 1547713,
@@ -5493,7 +7097,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HRQ3NXX1",
-      "search_position": 52,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Eww People Christmas Santa Introvert Tee",
       "bsr": 1553712,
@@ -5533,7 +7137,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HRPJ9ZJP",
-      "search_position": 53,
+      "search_position": null,
       "sponsored": false,
       "brand": "Christmas Office Boss Humor Fng",
       "bsr": 1559017,
@@ -5821,7 +7425,7 @@
       "price": "$22.99",
       "price_value": 22.99,
       "url": "https://www.amazon.com/dp/B0HQYV8HJF",
-      "search_position": 92,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Data Analyst Christmas Office Humor Co",
       "bsr": 1569076,
@@ -6589,7 +8193,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0HQQ5VL23",
-      "search_position": 105,
+      "search_position": null,
       "sponsored": false,
       "brand": "Rude Birds Middle Finger Flip Off Adult Humor Tees",
       "bsr": 1617668,
@@ -6629,7 +8233,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HSJC7WXC",
-      "search_position": 19,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Squirrel Lover & Woodland Wildlife Gifts",
       "bsr": 1618745,
@@ -6694,6 +8298,42 @@
       ]
     },
     {
+      "asin": "B0HSL6378N",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "At My Age I Don't Sleep I Nap Between Pee Breaks T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61cbFRBr7iL._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HSL6378N",
+      "search_position": 89,
+      "sponsored": false,
+      "brand": "Funny At My Age I Don't Sleep I Nap Between Pee",
+      "bsr": 1631598,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 33855,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 44753,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-22",
+      "date_first_available_raw": "November 22, 2026",
+      "last_checked": "2026-12-01T12:44:24Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:44:24Z",
+      "bsr_first_seen": "2026-12-01T12:44:24Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:44:24Z",
+          "bsr": 1631598
+        }
+      ]
+    },
+    {
       "asin": "B0HQNSCBMT",
       "first_seen": "2026-11-21T21:15:40Z",
       "title": "Vintage Style Design Popular Music Bands of The 90's Band Long Sleeve T-Shirt",
@@ -6701,7 +8341,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HQNSCBMT",
-      "search_position": null,
+      "search_position": 109,
       "sponsored": false,
       "brand": "Vintage Style Design Music Bands of The 90's Funny",
       "bsr": 1645320,
@@ -7029,7 +8669,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HSVY2HY7",
-      "search_position": 6,
+      "search_position": 37,
       "sponsored": false,
       "brand": "Krampus Boop Yule Cat Merry Xmas Women Men Kids",
       "bsr": 1703496,
@@ -7206,46 +8846,6 @@
       ]
     },
     {
-      "asin": "B0HP451MXC",
-      "first_seen": "2026-11-17T05:23:26Z",
-      "title": "Leopard Turkey Drinking Coffee Women Thanksgiving Funny Long Sleeve T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71NAxiWHLTL._AC_UL320_.jpg",
-      "price": "$21.99",
-      "price_value": 21.99,
-      "url": "https://www.amazon.com/dp/B0HP451MXC",
-      "search_position": null,
-      "sponsored": false,
-      "brand": "Funny Leopard Turkey Drinking Coffee",
-      "bsr": 1732928,
-      "bsr_category": "Clothing, Shoes & Jewelry",
-      "sub_ranks": [
-        {
-          "rank": 176832,
-          "category": "Women's Novelty T-Shirts"
-        },
-        {
-          "rank": 200076,
-          "category": "Men's Novelty T-Shirts"
-        }
-      ],
-      "date_first_available": "2026-10-23",
-      "date_first_available_raw": "October 23, 2026",
-      "last_checked": "2026-11-30T04:48:22Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:48:22Z",
-      "bsr_first_seen": "2026-11-17T05:25:50Z",
-      "bsr_history": [
-        {
-          "t": "2026-11-17T05:25:50Z",
-          "bsr": 1818368
-        },
-        {
-          "t": "2026-11-30T04:48:22Z",
-          "bsr": 1732928
-        }
-      ]
-    },
-    {
       "asin": "B0HRJ186W6",
       "first_seen": "2026-11-27T13:14:49Z",
       "title": "Funny Labrador Christmas Selfie Santa Sneaking Milk Long Sleeve T-Shirt",
@@ -7253,7 +8853,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HRJ186W6",
-      "search_position": 63,
+      "search_position": null,
       "sponsored": false,
       "brand": "Labrador Christmas Selfie Santa Milk Humor Tees",
       "bsr": 1743490,
@@ -7394,6 +8994,114 @@
         {
           "t": "2026-11-25T03:15:43Z",
           "bsr": 1762499
+        }
+      ]
+    },
+    {
+      "asin": "B0HSNRDV2M",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Probable Claus Ugly Christmas Sweater Mugshot Santa Holiday T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/818l70UeYAL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HSNRDV2M",
+      "search_position": 81,
+      "sponsored": false,
+      "brand": "Funny Holiday Gift Mugshot Santa Christmas Pjs",
+      "bsr": 1764048,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 38579,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 49154,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-23",
+      "date_first_available_raw": "November 23, 2026",
+      "last_checked": "2026-12-01T12:43:09Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:43:09Z",
+      "bsr_first_seen": "2026-12-01T12:43:09Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:43:09Z",
+          "bsr": 1764048
+        }
+      ]
+    },
+    {
+      "asin": "B0HSV39PPM",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Funny Christmas Cat Camper Litter's Full Holiday Long Sleeve T-Shirt",
+      "brand": "Twisted T's",
+      "image": "https://m.media-amazon.com/images/I/71ifmXxoR-L._AC_UL320_.jpg",
+      "price": "$22.99",
+      "price_value": 22.99,
+      "url": "https://www.amazon.com/dp/B0HSV39PPM",
+      "search_position": 47,
+      "sponsored": false,
+      "bsr": 1764207,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 184105,
+          "category": "Women's Novelty T-Shirts"
+        },
+        {
+          "rank": 207777,
+          "category": "Men's Novelty T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:38:43Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:38:43Z",
+      "bsr_first_seen": "2026-12-01T12:38:43Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:38:43Z",
+          "bsr": 1764207
+        }
+      ]
+    },
+    {
+      "asin": "B0HSY3BBRS",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "I May Look Calm But I've Slapped You Funny Frog Sarcastic T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71T54i92XLL._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HSY3BBRS",
+      "search_position": 26,
+      "sponsored": false,
+      "brand": "Funny Frog Sarcastic Sassy Mom Humor Apparel",
+      "bsr": 1764314,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 38620,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 49195,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-26",
+      "date_first_available_raw": "November 26, 2026",
+      "last_checked": "2026-12-01T12:35:51Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:35:51Z",
+      "bsr_first_seen": "2026-12-01T12:35:51Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:35:51Z",
+          "bsr": 1764314
         }
       ]
     },
@@ -7720,7 +9428,7 @@
       "price": "$23.99",
       "price_value": 23.99,
       "url": "https://www.amazon.com/dp/B0HQPGS3PJ",
-      "search_position": null,
+      "search_position": 107,
       "sponsored": false,
       "brand": "Not The Worst Employee Christmas Office Sweater",
       "bsr": 1803210,
@@ -7756,7 +9464,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HQTN4CBJ",
-      "search_position": 98,
+      "search_position": null,
       "sponsored": false,
       "brand": "Merry Dogs Men Women Kids Christmas Outfits",
       "bsr": 1804534,
@@ -7832,7 +9540,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HR5TF49K",
-      "search_position": 80,
+      "search_position": null,
       "sponsored": false,
       "brand": "Papa Latke Hanukkah Family Pajama Dad Matching",
       "bsr": 1810892,
@@ -8084,7 +9792,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HQCWSV2K",
-      "search_position": 127,
+      "search_position": 130,
       "sponsored": false,
       "brand": "Funny Quantum Physics Science Humor Tee Shirt",
       "bsr": 1825781,
@@ -8156,7 +9864,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HRDXC1RD",
-      "search_position": 67,
+      "search_position": null,
       "sponsored": false,
       "brand": "Cute Giraffe Christmas Xmas Apparel",
       "bsr": 1914316,
@@ -8192,7 +9900,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HS4X18V3",
-      "search_position": 36,
+      "search_position": null,
       "sponsored": false,
       "brand": "Verity Memes",
       "bsr": 1933478,
@@ -8297,6 +10005,78 @@
       ]
     },
     {
+      "asin": "B0HQF39QX2",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Yo Ho Ho Pirate Santa Funny Nautical Christmas Captain Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/817RGcvS4xL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HQF39QX2",
+      "search_position": 124,
+      "sponsored": false,
+      "brand": "Nautical Christmas Pirate Humor",
+      "bsr": 1981380,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 211799,
+          "category": "Women's Novelty T-Shirts"
+        },
+        {
+          "rank": 238579,
+          "category": "Men's Novelty T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-05",
+      "date_first_available_raw": "November 5, 2026",
+      "last_checked": "2026-12-01T12:46:09Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:46:09Z",
+      "bsr_first_seen": "2026-12-01T12:46:09Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:46:09Z",
+          "bsr": 1981380
+        }
+      ]
+    },
+    {
+      "asin": "B0HSVDVYDY",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Gingerbread Man Cookie My Butt Hurts Funny Christmas Tees T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71mtUPXSYTL._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HSVDVYDY",
+      "search_position": 45,
+      "sponsored": false,
+      "brand": "Funny Gingerbread Man Cookie Christmas",
+      "bsr": 1982803,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 43947,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 1198707,
+          "category": "Women's Fashion"
+        }
+      ],
+      "date_first_available": "2026-11-25",
+      "date_first_available_raw": "November 25, 2026",
+      "last_checked": "2026-12-01T12:38:25Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:38:25Z",
+      "bsr_first_seen": "2026-12-01T12:38:25Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:38:25Z",
+          "bsr": 1982803
+        }
+      ]
+    },
+    {
       "asin": "B0HQFFPKC7",
       "first_seen": "2026-11-25T23:50:16Z",
       "title": "Did You Put in A Ticket Ugly Christmas Computer Tech Support Long Sleeve T-Shirt",
@@ -8304,7 +10084,7 @@
       "price": "$23.99",
       "price_value": 23.99,
       "url": "https://www.amazon.com/dp/B0HQFFPKC7",
-      "search_position": 122,
+      "search_position": 125,
       "sponsored": false,
       "brand": "Did You Put In A Ticket Computer Support Christmas",
       "bsr": 2019680,
@@ -8340,7 +10120,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HQJWKC13",
-      "search_position": 117,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Meme Pigeon Aura Farm Graphic",
       "bsr": 2020341,
@@ -8380,7 +10160,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HS88HWPL",
-      "search_position": 32,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Irish Christmas Santa Shamrock Holiday Gifts",
       "bsr": 2028656,
@@ -8488,7 +10268,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HR5TJPB9",
-      "search_position": 79,
+      "search_position": null,
       "sponsored": false,
       "brand": "Rocking Humor Skeleton Christmas Men Women Shirt",
       "bsr": 2084089,
@@ -8560,7 +10340,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HR1H78N1",
-      "search_position": 87,
+      "search_position": null,
       "sponsored": false,
       "brand": "Christmas Nice Naughty List Holiday Co.",
       "bsr": 2108703,
@@ -8636,7 +10416,7 @@
       "price": "$25.99",
       "price_value": 25.99,
       "url": "https://www.amazon.com/dp/B0HQTNMG79",
-      "search_position": null,
+      "search_position": 100,
       "sponsored": false,
       "brand": "JD Habibi funny meme Shirt",
       "bsr": 2150936,
@@ -8661,46 +10441,6 @@
         {
           "t": "2026-11-29T00:54:07Z",
           "bsr": 2150936
-        }
-      ]
-    },
-    {
-      "asin": "B0HPSV99SX",
-      "first_seen": "2026-11-16T23:52:59Z",
-      "title": "It's Thanksgiving Time to Give Everyone the Bird Funny Long Sleeve T-Shirt",
-      "brand": "Funny Thanksgiving Turkey Humor",
-      "image": "https://m.media-amazon.com/images/I/71OVPJnyiEL._AC_UL320_.jpg",
-      "price": "$20.99",
-      "price_value": 20.99,
-      "url": "https://www.amazon.com/dp/B0HPSV99SX",
-      "search_position": null,
-      "sponsored": false,
-      "bsr": 2184873,
-      "bsr_category": "Clothing, Shoes & Jewelry",
-      "sub_ranks": [
-        {
-          "rank": 238546,
-          "category": "Women's Novelty T-Shirts"
-        },
-        {
-          "rank": 268091,
-          "category": "Men's Novelty T-Shirts"
-        }
-      ],
-      "date_first_available": "2026-10-30",
-      "date_first_available_raw": "October 30, 2026",
-      "last_checked": "2026-11-30T04:47:03Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:47:03Z",
-      "bsr_first_seen": "2026-11-16T23:55:29Z",
-      "bsr_history": [
-        {
-          "t": "2026-11-16T23:55:29Z",
-          "bsr": 1819548
-        },
-        {
-          "t": "2026-11-30T04:47:03Z",
-          "bsr": 2184873
         }
       ]
     },
@@ -8741,42 +10481,38 @@
       ]
     },
     {
-      "asin": "B0HR455CM2",
-      "first_seen": "2026-11-17T05:23:26Z",
-      "title": "Women's Thankful for You F ckers Funny Thanksgiving for Men Women V-Neck T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71J470wDRyL._AC_UL320_.jpg",
-      "price": "$17.99",
-      "price_value": 17.99,
-      "url": "https://www.amazon.com/dp/B0HR455CM2",
-      "search_position": null,
+      "asin": "B0HSRCR98R",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Deck The Halls and Not Your Customers Funny Christmas T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61ruLTIB-jL._AC_UL320_.jpg",
+      "price": "$15.99",
+      "price_value": 15.99,
+      "url": "https://www.amazon.com/dp/B0HSRCR98R",
+      "search_position": 68,
       "sponsored": false,
-      "brand": "Funny Thankful For You Fuckers Tee Shirt",
-      "bsr": 2302622,
+      "brand": "Funny Christmas Retail Customer Service Humor",
+      "bsr": 2220956,
       "bsr_category": "Clothing, Shoes & Jewelry",
       "sub_ranks": [
         {
-          "rank": 257134,
-          "category": "Women's Novelty T-Shirts"
+          "rank": 49785,
+          "category": "Men's T-Shirts"
         },
         {
-          "rank": 1401585,
-          "category": "Women's Fashion"
+          "rank": 63540,
+          "category": "Women's T-Shirts"
         }
       ],
-      "date_first_available": "2026-11-10",
-      "date_first_available_raw": "November 10, 2026",
-      "last_checked": "2026-11-30T04:47:22Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:47:22Z",
-      "bsr_first_seen": "2026-11-17T05:24:01Z",
+      "date_first_available": "2026-11-24",
+      "date_first_available_raw": "November 24, 2026",
+      "last_checked": "2026-12-01T12:41:23Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:41:23Z",
+      "bsr_first_seen": "2026-12-01T12:41:23Z",
       "bsr_history": [
         {
-          "t": "2026-11-17T05:24:01Z",
-          "bsr": 668485
-        },
-        {
-          "t": "2026-11-30T04:47:22Z",
-          "bsr": 2302622
+          "t": "2026-12-01T12:41:23Z",
+          "bsr": 2220956
         }
       ]
     },
@@ -8861,7 +10597,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0HR39BD88",
-      "search_position": 85,
+      "search_position": null,
       "sponsored": false,
       "bsr": 2389141,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -8896,7 +10632,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HQTLVBVP",
-      "search_position": 102,
+      "search_position": null,
       "sponsored": false,
       "brand": "Proud Family Varsity Co",
       "bsr": 2412588,
@@ -8968,7 +10704,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HQXXVV9N",
-      "search_position": 93,
+      "search_position": null,
       "sponsored": false,
       "brand": "Moose T-Rex Gifts For Women And Men",
       "bsr": 2435997,
@@ -9156,7 +10892,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HQPC1QMP",
-      "search_position": null,
+      "search_position": 110,
       "sponsored": false,
       "brand": "Catholic Saint Anthony Humor Gifts",
       "bsr": 2600972,
@@ -9193,7 +10929,7 @@
       "price": "$22.99",
       "price_value": 22.99,
       "url": "https://www.amazon.com/dp/B0HRZSR8JC",
-      "search_position": 44,
+      "search_position": null,
       "sponsored": false,
       "bsr": 2615490,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -9228,7 +10964,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HR9WJLFF",
-      "search_position": 71,
+      "search_position": null,
       "sponsored": false,
       "brand": "Abdul El-Sayed Habibi Christmas Tops 3",
       "bsr": 2615554,
@@ -9340,7 +11076,7 @@
       "price": "$24.99",
       "price_value": 24.99,
       "url": "https://www.amazon.com/dp/B0HQTTBBCT",
-      "search_position": 99,
+      "search_position": 97,
       "sponsored": false,
       "brand": "Ho Ho Holy Shit What A Year Skeleton Santa Xmas",
       "bsr": 2703529,
@@ -9376,7 +11112,7 @@
       "price": "$15.99",
       "price_value": 15.99,
       "url": "https://www.amazon.com/dp/B0HR7TQCH2",
-      "search_position": 74,
+      "search_position": null,
       "sponsored": false,
       "brand": "Blox Monster Dandy",
       "bsr": 2722934,
@@ -9441,6 +11177,42 @@
         {
           "t": "2026-11-29T12:46:01Z",
           "bsr": 2744819
+        }
+      ]
+    },
+    {
+      "asin": "B0HQQ423FD",
+      "first_seen": "2026-12-01T12:32:23Z",
+      "title": "Blue Tsunami 2026 Blue Wave Funny US Elections 2026 Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71tmcmhUByL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HQQ423FD",
+      "search_position": 104,
+      "sponsored": false,
+      "brand": "Blue Tsunami Funny Democrats Blue Wave 2026 Shirt",
+      "bsr": 2774225,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 320526,
+          "category": "Women's Novelty T-Shirts"
+        },
+        {
+          "rank": 360105,
+          "category": "Men's Novelty T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-11-06",
+      "date_first_available_raw": "November 6, 2026",
+      "last_checked": "2026-12-01T12:45:52Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-01T12:45:52Z",
+      "bsr_first_seen": "2026-12-01T12:45:52Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-01T12:45:52Z",
+          "bsr": 2774225
         }
       ]
     },
@@ -9561,46 +11333,6 @@
       ]
     },
     {
-      "asin": "B0HR1D5CD4",
-      "first_seen": "2026-11-16T23:52:59Z",
-      "title": "JD Habibi Long Sleeve T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71BHDxIbK6L._AC_UL320_.jpg",
-      "price": "$21.99",
-      "price_value": 21.99,
-      "url": "https://www.amazon.com/dp/B0HR1D5CD4",
-      "search_position": null,
-      "sponsored": false,
-      "brand": "Funny JD Habibi Vintage",
-      "bsr": 2844364,
-      "bsr_category": "Clothing, Shoes & Jewelry",
-      "sub_ranks": [
-        {
-          "rank": 335208,
-          "category": "Women's Novelty T-Shirts"
-        },
-        {
-          "rank": 375661,
-          "category": "Men's Novelty T-Shirts"
-        }
-      ],
-      "date_first_available": "2026-11-09",
-      "date_first_available_raw": "November 9, 2026",
-      "last_checked": "2026-11-30T04:46:22Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:46:22Z",
-      "bsr_first_seen": "2026-11-16T23:54:02Z",
-      "bsr_history": [
-        {
-          "t": "2026-11-16T23:54:02Z",
-          "bsr": 1179411
-        },
-        {
-          "t": "2026-11-30T04:46:22Z",
-          "bsr": 2844364
-        }
-      ]
-    },
-    {
       "asin": "B0HR1D4NVD",
       "first_seen": "2026-11-23T04:16:18Z",
       "title": "Women's Dark Gothic Christmas Folklore Krampus Yule Cat Mari Lwyd V-Neck T-Shirt",
@@ -9716,7 +11448,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HQWLRZQV",
-      "search_position": 95,
+      "search_position": null,
       "sponsored": false,
       "brand": "Slide Section Co",
       "bsr": 2935362,
@@ -9753,7 +11485,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0HRQTQTZM",
-      "search_position": 49,
+      "search_position": null,
       "sponsored": false,
       "bsr": 2947598,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -9861,46 +11593,6 @@
       ]
     },
     {
-      "asin": "B0HPK2NB4X",
-      "first_seen": "2026-11-16T23:52:59Z",
-      "title": "Bartender Bar Humor Long Sleeve T-Shirt",
-      "brand": "Funny Bartender Gifts",
-      "image": "https://m.media-amazon.com/images/I/71pukPi8kkL._AC_UL320_.jpg",
-      "price": "$29.99",
-      "price_value": 29.99,
-      "url": "https://www.amazon.com/dp/B0HPK2NB4X",
-      "search_position": null,
-      "sponsored": false,
-      "bsr": 3032198,
-      "bsr_category": "Clothing, Shoes & Jewelry",
-      "sub_ranks": [
-        {
-          "rank": 364040,
-          "category": "Women's Novelty T-Shirts"
-        },
-        {
-          "rank": 407537,
-          "category": "Men's Novelty T-Shirts"
-        }
-      ],
-      "date_first_available": "2026-10-28",
-      "date_first_available_raw": "October 28, 2026",
-      "last_checked": "2026-11-30T04:47:13Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:47:13Z",
-      "bsr_first_seen": "2026-11-16T23:55:47Z",
-      "bsr_history": [
-        {
-          "t": "2026-11-16T23:55:47Z",
-          "bsr": 1305092
-        },
-        {
-          "t": "2026-11-30T04:47:13Z",
-          "bsr": 3032198
-        }
-      ]
-    },
-    {
       "asin": "B0HRL7691V",
       "first_seen": "2026-11-29T22:18:52Z",
       "title": "Santa Disc Golf Ugly Christmas Sweater Disc Golfer Long Sleeve T-Shirt",
@@ -9909,7 +11601,7 @@
       "price": "$23.99",
       "price_value": 23.99,
       "url": "https://www.amazon.com/dp/B0HRL7691V",
-      "search_position": 60,
+      "search_position": null,
       "sponsored": false,
       "bsr": 3115615,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -10052,7 +11744,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HQCLJHZS",
-      "search_position": 129,
+      "search_position": null,
       "sponsored": false,
       "brand": "Physical Therapy Christmas Tee Winter Xmas Pajamas",
       "bsr": 3246797,
@@ -10413,46 +12105,6 @@
       ]
     },
     {
-      "asin": "B0HQN36KY4",
-      "first_seen": "2026-11-17T05:23:26Z",
-      "title": "Women's Winedeer Funny Christmas Wine Lover V-Neck T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/6154ffbXxxL._AC_UL320_.jpg",
-      "price": "$20.99",
-      "price_value": 20.99,
-      "url": "https://www.amazon.com/dp/B0HQN36KY4",
-      "search_position": null,
-      "sponsored": false,
-      "brand": "Reindeer Christmas Wine",
-      "bsr": 3928570,
-      "bsr_category": "Clothing, Shoes & Jewelry",
-      "sub_ranks": [
-        {
-          "rank": 504150,
-          "category": "Women's Novelty T-Shirts"
-        },
-        {
-          "rank": 2470166,
-          "category": "Women's Fashion"
-        }
-      ],
-      "date_first_available": "2026-11-06",
-      "date_first_available_raw": "November 6, 2026",
-      "last_checked": "2026-11-30T04:47:40Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:47:40Z",
-      "bsr_first_seen": "2026-11-17T05:24:33Z",
-      "bsr_history": [
-        {
-          "t": "2026-11-17T05:24:33Z",
-          "bsr": 1024604
-        },
-        {
-          "t": "2026-11-30T04:47:40Z",
-          "bsr": 3928570
-        }
-      ]
-    },
-    {
       "asin": "B0HQZ2WYJY",
       "first_seen": "2026-11-17T17:08:56Z",
       "title": "Medical Assistant Funny MA Coffee Racoon Leopard Women Cute Premium Tri-Blend T-Shirt",
@@ -10493,86 +12145,6 @@
         {
           "t": "2026-11-30T04:48:31Z",
           "bsr": 3928685
-        }
-      ]
-    },
-    {
-      "asin": "B0HQ5G8S3P",
-      "first_seen": "2026-11-16T23:52:59Z",
-      "title": "Christmas Parde with Sunglasses and Santa Hat Long Sleeve T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71ykYUDE7ZL._AC_UL320_.jpg",
-      "price": "$23.99",
-      "price_value": 23.99,
-      "url": "https://www.amazon.com/dp/B0HQ5G8S3P",
-      "search_position": null,
-      "sponsored": false,
-      "brand": "Funny Christmas Animals Festive Vibes",
-      "bsr": 4051085,
-      "bsr_category": "Clothing, Shoes & Jewelry",
-      "sub_ranks": [
-        {
-          "rank": 523426,
-          "category": "Women's Novelty T-Shirts"
-        },
-        {
-          "rank": 581844,
-          "category": "Men's Novelty T-Shirts"
-        }
-      ],
-      "date_first_available": "2026-11-02",
-      "date_first_available_raw": "November 2, 2026",
-      "last_checked": "2026-11-30T04:46:47Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:46:47Z",
-      "bsr_first_seen": "2026-11-16T23:54:56Z",
-      "bsr_history": [
-        {
-          "t": "2026-11-16T23:54:56Z",
-          "bsr": 1305692
-        },
-        {
-          "t": "2026-11-30T04:46:47Z",
-          "bsr": 4051085
-        }
-      ]
-    },
-    {
-      "asin": "B0HQ92R2MW",
-      "first_seen": "2026-11-16T23:52:59Z",
-      "title": "Cute Christmas Elephant with Gum and Santa Hat Long Sleeve T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71LBnBZYFcL._AC_UL320_.jpg",
-      "price": "$23.99",
-      "price_value": 23.99,
-      "url": "https://www.amazon.com/dp/B0HQ92R2MW",
-      "search_position": null,
-      "sponsored": false,
-      "brand": "Funny Christmas Animals Festive Vibes",
-      "bsr": 4051165,
-      "bsr_category": "Clothing, Shoes & Jewelry",
-      "sub_ranks": [
-        {
-          "rank": 523437,
-          "category": "Women's Novelty T-Shirts"
-        },
-        {
-          "rank": 581849,
-          "category": "Men's Novelty T-Shirts"
-        }
-      ],
-      "date_first_available": "2026-11-03",
-      "date_first_available_raw": "November 3, 2026",
-      "last_checked": "2026-11-30T04:46:31Z",
-      "checks": 2,
-      "bsr_checked_at": "2026-11-30T04:46:31Z",
-      "bsr_first_seen": "2026-11-16T23:54:27Z",
-      "bsr_history": [
-        {
-          "t": "2026-11-16T23:54:27Z",
-          "bsr": 1305861
-        },
-        {
-          "t": "2026-11-30T04:46:31Z",
-          "bsr": 4051165
         }
       ]
     },
