@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-19T22:42:33Z",
-  "run_started": "2026-12-19T22:37:53Z",
+  "last_updated": "2026-12-20T02:36:32Z",
+  "run_started": "2026-12-20T02:32:02Z",
   "source_url": "https://www.amazon.com/s?k=funny+shirt&rh=p_6%3AATVPDKIKX0DER&s=date-desc-rank&dc",
-  "count": 577,
+  "count": 592,
   "stats": {
     "search_results": 144,
-    "new_listings": 18,
-    "checked": 18,
-    "with_bsr": 7,
-    "no_bsr": 11,
+    "new_listings": 17,
+    "checked": 17,
+    "with_bsr": 15,
+    "no_bsr": 2,
     "blocked": true,
-    "watching": 78
+    "watching": 80
   },
   "shirts": [
     {
@@ -54,7 +54,7 @@
       "price": "$19.95",
       "price_value": 19.95,
       "url": "https://www.amazon.com/dp/B0HVVRGLF4",
-      "search_position": 69,
+      "search_position": 72,
       "sponsored": false,
       "bsr": 24274,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -1009,7 +1009,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HV9DRKWQ",
-      "search_position": 77,
+      "search_position": null,
       "sponsored": false,
       "brand": "Its Just One Dam Project After Another Beaver Tee",
       "bsr": 154914,
@@ -1130,6 +1130,42 @@
       ]
     },
     {
+      "asin": "B0HW9RDPK2",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "Couch Judge Funny Dancing Disco Ball Stars for Men Women T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71q7hcNDsiL._AC_UL320_.jpg",
+      "price": "$16.95",
+      "price_value": 16.95,
+      "url": "https://www.amazon.com/dp/B0HW9RDPK2",
+      "search_position": 20,
+      "sponsored": false,
+      "brand": "Retro Disco Ball Dancing for Men Women Outfit",
+      "bsr": 180221,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 2947,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 5017,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-15",
+      "date_first_available_raw": "December 15, 2026",
+      "last_checked": "2026-12-20T02:33:08Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:33:08Z",
+      "bsr_first_seen": "2026-12-20T02:33:08Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:33:08Z",
+          "bsr": 180221
+        }
+      ]
+    },
+    {
       "asin": "B0HV9BW7V7",
       "first_seen": "2026-12-15T17:13:23Z",
       "title": "Real Men Play with Their Weiners Funny Dachshund Dog Shirt T-Shirt",
@@ -1201,7 +1237,7 @@
       "price": "$15.99",
       "price_value": 15.99,
       "url": "https://www.amazon.com/dp/B0HVK95BXW",
-      "search_position": 120,
+      "search_position": 127,
       "sponsored": false,
       "brand": "Level Enough Pour The Wine RV Camping Car",
       "bsr": 206605,
@@ -1424,7 +1460,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HVKDPZXN",
-      "search_position": 124,
+      "search_position": 131,
       "sponsored": false,
       "brand": "Thanks Alfonso Funny Retro Name Humor Designs",
       "bsr": 224082,
@@ -2367,7 +2403,7 @@
       "price": "$19.96",
       "price_value": 19.96,
       "url": "https://www.amazon.com/dp/B0HVKFYCR3",
-      "search_position": 122,
+      "search_position": 129,
       "sponsored": false,
       "brand": "Funny Would You Rather Be A Seal",
       "bsr": 277458,
@@ -2659,7 +2695,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HVWC8HYH",
-      "search_position": 65,
+      "search_position": 68,
       "sponsored": false,
       "brand": "Favorite Rapper Alexander Hamilton Shirts",
       "bsr": 287853,
@@ -4067,7 +4103,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HW1VZ8CN",
-      "search_position": 38,
+      "search_position": 42,
       "sponsored": false,
       "brand": "I'm Gay Gambling All Year Shirt",
       "bsr": 337385,
@@ -6145,7 +6181,7 @@
       "price": "$18.94",
       "price_value": 18.94,
       "url": "https://www.amazon.com/dp/B0HVSN13H9",
-      "search_position": 80,
+      "search_position": 84,
       "sponsored": false,
       "brand": "Funny Fly Fishing Angler Men Shirt",
       "bsr": 416014,
@@ -6804,7 +6840,7 @@
       "price": "$15.89",
       "price_value": 15.89,
       "url": "https://www.amazon.com/dp/B0HVK7S6XH",
-      "search_position": 128,
+      "search_position": 134,
       "sponsored": false,
       "brand": "Funny Cat Humor Cancel My Plans Tees",
       "bsr": 444089,
@@ -7124,6 +7160,42 @@
       ]
     },
     {
+      "asin": "B0HVSMDCHX",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "I Just Want to Watch Hockey and Hang Out with My Dog Retro T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61TbWmiK6OL._AC_UL320_.jpg",
+      "price": "$15.99",
+      "price_value": 15.99,
+      "url": "https://www.amazon.com/dp/B0HVSMDCHX",
+      "search_position": 82,
+      "sponsored": false,
+      "brand": "I Just Want To Watch Hockey Hang Out With Dog Tees",
+      "bsr": 450104,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 10292,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 14266,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-12",
+      "date_first_available_raw": "December 12, 2026",
+      "last_checked": "2026-12-20T02:34:09Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:34:09Z",
+      "bsr_first_seen": "2026-12-20T02:34:09Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:34:09Z",
+          "bsr": 450104
+        }
+      ]
+    },
+    {
       "asin": "B0HV9FYD4K",
       "first_seen": "2026-12-11T04:52:22Z",
       "title": "Just The Tip I Promise - Funny Bow Hunter Archery (ON Back) T-Shirt",
@@ -7227,7 +7299,7 @@
       "price": "$13.99",
       "price_value": 13.99,
       "url": "https://www.amazon.com/dp/B0HVC9LVLM",
-      "search_position": 67,
+      "search_position": 70,
       "sponsored": false,
       "brand": "Festive Christmas Humor Designs",
       "bsr": 464456,
@@ -7779,7 +7851,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HW1YZHJT",
-      "search_position": 40,
+      "search_position": 44,
       "sponsored": false,
       "brand": "Funny True Crime Murder Shows Shirts",
       "bsr": 496935,
@@ -8079,7 +8151,7 @@
       "price": "$19.98",
       "price_value": 19.98,
       "url": "https://www.amazon.com/dp/B0HVHVCJNY",
-      "search_position": 143,
+      "search_position": null,
       "sponsored": false,
       "brand": "Trail Cam Deer Middle Finger Shirt",
       "bsr": 511304,
@@ -8104,6 +8176,42 @@
         {
           "t": "2026-12-16T09:03:58Z",
           "bsr": 511304
+        }
+      ]
+    },
+    {
+      "asin": "B0HW1Q368K",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "Well Feck Funny Irish Slang St Patricks Day Shamrock T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/619apMAD0+L._AC_UL320_.jpg",
+      "price": "$15.97",
+      "price_value": 15.97,
+      "url": "https://www.amazon.com/dp/B0HW1Q368K",
+      "search_position": 45,
+      "sponsored": false,
+      "brand": "Well Feck Irish Tee",
+      "bsr": 511454,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 12329,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 16583,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-14",
+      "date_first_available_raw": "December 14, 2026",
+      "last_checked": "2026-12-20T02:33:19Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:33:19Z",
+      "bsr_first_seen": "2026-12-20T02:33:19Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:33:19Z",
+          "bsr": 511454
         }
       ]
     },
@@ -8604,7 +8712,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0GK7JSLLW",
-      "search_position": 45,
+      "search_position": 49,
       "sponsored": false,
       "bsr": 539509,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -9034,7 +9142,7 @@
       "price": "$16.99",
       "price_value": 16.99,
       "url": "https://www.amazon.com/dp/B0HVPMS9SX",
-      "search_position": 95,
+      "search_position": null,
       "sponsored": false,
       "brand": "One in a Krillion Funny Krill Pun Father's Day",
       "bsr": 556597,
@@ -10657,6 +10765,42 @@
       ]
     },
     {
+      "asin": "B0HWB887DJ",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "This Drink Tastes Like Everyone Wants to Know My Opinion T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/614pqCxuEoL._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HWB887DJ",
+      "search_position": 18,
+      "sponsored": false,
+      "brand": "My Opinion on Israel Club",
+      "bsr": 667287,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 18278,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 22676,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-16",
+      "date_first_available_raw": "December 16, 2026",
+      "last_checked": "2026-12-20T02:32:59Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:32:59Z",
+      "bsr_first_seen": "2026-12-20T02:32:59Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:32:59Z",
+          "bsr": 667287
+        }
+      ]
+    },
+    {
       "asin": "B0HV9822SV",
       "first_seen": "2026-12-10T11:43:30Z",
       "title": "Funny Biker Skeleton Motorcycle Rider - Back Print T-Shirt",
@@ -11069,6 +11213,42 @@
       ]
     },
     {
+      "asin": "B0HWFBNNT2",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "Da Grandpa Cute Matching Family Reunion Vacation Squad Party T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61x0D5Z+jIL._AC_UL320_.jpg",
+      "price": "$13.98",
+      "price_value": 13.98,
+      "url": "https://www.amazon.com/dp/B0HWFBNNT2",
+      "search_position": 11,
+      "sponsored": false,
+      "brand": "Funny Family Matching Group Vacation Crew Shirt",
+      "bsr": 703032,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 19728,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 24111,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-16",
+      "date_first_available_raw": "December 16, 2026",
+      "last_checked": "2026-12-20T02:32:51Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:32:51Z",
+      "bsr_first_seen": "2026-12-20T02:32:51Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:32:51Z",
+          "bsr": 703032
+        }
+      ]
+    },
+    {
       "asin": "B0HV9RV6L1",
       "first_seen": "2026-12-13T08:15:36Z",
       "title": "Medieval Bayeux Tapestry, Quirky Historic Funny T-Shirt",
@@ -11175,7 +11355,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HVK2JCX5",
-      "search_position": 126,
+      "search_position": 132,
       "sponsored": false,
       "brand": "Vintage Gangster Santa And Reindeer Christmas Meme",
       "bsr": 705710,
@@ -11311,7 +11491,7 @@
       "price": "$15.99",
       "price_value": 15.99,
       "url": "https://www.amazon.com/dp/B0HVKMLB3B",
-      "search_position": 121,
+      "search_position": 128,
       "sponsored": false,
       "brand": "Grumpy Crow Morning Humor",
       "bsr": 714856,
@@ -11406,7 +11586,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HV9B7CTN",
-      "search_position": 140,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Beer Joke Shirts",
       "bsr": 726157,
@@ -11678,7 +11858,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HW23KJL6",
-      "search_position": 37,
+      "search_position": 41,
       "sponsored": false,
       "brand": "Cool Grandpas Ride Bikes Funny Cycling Grandpa",
       "bsr": 755635,
@@ -11803,6 +11983,42 @@
         {
           "t": "2026-12-12T19:05:42Z",
           "bsr": 769286
+        }
+      ]
+    },
+    {
+      "asin": "B0HVK33SXQ",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "Funny Vintage Racing Tortoise Turtle Helmet Goggles T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71Bbu9pBfuL._AC_UL320_.jpg",
+      "price": "$15.97",
+      "price_value": 15.97,
+      "url": "https://www.amazon.com/dp/B0HVK33SXQ",
+      "search_position": 62,
+      "sponsored": false,
+      "brand": "Funny Vintage Racing Tortoise Turtle Tee",
+      "bsr": 773044,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 22788,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 27162,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-10",
+      "date_first_available_raw": "December 10, 2026",
+      "last_checked": "2026-12-20T02:33:28Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:33:28Z",
+      "bsr_first_seen": "2026-12-20T02:33:28Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:33:28Z",
+          "bsr": 773044
         }
       ]
     },
@@ -12639,7 +12855,7 @@
       "price": "$13.38",
       "price_value": 13.38,
       "url": "https://www.amazon.com/dp/B0HVJWJ2FT",
-      "search_position": 112,
+      "search_position": 115,
       "sponsored": false,
       "brand": "Patrick Rabbit Meme Shirt",
       "bsr": 821004,
@@ -12664,6 +12880,46 @@
         {
           "t": "2026-12-19T02:51:42Z",
           "bsr": 821004
+        }
+      ]
+    },
+    {
+      "asin": "B0HVM9MV3D",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "Girl Dad Skeleton Tea Party Funny Father Daughter Moment Men T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/818SPRTEPUL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HVM9MV3D",
+      "search_position": 123,
+      "sponsored": false,
+      "brand": "Girl Dad Skeleton Tea Party Shirts",
+      "bsr": 823797,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 25017,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 71745,
+          "category": "Girls' Fashion"
+        },
+        {
+          "rank": 77197,
+          "category": "Boys' Fashion"
+        }
+      ],
+      "date_first_available": "2026-12-10",
+      "date_first_available_raw": "December 10, 2026",
+      "last_checked": "2026-12-20T02:34:46Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:34:46Z",
+      "bsr_first_seen": "2026-12-20T02:34:46Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:34:46Z",
+          "bsr": 823797
         }
       ]
     },
@@ -12711,7 +12967,7 @@
       "price": "$13.99",
       "price_value": 13.99,
       "url": "https://www.amazon.com/dp/B0HW1N6MNS",
-      "search_position": 36,
+      "search_position": 40,
       "sponsored": false,
       "brand": "Funny Fly Fishing Angler Men Shirt",
       "bsr": 826844,
@@ -12747,7 +13003,7 @@
       "price": "$13.38",
       "price_value": 13.38,
       "url": "https://www.amazon.com/dp/B0HW1RGC2W",
-      "search_position": 42,
+      "search_position": 46,
       "sponsored": false,
       "brand": "Funny Birdwatching Fellowship Of The Wing Shirts",
       "bsr": 826845,
@@ -12891,7 +13147,7 @@
       "price": "$16.99",
       "price_value": 16.99,
       "url": "https://www.amazon.com/dp/B0HVKDNG6G",
-      "search_position": 127,
+      "search_position": 133,
       "sponsored": false,
       "brand": "Funny Morning Humor",
       "bsr": 834172,
@@ -13214,7 +13470,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HW1WZWQW",
-      "search_position": 35,
+      "search_position": null,
       "sponsored": false,
       "brand": "Against All Odds I Continue To Frolic Raccoon Co.",
       "bsr": 868362,
@@ -13322,7 +13578,7 @@
       "price": "$13.99",
       "price_value": 13.99,
       "url": "https://www.amazon.com/dp/B0HVP8GTQX",
-      "search_position": 106,
+      "search_position": 107,
       "sponsored": false,
       "brand": "Tattoo Python Funny Bearded Dragon Reptile Art",
       "bsr": 874633,
@@ -13466,7 +13722,7 @@
       "price": "$18.97",
       "price_value": 18.97,
       "url": "https://www.amazon.com/dp/B0HW32THY4",
-      "search_position": 31,
+      "search_position": 36,
       "sponsored": false,
       "brand": "Funny Cocker Spaniel Dad Club Retro Dog Dad",
       "bsr": 886001,
@@ -13683,7 +13939,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HVM75H1D",
-      "search_position": null,
+      "search_position": 121,
       "sponsored": false,
       "bsr": 920255,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -13867,7 +14123,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HVMW2S17",
-      "search_position": 110,
+      "search_position": 112,
       "sponsored": false,
       "bsr": 933887,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -14082,7 +14338,7 @@
       "price": "$16.95",
       "price_value": 16.95,
       "url": "https://www.amazon.com/dp/B0HW211DLF",
-      "search_position": 39,
+      "search_position": 43,
       "sponsored": false,
       "brand": "Medieval History & Literature Humor",
       "bsr": 942538,
@@ -14118,7 +14374,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HVHVTQTL",
-      "search_position": 84,
+      "search_position": null,
       "sponsored": false,
       "brand": "Mama World Tour Gothic Metal Mom Motherhood Humor",
       "bsr": 944050,
@@ -14230,7 +14486,7 @@
       "price": "$13.99",
       "price_value": 13.99,
       "url": "https://www.amazon.com/dp/B0HVJW51GN",
-      "search_position": 131,
+      "search_position": 137,
       "sponsored": false,
       "brand": "Bruh Cavalier King Charles Spaniel Meme Vintage",
       "bsr": 950585,
@@ -14522,7 +14778,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HVJ8MW1F",
-      "search_position": 136,
+      "search_position": 142,
       "sponsored": false,
       "brand": "Funny Behind Every Smartass Daughter",
       "bsr": 983077,
@@ -14766,7 +15022,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HVVZDZYB",
-      "search_position": 70,
+      "search_position": 73,
       "sponsored": false,
       "brand": "Christmas Donkey Lights Funny Holiday Party TeeCo.",
       "bsr": 1011987,
@@ -14806,7 +15062,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HVTW1B98",
-      "search_position": 71,
+      "search_position": 74,
       "sponsored": false,
       "brand": "Funny 45 0 Beat The Team Up North Retro",
       "bsr": 1012068,
@@ -14842,7 +15098,7 @@
       "price": "$16.99",
       "price_value": 16.99,
       "url": "https://www.amazon.com/dp/B0HVJYPC2J",
-      "search_position": 132,
+      "search_position": 138,
       "sponsored": false,
       "brand": "I'll Be In My Office Funny Greenhouse Gardener",
       "bsr": 1013717,
@@ -14879,7 +15135,7 @@
       "price": "$22.99",
       "price_value": 22.99,
       "url": "https://www.amazon.com/dp/B0HVT2J2B5",
-      "search_position": 74,
+      "search_position": 78,
       "sponsored": false,
       "bsr": 1015041,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -14914,7 +15170,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HVFWBW6K",
-      "search_position": 60,
+      "search_position": 63,
       "sponsored": false,
       "brand": "Funny Snowman Expecting 6-8 Inches Tonight Adult",
       "bsr": 1023975,
@@ -15058,7 +15314,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HVR4JYP8",
-      "search_position": 87,
+      "search_position": 90,
       "sponsored": false,
       "brand": "Sarcastic Quote Funny Saying Outfit Men Women Tee",
       "bsr": 1030356,
@@ -15130,7 +15386,7 @@
       "price": "$22.00",
       "price_value": 22.0,
       "url": "https://www.amazon.com/dp/B0HVQMNKHD",
-      "search_position": 89,
+      "search_position": 92,
       "sponsored": false,
       "brand": "Gerald The Garden Gnome",
       "bsr": 1048385,
@@ -15234,7 +15490,7 @@
       "price": "$17.91",
       "price_value": 17.91,
       "url": "https://www.amazon.com/dp/B0HVHQLWNN",
-      "search_position": 138,
+      "search_position": null,
       "sponsored": false,
       "brand": "Medieval Norse Warrior Humor",
       "bsr": 1070160,
@@ -15303,7 +15559,7 @@
       "price": "$13.99",
       "price_value": 13.99,
       "url": "https://www.amazon.com/dp/B0HVFWCX6V",
-      "search_position": 141,
+      "search_position": null,
       "sponsored": false,
       "bsr": 1082733,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -15406,7 +15662,7 @@
       "price": "$13.45",
       "price_value": 13.45,
       "url": "https://www.amazon.com/dp/B0HVKYH3H9",
-      "search_position": null,
+      "search_position": 125,
       "sponsored": false,
       "bsr": 1158225,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -15477,7 +15733,7 @@
       "price": "$24.99",
       "price_value": 24.99,
       "url": "https://www.amazon.com/dp/B0HVSWHBBK",
-      "search_position": 75,
+      "search_position": 80,
       "sponsored": false,
       "brand": "Who Shit My Pants Funny Raunchy Gifts",
       "bsr": 1170232,
@@ -15729,7 +15985,7 @@
       "price": "$13.38",
       "price_value": 13.38,
       "url": "https://www.amazon.com/dp/B0HVMQD55C",
-      "search_position": 111,
+      "search_position": 113,
       "sponsored": false,
       "brand": "I Watch Murder Shows To Relax Humor Tees",
       "bsr": 1216404,
@@ -15765,7 +16021,7 @@
       "price": "$13.91",
       "price_value": 13.91,
       "url": "https://www.amazon.com/dp/B0HVQ7Q9KD",
-      "search_position": 91,
+      "search_position": 94,
       "sponsored": false,
       "brand": "Funny Meme Makeover Tee Shirt",
       "bsr": 1216491,
@@ -15790,6 +16046,78 @@
         {
           "t": "2026-12-13T08:16:15Z",
           "bsr": 1216491
+        }
+      ]
+    },
+    {
+      "asin": "B0HVTCQR53",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "Cool Aunts Club Funny Dachshund Dog Aunt Retro Graphic T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61BqEyx4SPL._AC_UL320_.jpg",
+      "price": "$16.94",
+      "price_value": 16.94,
+      "url": "https://www.amazon.com/dp/B0HVTCQR53",
+      "search_position": 75,
+      "sponsored": false,
+      "brand": "Cool Aunts Club Dachshund Dog Aunt Women Shirt",
+      "bsr": 1217090,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 45122,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 47753,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-12",
+      "date_first_available_raw": "December 12, 2026",
+      "last_checked": "2026-12-20T02:33:43Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:33:43Z",
+      "bsr_first_seen": "2026-12-20T02:33:43Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:33:43Z",
+          "bsr": 1217090
+        }
+      ]
+    },
+    {
+      "asin": "B0HVJFG3B8",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "(On Back) Don't Follow Me I Do Stupid Things Horse Riding T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71uoHpNbgJL._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HVJFG3B8",
+      "search_position": 141,
+      "sponsored": false,
+      "brand": "Funny Don't Follow Me I Do Stupid Things Horse Tee",
+      "bsr": 1217185,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 45117,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 47750,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-10",
+      "date_first_available_raw": "December 10, 2026",
+      "last_checked": "2026-12-20T02:34:55Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:34:55Z",
+      "bsr_first_seen": "2026-12-20T02:34:55Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:34:55Z",
+          "bsr": 1217185
         }
       ]
     },
@@ -15837,7 +16165,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HWKTDDN1",
-      "search_position": 4,
+      "search_position": 5,
       "sponsored": false,
       "brand": "I Wish I Was Stupid You All Seem So Happy Tee",
       "bsr": 1233942,
@@ -15913,7 +16241,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HWC13ZFX",
-      "search_position": 13,
+      "search_position": 17,
       "sponsored": false,
       "brand": "I Support My Wife's Pecker Habit Funny Chicken Tee",
       "bsr": 1243929,
@@ -15954,7 +16282,7 @@
       "price": "$13.99",
       "price_value": 13.99,
       "url": "https://www.amazon.com/dp/B0HWH2YPVB",
-      "search_position": 7,
+      "search_position": 9,
       "sponsored": false,
       "bsr": 1244015,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -15985,7 +16313,7 @@
       "price": "$19.79",
       "price_value": 19.79,
       "url": "https://www.amazon.com/dp/B0HW6NNVS5",
-      "search_position": 20,
+      "search_position": 25,
       "sponsored": false,
       "brand": "Funny Sarcastic Humor for Men Women Outfit",
       "bsr": 1248386,
@@ -16133,7 +16461,7 @@
       "price": "$13.38",
       "price_value": 13.38,
       "url": "https://www.amazon.com/dp/B0HW6K383G",
-      "search_position": 22,
+      "search_position": 27,
       "sponsored": false,
       "brand": "Funny Viral Chihuahua Dog Singing Meme Tees",
       "bsr": 1251872,
@@ -16209,7 +16537,7 @@
       "price": "$16.99",
       "price_value": 16.99,
       "url": "https://www.amazon.com/dp/B0HW2ZJNF2",
-      "search_position": 29,
+      "search_position": 34,
       "sponsored": false,
       "brand": "Funny Retro Catchphrase Meme Designs",
       "bsr": 1256658,
@@ -16281,7 +16609,7 @@
       "price": "$19.95",
       "price_value": 19.95,
       "url": "https://www.amazon.com/dp/B0HW55BQ58",
-      "search_position": 26,
+      "search_position": 31,
       "sponsored": false,
       "brand": "Cool Woodland Birdwatching Wildlife Apparel",
       "bsr": 1256684,
@@ -16317,7 +16645,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HVWPVSRH",
-      "search_position": 62,
+      "search_position": 65,
       "sponsored": false,
       "brand": "Krillion Shrimp Tee",
       "bsr": 1258842,
@@ -16346,6 +16674,46 @@
       ]
     },
     {
+      "asin": "B0HVX1RJ4X",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "Dear Santa I Tried to Be Good But My Brother Started It Performance T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71d2Zl62knL._AC_UL320_.jpg",
+      "price": "$18.95",
+      "price_value": 18.95,
+      "url": "https://www.amazon.com/dp/B0HVX1RJ4X",
+      "search_position": 64,
+      "sponsored": false,
+      "brand": "Funny Family Cute Christmas Medotukito",
+      "bsr": 1259581,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 50013,
+          "category": "Boys' Novelty T-Shirts"
+        },
+        {
+          "rank": 50853,
+          "category": "Girls' Novelty T-Shirts"
+        },
+        {
+          "rank": 114717,
+          "category": "Men's Novelty T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-13",
+      "date_first_available_raw": "December 13, 2026",
+      "last_checked": "2026-12-20T02:33:35Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:33:35Z",
+      "bsr_first_seen": "2026-12-20T02:33:35Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:33:35Z",
+          "bsr": 1259581
+        }
+      ]
+    },
+    {
       "asin": "B0HVY6XF48",
       "first_seen": "2026-12-19T09:42:08Z",
       "title": "This is Not A Drill Funny Hammer Carpenter Dad Joke T-Shirt",
@@ -16353,7 +16721,7 @@
       "price": "$13.48",
       "price_value": 13.48,
       "url": "https://www.amazon.com/dp/B0HVY6XF48",
-      "search_position": 52,
+      "search_position": 55,
       "sponsored": false,
       "brand": "Funny Tradesman and Workshop Humor Designs",
       "bsr": 1261457,
@@ -16378,6 +16746,42 @@
         {
           "t": "2026-12-19T09:43:29Z",
           "bsr": 1261457
+        }
+      ]
+    },
+    {
+      "asin": "B0HVTBDSXP",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "The Fellowship of The Wing Retro Owl Birdwatching Quest Meme T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71CJs-k2yAL._AC_UL320_.jpg",
+      "price": "$15.99",
+      "price_value": 15.99,
+      "url": "https://www.amazon.com/dp/B0HVTBDSXP",
+      "search_position": 77,
+      "sponsored": false,
+      "brand": "DAILYTREND24 APPAREL",
+      "bsr": 1267626,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 47445,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 49973,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-12",
+      "date_first_available_raw": "December 12, 2026",
+      "last_checked": "2026-12-20T02:33:53Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:33:53Z",
+      "bsr_first_seen": "2026-12-20T02:33:53Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:33:53Z",
+          "bsr": 1267626
         }
       ]
     },
@@ -16493,7 +16897,7 @@
       "price": "$15.98",
       "price_value": 15.98,
       "url": "https://www.amazon.com/dp/B0HVVZGB1Q",
-      "search_position": 64,
+      "search_position": 67,
       "sponsored": false,
       "brand": "Get Your Drunk Ass Off The Carousel, Gag Gifts",
       "bsr": 1289398,
@@ -16609,7 +17013,7 @@
       "price": "$14.98",
       "price_value": 14.98,
       "url": "https://www.amazon.com/dp/B0HVJK9KGT",
-      "search_position": 134,
+      "search_position": 140,
       "sponsored": false,
       "brand": "Funny Sassy Christian Faith Quote Humor Women",
       "bsr": 1304794,
@@ -16677,7 +17081,7 @@
       "price": "$13.38",
       "price_value": 13.38,
       "url": "https://www.amazon.com/dp/B0HVLY51HK",
-      "search_position": 116,
+      "search_position": 119,
       "sponsored": false,
       "brand": "Fih Meme Funny Misspelled Fish Shirts",
       "bsr": 1353844,
@@ -16717,7 +17121,7 @@
       "price": "$13.38",
       "price_value": 13.38,
       "url": "https://www.amazon.com/dp/B0HVP635FN",
-      "search_position": 99,
+      "search_position": null,
       "sponsored": false,
       "brand": "Would You Rather Be a Seal Or Or Or",
       "bsr": 1353902,
@@ -16753,7 +17157,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HVK5W2QV",
-      "search_position": 130,
+      "search_position": 136,
       "sponsored": false,
       "brand": "Cool Aunts Club Auntie Silly Goose",
       "bsr": 1355450,
@@ -17405,7 +17809,7 @@
       "price": "$21.94",
       "price_value": 21.94,
       "url": "https://www.amazon.com/dp/B0HVS3HZZF",
-      "search_position": 81,
+      "search_position": 85,
       "sponsored": false,
       "brand": "Funny Fly Fishing Angler Men Shirt",
       "bsr": 1466972,
@@ -17430,6 +17834,114 @@
         {
           "t": "2026-12-19T16:09:21Z",
           "bsr": 1466972
+        }
+      ]
+    },
+    {
+      "asin": "B0HVN1SXBK",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "Feliz Navidad Spanish Christmas Mexican Men Women Kid Xmas T-Shirt",
+      "brand": "Funny Christmas Holiday Designs",
+      "image": "https://m.media-amazon.com/images/I/71LzmDPeriL._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HVN1SXBK",
+      "search_position": 111,
+      "sponsored": false,
+      "bsr": 1472391,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 59141,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 184272,
+          "category": "Boys' Fashion"
+        },
+        {
+          "rank": 890522,
+          "category": "Women's Fashion"
+        }
+      ],
+      "date_first_available": "2026-12-11",
+      "date_first_available_raw": "December 11, 2026",
+      "last_checked": "2026-12-20T02:34:25Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:34:25Z",
+      "bsr_first_seen": "2026-12-20T02:34:25Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:34:25Z",
+          "bsr": 1472391
+        }
+      ]
+    },
+    {
+      "asin": "B0HVNFZJH8",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "Women's Twin Mama Twin Mom Twins Mother's Day Funny T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/71UiMvZR4BL._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HVNFZJH8",
+      "search_position": 110,
+      "sponsored": false,
+      "bsr": 1472536,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 60344,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-11",
+      "date_first_available_raw": "December 11, 2026",
+      "last_checked": "2026-12-20T02:34:16Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:34:16Z",
+      "bsr_first_seen": "2026-12-20T02:34:16Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:34:16Z",
+          "bsr": 1472536
+        }
+      ]
+    },
+    {
+      "asin": "B0HWPW6ZNG",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "If at First You Don't Succeed Try Doing It the Way Your Wife T-Shirt",
+      "brand": "If at First You Don't Succeed Shirt",
+      "image": "https://m.media-amazon.com/images/I/71dPeKh3CpL._AC_UL320_.jpg",
+      "price": "$16.96",
+      "price_value": 16.96,
+      "url": "https://www.amazon.com/dp/B0HWPW6ZNG",
+      "search_position": 2,
+      "sponsored": false,
+      "bsr": 1473025,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 59276,
+          "category": "Men's T-Shirts"
+        },
+        {
+          "rank": 60458,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-18",
+      "date_first_available_raw": "December 18, 2026",
+      "last_checked": "2026-12-20T02:32:34Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:32:34Z",
+      "bsr_first_seen": "2026-12-20T02:32:34Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:32:34Z",
+          "bsr": 1473025
         }
       ]
     },
@@ -17617,7 +18129,7 @@
       "price": "$16.99",
       "price_value": 16.99,
       "url": "https://www.amazon.com/dp/B0HVTPV6YM",
-      "search_position": 73,
+      "search_position": 76,
       "sponsored": false,
       "brand": "Funny BBQ Yes I Really Do Need All of These Grills",
       "bsr": 1501072,
@@ -17653,7 +18165,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HVY8GZJT",
-      "search_position": 53,
+      "search_position": 56,
       "sponsored": false,
       "brand": "Cool & Customs Chud Letter Away From Chad Gen Z",
       "bsr": 1501114,
@@ -18068,7 +18580,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HW6RW11C",
-      "search_position": 23,
+      "search_position": 28,
       "sponsored": false,
       "brand": "Funny Chihuahua Meme Oh My Carne Asada with Lime",
       "bsr": 1568132,
@@ -18176,7 +18688,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HVP7HP6S",
-      "search_position": 98,
+      "search_position": 99,
       "sponsored": false,
       "brand": "Retro Wolf Meme Sarcastic Daddy Humor",
       "bsr": 1590527,
@@ -18212,7 +18724,7 @@
       "price": "$13.38",
       "price_value": 13.38,
       "url": "https://www.amazon.com/dp/B0HVP8PM3W",
-      "search_position": 107,
+      "search_position": 108,
       "sponsored": false,
       "brand": "Funny I Fix Shit That's What I Do Tee Shirt",
       "bsr": 1593618,
@@ -18288,7 +18800,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HVXMW88C",
-      "search_position": 57,
+      "search_position": 60,
       "sponsored": false,
       "brand": "Don't Touch Me Kitten I'm Edging Tees",
       "bsr": 1603643,
@@ -18500,7 +19012,7 @@
       "price": "$16.95",
       "price_value": 16.95,
       "url": "https://www.amazon.com/dp/B0HVQ754Z8",
-      "search_position": 90,
+      "search_position": 93,
       "sponsored": false,
       "brand": "Funny Designs by JAC",
       "bsr": 1741132,
@@ -18581,7 +19093,7 @@
       "price": "$13.38",
       "price_value": 13.38,
       "url": "https://www.amazon.com/dp/B0HW2C6YSF",
-      "search_position": 34,
+      "search_position": 39,
       "sponsored": false,
       "bsr": 1780075,
       "bsr_category": "Clothing, Shoes & Jewelry",
@@ -18912,7 +19424,7 @@
       "price": "$13.38",
       "price_value": 13.38,
       "url": "https://www.amazon.com/dp/B0HVJ5VXYL",
-      "search_position": 137,
+      "search_position": 143,
       "sponsored": false,
       "brand": "Funny Vintage Retro Dad Men Fathers Day",
       "bsr": 1899153,
@@ -18984,7 +19496,7 @@
       "price": "$15.97",
       "price_value": 15.97,
       "url": "https://www.amazon.com/dp/B0HVJ4LWQD",
-      "search_position": 139,
+      "search_position": 144,
       "sponsored": false,
       "brand": "Funny NICU Nurse Christmas Winter Holiday PJ Shirt",
       "bsr": 1901300,
@@ -19020,7 +19532,7 @@
       "price": "$13.38",
       "price_value": 13.38,
       "url": "https://www.amazon.com/dp/B0HVMDV35B",
-      "search_position": 115,
+      "search_position": 118,
       "sponsored": false,
       "brand": "When God Made Me Funny Faith Quote Shirts",
       "bsr": 1901390,
@@ -19237,6 +19749,38 @@
       ]
     },
     {
+      "asin": "B0HVHVPQ99",
+      "first_seen": "2026-12-20T02:32:02Z",
+      "title": "Women's Lost Jenny If Found Call 867-5309 Lost Dog 80s Music Funny T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/71O8Bdwp7WL._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HVHVPQ99",
+      "search_position": 79,
+      "sponsored": false,
+      "bsr": 2021083,
+      "bsr_category": "Clothing, Shoes & Jewelry",
+      "sub_ranks": [
+        {
+          "rank": 86681,
+          "category": "Women's T-Shirts"
+        }
+      ],
+      "date_first_available": "2026-12-10",
+      "date_first_available_raw": "December 10, 2026",
+      "last_checked": "2026-12-20T02:34:02Z",
+      "checks": 1,
+      "bsr_checked_at": "2026-12-20T02:34:02Z",
+      "bsr_first_seen": "2026-12-20T02:34:02Z",
+      "bsr_history": [
+        {
+          "t": "2026-12-20T02:34:02Z",
+          "bsr": 2021083
+        }
+      ]
+    },
+    {
       "asin": "B0HTDLW9CZ",
       "first_seen": "2026-12-08T19:51:43Z",
       "title": "Chocolate Lab Christmas Labrador Santa Plaid Dog Mom Long Sleeve T-Shirt",
@@ -19384,7 +19928,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HVJYHF35",
-      "search_position": 125,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Festive Holiday Feast Tee Shirt",
       "bsr": 2175721,
@@ -19456,7 +20000,7 @@
       "price": "$13.99",
       "price_value": 13.99,
       "url": "https://www.amazon.com/dp/B0HVJYPVBL",
-      "search_position": 129,
+      "search_position": 135,
       "sponsored": false,
       "brand": "Funny Krill Shrimp Marine Animal Ocean Humor",
       "bsr": 2314274,
@@ -19555,7 +20099,7 @@
       "price": "$17.99",
       "price_value": 17.99,
       "url": "https://www.amazon.com/dp/B0HVP8KZF2",
-      "search_position": null,
+      "search_position": 106,
       "sponsored": false,
       "brand": "Lock In Liver Daddy Had A Tough Week Drinking Joke",
       "bsr": 2755852,
