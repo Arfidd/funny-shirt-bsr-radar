@@ -33,6 +33,19 @@ class Queue(unittest.TestCase):
         self.assertEqual([r["asin"] for r in build_queue(tracked, 0)], ["D", "B", "C", "A"])
         self.assertEqual([r["asin"] for r in build_queue(tracked, 3)], ["D", "B", "C"])
 
+    def test_best_ranked_old_ranks_come_first(self):
+        old, recent = "2026-11-01T00:00:00Z", "2026-11-03T11:00:00Z"
+        tracked = {
+            "new": {"asin": "new", "search_position": 1},
+            "best_recent": {"asin": "best_recent", "bsr": 10, "last_checked": recent},
+            "best_old": {"asin": "best_old", "bsr": 20, "last_checked": old},
+            "good_old": {"asin": "good_old", "bsr": 30, "last_checked": old},
+            "poor_old": {"asin": "poor_old", "bsr": 900, "last_checked": "2026-10-31T00:00:00Z"},
+            "gone": {"asin": "gone", "bsr": 950, "last_checked": old, "last_attempt": recent, "misses": 1},
+        }
+        order = [r["asin"] for r in build_queue(tracked, 0, top=2, top_before="2026-11-03T00:00:00Z")]
+        self.assertEqual(order, ["best_old", "good_old", "gone", "new", "poor_old", "best_recent"])
+
 
 class Detail(unittest.TestCase):
     def test_history_and_card_image_kept(self):

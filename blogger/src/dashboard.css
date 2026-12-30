@@ -11,6 +11,8 @@
   --bsr-accent: #ff7a1a;
   --bsr-accent-ink: #ffffff;
   --bsr-good: #12a150;
+  --bsr-good-ink: #0b7a3b;
+  --bsr-old-ink: #a14a00;
   --bsr-bad: #d64545;
   --bsr-hot: #ff5a1f;
   --bsr-strong: #f0a020;
@@ -36,6 +38,8 @@
     --bsr-ink: #eef0f4;
     --bsr-ink-2: #b4bac7;
     --bsr-ink-3: #808899;
+  --bsr-good-ink: #4cc98a;
+  --bsr-old-ink: #f0a35c;
     --bsr-shadow: 0 1px 2px rgba(0, 0, 0, .4);
   }
 }
@@ -47,6 +51,8 @@
   --bsr-ink: #eef0f4;
   --bsr-ink-2: #b4bac7;
   --bsr-ink-3: #808899;
+  --bsr-good-ink: #4cc98a;
+  --bsr-old-ink: #f0a35c;
   --bsr-shadow: 0 1px 2px rgba(0, 0, 0, .4);
 }
 #bsr-app *, #bsr-app *::before, #bsr-app *::after { box-sizing: border-box; }
@@ -156,6 +162,8 @@
 #bsr-app .bsr-name a:hover { text-decoration: underline; }
 #bsr-app .bsr-rankline { font-size: 12px; color: var(--bsr-ink-2); }
 #bsr-app .bsr-rankline b { color: var(--bsr-ink); }
+#bsr-app .bsr-checked { font-size: 12px; font-weight: 600; color: var(--bsr-good-ink); }
+#bsr-app .bsr-checked.is-old { color: var(--bsr-old-ink); }
 #bsr-app .bsr-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; font-size: 12px; color: var(--bsr-ink-2); }
 #bsr-app .bsr-price { font-weight: 750; color: var(--bsr-ink); font-size: 14px; }
 #bsr-app .bsr-trend { display: flex; align-items: center; gap: 8px; min-height: 26px; font-size: 12px; color: var(--bsr-ink-3); }

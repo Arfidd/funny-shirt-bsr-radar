@@ -30,15 +30,20 @@ few pages was uploaded **the same day**. A listing only gets a BSR after its fir
 sale, so a single pass usually finds no ranked shirts. Instead, each run:
 
 1. reads `--pages` search pages (default 3, about 144 listings) and adds new ASINs to the tracked set;
-2. spends up to `--max-products` product-page visits (default 150): never-checked
-   listings first, then whichever tracked listing was checked longest ago;
+2. spends up to `--max-products` product-page visits (default 150), in this order:
+   up to `--top-products` (50) best-ranked shirts whose rank is older than `--top-hours` (12),
+   new listings, then whichever tracked listing was tried longest ago;
 3. moves a listing into `bsr_shirts.json` as soon as it shows a BSR, and appends
    to its `bsr_history` on every later check (this powers the sparkline and "Top movers");
 4. drops no-BSR listings after `--watch-days` (3) and ranked shirts after `--keep-days` (14).
 
-If Amazon serves a robot check or its 503 "dogs" page, the run stops, keeps every
-record's last known values, and adds a warning to the Action log. The JSON is only
-rewritten when at least one product page was actually checked.
+If Amazon serves a robot check or its 503 "dogs" page for two listings in a row, the run
+stops, keeps every record's last known values, and adds a warning to the Action log.
+`last_updated` only moves when at least one product page was actually checked.
+
+A removed listing answers with HTTP 404. That is not a robot check: the run skips it and
+drops the listing if it is still missing on the next run. A listing that fails for any
+reason goes to the back of the queue, so it can't stop every following run.
 
 ## 1. Set up the GitHub repo
 
@@ -54,7 +59,7 @@ rewritten when at least one product page was actually checked.
      `debug-pages-*` artifact.
 
 Workflow inputs: `pages` and `max_products`. Environment overrides:
-`BSR_PAGES`, `BSR_MAX_PRODUCTS`, `BSR_WATCH_DAYS`, `BSR_KEEP_DAYS`, `BSR_SEARCH_URL`.
+`BSR_PAGES`, `BSR_MAX_PRODUCTS`, `BSR_WATCH_DAYS`, `BSR_KEEP_DAYS`, `BSR_TOP_PRODUCTS`, `BSR_TOP_HOURS`, `BSR_SEARCH_URL`.
 
 ### Run locally
 
@@ -85,7 +90,7 @@ Or edit `blogger/config.json` and run `python blogger/build.py`. You can also ed
 
 Config keys: `dataUrl`, `pollMinutes` (how often the page re-checks the JSON, default 10),
 `scrapeHours` (used for the "next scrape due" tooltip), `newDays` (how many days a listing
-keeps its NEW tag).
+keeps its NEW tag), `staleDays` (ranks checked longer ago than this are flagged as old).
 
 Dashboard behaviour:
 - It polls every `pollMinutes` while the tab is visible, checks again when you come
@@ -110,7 +115,7 @@ pass `--preview-data` to point it at another file.
   "last_updated": "2026-11-03T18:26:52Z",
   "source_url": "https://www.amazon.com/s?k=funny+shirt&rh=p_6%3AATVPDKIKX0DER&s=date-desc-rank&dc",
   "count": 14,
-  "stats": { "search_results": 144, "new_listings": 52, "checked": 150, "with_bsr": 9, "no_bsr": 141, "blocked": false, "watching": 610 },
+  "stats": { "search_results": 144, "new_listings": 52, "checked": 150, "with_bsr": 9, "no_bsr": 141, "removed": 0, "blocked": false, "watching": 610 },
   "shirts": [
     {
       "asin": "B0XXXXXXXX", "title": "...", "brand": "...", "image": "https://m.media-amazon.com/...",
@@ -125,6 +130,9 @@ pass `--preview-data` to point it at another file.
 }
 ```
 
+`bsr_checked_at` is when the shown rank was read; the dashboard prints it on each card.
+`misses` / `last_attempt` appear only on listings whose last visit failed.
+
 `price` is often empty for brand-new listings, because Amazon shows "See options" until a
 size is picked.
 
@@ -132,7 +140,7 @@ size is picked.
 
 - Amazon's Conditions of Use restrict automated access, and its HTML changes often.
   This tool is low-volume on purpose: one browser session per run, 4–9 s random gaps
-  between pages, images/fonts/media not downloaded, and a stop on the first robot check.
+  between pages, images/fonts/media not downloaded, and a stop when two listings in a row get a robot check.
   It does not solve CAPTCHAs or rotate proxies.
 - GitHub-hosted runners use data-centre IPs, which Amazon challenges more often than home
   connections. If most scheduled runs end with "blocked" warnings, the options are

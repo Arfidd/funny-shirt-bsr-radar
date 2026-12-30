@@ -8,14 +8,17 @@ The newest-first search is almost entirely same-day uploads, and a listing
 only gets a BSR after its first sale. So listings without a BSR go on a
 watchlist (data/watchlist.json) and are re-checked on later runs for
 --watch-days; shirts that have a BSR are refreshed (building a rank history)
-for --keep-days. Each run spends at most --max-products page visits, new
-listings first, then whatever was checked longest ago.
+for --keep-days. Each run spends at most --max-products page visits: up to
+--top-products best-ranked shirts whose rank is getting old, then new listings,
+then whatever was tried longest ago.
 
     python scraper/bsr_scraper.py                  # defaults used by the GitHub Action
     python scraper/bsr_scraper.py --max-products 5 --headful
 
-If Amazon answers with a robot check, the run stops early and everything not
-re-checked keeps its last known values, so the dashboard never goes blank.
+If Amazon answers with a robot check on two listings in a row, the run stops
+early and everything not re-checked keeps its last known values, so the
+dashboard never goes blank. A removed listing (HTTP 404) is not a robot check:
+it is skipped, and dropped when it is still missing on the next run.
 """
 
 import argparse
@@ -39,6 +42,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_OUT = ROOT / "data" / "bsr_shirts.json"
 DEFAULT_WATCH = ROOT / "data" / "watchlist.json"
 HISTORY_POINTS = 42  # 7 days of 4-hourly runs
+MAX_BLOCKS_IN_A_ROW = 2  # different listings refused back to back = a real robot check
+MAX_MISSES = 2  # runs in which a listing's page was gone before it is dropped
 
 CARD_KEYS = ("title", "brand", "image", "price", "price_value", "url")
 DETAIL_KEYS = ("bsr", "bsr_category", "sub_ranks", "date_first_available", "date_first_available_raw")
@@ -82,6 +87,10 @@ def page_url(base, n):
 
 class Blocked(Exception):
     """Amazon served a robot check."""
+
+
+class Missing(Exception):
+    """The listing's page no longer exists (HTTP 404/410)."""
 
 
 class AmazonSession:
@@ -133,8 +142,12 @@ class AmazonSession:
             log(f"homepage warm-up failed ({exc.__class__.__name__}); continuing")
 
     def get(self, url, wait_selector, referer=None):
-        """Load url and return its HTML; raises Blocked on a robot check."""
-        self.page.goto(url, wait_until="domcontentloaded", timeout=45000, referer=referer)
+        """Load url and return its HTML; raises Blocked on a robot check, Missing on a 404."""
+        response = self.page.goto(url, wait_until="domcontentloaded", timeout=45000, referer=referer)
+        # Amazon's "page not found" carries the same wording as its robot check, so
+        # the status has to be looked at first.
+        if response is not None and response.status in (404, 410):
+            raise Missing(url)
         try:
             self.page.wait_for_selector(wait_selector, timeout=15000)
         except PlaywrightTimeout:
@@ -198,6 +211,20 @@ def write_json(path, payload):
     os.replace(tmp, path)
 
 
+def remember_attempts(path, key, tracked):
+    """Copy last_attempt/misses onto the saved records without touching anything else."""
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    for saved in payload.get(key, []):
+        rec = tracked.get(saved.get("asin"), {})
+        for field in ("last_attempt", "misses"):
+            if rec.get(field):
+                saved[field] = rec[field]
+    write_json(path, payload)
+
+
 def absorb_card(rec, card):
     """Fill gaps from the latest search card and note where it sits in the search."""
     for key in CARD_KEYS:
@@ -220,6 +247,8 @@ def apply_detail(rec, detail, checked_at):
         rec[key] = detail.get(key)
     rec["last_checked"] = checked_at
     rec["checks"] = rec.get("checks", 0) + 1
+    rec.pop("misses", None)
+    rec.pop("last_attempt", None)
     if rec["bsr"] is not None:
         rec["bsr_checked_at"] = checked_at
         rec.setdefault("bsr_first_seen", checked_at)
@@ -228,18 +257,37 @@ def apply_detail(rec, detail, checked_at):
         rec["bsr_history"] = history[-HISTORY_POINTS:]
 
 
-def build_queue(tracked, limit):
-    """Never-checked listings first (search order), then the longest-unchecked ones."""
-    fresh = sorted((r for r in tracked.values() if not r.get("last_checked")), key=lambda r: r.get("search_position") or 9999)
-    seen = sorted((r for r in tracked.values() if r.get("last_checked")), key=lambda r: r["last_checked"])
-    queue = fresh + seen
+def last_tried(rec):
+    """When the listing was last opened, successfully or not ("" = never)."""
+    return max(rec.get("last_checked") or "", rec.get("last_attempt") or "")
+
+
+def build_queue(tracked, limit, top=0, top_before=""):
+    """Order the product visits for one run.
+
+    1. the `top` best-ranked shirts not tried since `top_before`
+    2. listings whose page was missing last time (confirm, then drop)
+    3. never-tried listings, in search order
+    4. everything else, longest-untried first
+
+    Sorting on the last *attempt* sends a listing that fails to the back of the
+    queue, so it cannot stop every following run at the same place.
+    """
+    records = list(tracked.values())
+    ranked = sorted((r for r in records if r.get("bsr") is not None and last_tried(r) < top_before), key=lambda r: r["bsr"])[:top]
+    missing = [r for r in records if r.get("misses")]
+    fresh = sorted((r for r in records if not last_tried(r)), key=lambda r: r.get("search_position") or 9999)
+    seen = sorted((r for r in records if last_tried(r)), key=last_tried)
+    queue = list({r["asin"]: r for r in ranked + missing + fresh + seen}.values())
     return queue[:limit] if limit else queue
 
 
 def prune(tracked, now, keep_days, watch_days):
-    """Drop BSR shirts after keep_days and no-BSR listings after watch_days (from first_seen)."""
+    """Drop removed listings, BSR shirts after keep_days and no-BSR listings after watch_days (from first_seen)."""
     kept = {}
     for asin, rec in tracked.items():
+        if rec.get("misses", 0) >= MAX_MISSES:
+            continue
         first = parse_ts(rec.get("first_seen")) or now
         limit = keep_days if rec.get("bsr") is not None else watch_days
         if now - first <= timedelta(days=limit):
@@ -255,7 +303,7 @@ def run(args):
     started = utc_now()
     tracked = load_records(args.watchlist, "items")
     tracked.update(load_records(args.out, "shirts"))
-    stats = {"search_results": 0, "new_listings": 0, "checked": 0, "with_bsr": 0, "no_bsr": 0, "blocked": False}
+    stats = {"search_results": 0, "new_listings": 0, "checked": 0, "with_bsr": 0, "no_bsr": 0, "removed": 0, "blocked": False}
 
     with sync_playwright() as pw:
         session = AmazonSession(pw, args.headful)
@@ -297,20 +345,37 @@ def run(args):
             stats["search_results"] = len(seen)
 
             # 2) Product pages, within the per-run budget
-            queue = [] if stats["blocked"] else build_queue(tracked, args.max_products)
+            top_before = (datetime.now(timezone.utc) - timedelta(hours=args.top_hours)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            queue = [] if stats["blocked"] else build_queue(tracked, args.max_products, args.top_products, top_before)
+            refused = 0  # robot checks in a row
             log(f"checking {len(queue)} product pages ({stats['new_listings']} new, {len(tracked)} tracked)")
             for i, rec in enumerate(queue, 1):
                 polite_sleep(args.min_delay, args.max_delay)
                 url = f"{AMAZON}/dp/{rec['asin']}"
                 try:
                     html = fetch_with_retry(session, url, "#productTitle", args.backoff, args.url)
+                except Missing:
+                    refused = 0
+                    rec["last_attempt"] = utc_now()
+                    rec["misses"] = rec.get("misses", 0) + 1
+                    stats["removed"] += 1
+                    log(f"  [{i}/{len(queue)}] {rec['asin']}: page not found (miss {rec['misses']})")
+                    continue
                 except Blocked:
-                    stats["blocked"] = True
-                    log(f"blocked at product {i}/{len(queue)}; stopping product checks", "warning")
-                    break
+                    refused += 1
+                    rec["last_attempt"] = utc_now()
+                    dump_debug(args.debug_dir, f"product_{rec['asin']}_blocked", session.page.content())
+                    if refused >= MAX_BLOCKS_IN_A_ROW:
+                        stats["blocked"] = True
+                        log(f"blocked at product {i}/{len(queue)}; stopping product checks", "warning")
+                        break
+                    log(f"  {rec['asin']}: refused; trying one other listing before giving up", "warning")
+                    continue
                 except (PlaywrightTimeout, PlaywrightError) as exc:
+                    rec["last_attempt"] = utc_now()
                     log(f"  {rec['asin']}: failed to load ({exc.__class__.__name__}); will retry next run")
                     continue
+                refused = 0
                 if "productTitle" not in html:
                     log(f"  {rec['asin']}: not a product page (listing removed?)")
                     rec["last_checked"] = utc_now()
@@ -327,7 +392,10 @@ def run(args):
             session.close()
 
     if not stats["checked"]:
-        log("no product pages checked this run; leaving existing JSON untouched", "warning")
+        # Remember the failed attempts, but leave last_updated and the list alone.
+        for path, key in ((args.out, "shirts"), (args.watchlist, "items")):
+            remember_attempts(path, key, tracked)
+        log("no product pages checked this run; keeping the existing shirts", "warning")
         return 0
 
     now = datetime.now(timezone.utc)
@@ -361,6 +429,8 @@ def parse_args(argv=None):
     p.add_argument("--watchlist", type=Path, default=DEFAULT_WATCH)
     p.add_argument("--pages", type=int, default=int(env("BSR_PAGES", "3")), help="search result pages to read")
     p.add_argument("--max-products", type=int, default=int(env("BSR_MAX_PRODUCTS", "150")), help="product page visits per run (0 = no cap)")
+    p.add_argument("--top-products", type=int, default=int(env("BSR_TOP_PRODUCTS", "50")), help="visits reserved for the best-ranked shirts")
+    p.add_argument("--top-hours", type=float, default=float(env("BSR_TOP_HOURS", "12")), help="re-check a best-ranked shirt once its rank is this old")
     p.add_argument("--watch-days", type=float, default=float(env("BSR_WATCH_DAYS", "3")), help="re-check no-BSR listings this long")
     p.add_argument("--keep-days", type=float, default=float(env("BSR_KEEP_DAYS", "14")), help="keep BSR shirts this long")
     p.add_argument("--min-delay", type=float, default=4.0, help="seconds between requests (min)")

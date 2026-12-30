@@ -23,6 +23,8 @@
   --bsr-accent: #ff7a1a;
   --bsr-accent-ink: #ffffff;
   --bsr-good: #12a150;
+  --bsr-good-ink: #0b7a3b;
+  --bsr-old-ink: #a14a00;
   --bsr-bad: #d64545;
   --bsr-hot: #ff5a1f;
   --bsr-strong: #f0a020;
@@ -48,6 +50,8 @@
     --bsr-ink: #eef0f4;
     --bsr-ink-2: #b4bac7;
     --bsr-ink-3: #808899;
+  --bsr-good-ink: #4cc98a;
+  --bsr-old-ink: #f0a35c;
     --bsr-shadow: 0 1px 2px rgba(0, 0, 0, .4);
   }
 }
@@ -59,6 +63,8 @@
   --bsr-ink: #eef0f4;
   --bsr-ink-2: #b4bac7;
   --bsr-ink-3: #808899;
+  --bsr-good-ink: #4cc98a;
+  --bsr-old-ink: #f0a35c;
   --bsr-shadow: 0 1px 2px rgba(0, 0, 0, .4);
 }
 #bsr-app *, #bsr-app *::before, #bsr-app *::after { box-sizing: border-box; }
@@ -168,6 +174,8 @@
 #bsr-app .bsr-name a:hover { text-decoration: underline; }
 #bsr-app .bsr-rankline { font-size: 12px; color: var(--bsr-ink-2); }
 #bsr-app .bsr-rankline b { color: var(--bsr-ink); }
+#bsr-app .bsr-checked { font-size: 12px; font-weight: 600; color: var(--bsr-good-ink); }
+#bsr-app .bsr-checked.is-old { color: var(--bsr-old-ink); }
 #bsr-app .bsr-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; font-size: 12px; color: var(--bsr-ink-2); }
 #bsr-app .bsr-price { font-weight: 750; color: var(--bsr-ink); font-size: 14px; }
 #bsr-app .bsr-trend { display: flex; align-items: center; gap: 8px; min-height: 26px; font-size: 12px; color: var(--bsr-ink-3); }
@@ -285,6 +293,12 @@ body { margin: 0; background: #f6f7f9; color: #14171f; font-family: Inter, syste
       <option value='30'>Last 30 days</option>
       <option value='90'>Last 90 days</option>
     </select>
+    <select aria-label='Rank checked within' class='bsr-field' id='bsr-checked'>
+      <option value='0'>Rank checked any time</option>
+      <option value='1'>Rank checked in 24 hours</option>
+      <option value='3'>Rank checked in 3 days</option>
+      <option value='7'>Rank checked in 7 days</option>
+    </select>
   </section>
 
   <p aria-live='polite' class='bsr-count' id='bsr-count'>&#8203;</p>
@@ -297,7 +311,7 @@ body { margin: 0; background: #f6f7f9; color: #14171f; font-family: Inter, syste
   <div class='bsr-empty' hidden='hidden' id='bsr-empty'>&#8203;</div>
 
   <footer class='bsr-foot'>
-    Scraped every 4 hours by GitHub Actions &#183; BSR is a snapshot, lower is better &#183;
+    Scraped every 4 hours by GitHub Actions &#183; BSR is a snapshot from the time shown on each card, lower is better &#183;
     <a href='https://www.amazon.com/s?k=funny+shirt&amp;rh=p_6%3AATVPDKIKX0DER&amp;s=date-desc-rank' rel='nofollow noopener' target='_blank'>Source search</a>
   </footer>
   <div aria-live='polite' class='bsr-toast' id='bsr-toast' role='status'>&#8203;</div>
@@ -314,7 +328,8 @@ window.BSR_CONFIG = {
   "dataUrl": "https://raw.githubusercontent.com/Arfidd/funny-shirt-bsr-radar/main/data/bsr_shirts.json",
   "pollMinutes": 10,
   "scrapeHours": 4,
-  "newDays": 3
+  "newDays": 3,
+  "staleDays": 3
 };
 //]]></script>
 <script>//<![CDATA[
@@ -327,7 +342,8 @@ window.BSR_CONFIG = {
     dataUrl: '',
     pollMinutes: 10,   // how often the page re-checks the JSON
     scrapeHours: 4,    // GitHub Action cadence, used for the "next scrape" hint
-    newDays: 3         // uploads younger than this get a NEW tag
+    newDays: 3,        // uploads younger than this get a NEW tag
+    staleDays: 3       // ranks checked longer ago than this are flagged as old
   }, window.BSR_CONFIG || {});
 
   var root = document.getElementById('bsr-app');
@@ -338,17 +354,17 @@ window.BSR_CONFIG = {
   var DAY = 86400000;
   var state = {
     data: null, stamp: null, loading: false, nextPoll: 0, failures: 0,
-    sort: 'bsr', q: '', maxBsr: 0, maxAge: 0, auto: true
+    sort: 'bsr', q: '', maxBsr: 0, maxAge: 0, maxChecked: 0, auto: true
   };
 
   // ---------- prefs (per-viewer convenience only) ----------
   try {
     var saved = JSON.parse(localStorage.getItem(PREF_KEY) || '{}');
-    ['sort', 'maxBsr', 'maxAge', 'auto'].forEach(function (k) { if (k in saved) state[k] = saved[k]; });
+    ['sort', 'maxBsr', 'maxAge', 'maxChecked', 'auto'].forEach(function (k) { if (k in saved) state[k] = saved[k]; });
   } catch (e) { /* storage blocked */ }
   function savePrefs() {
     try {
-      localStorage.setItem(PREF_KEY, JSON.stringify({ sort: state.sort, maxBsr: state.maxBsr, maxAge: state.maxAge, auto: state.auto }));
+      localStorage.setItem(PREF_KEY, JSON.stringify({ sort: state.sort, maxBsr: state.maxBsr, maxAge: state.maxAge, maxChecked: state.maxChecked, auto: state.auto }));
     } catch (e) { /* ignore */ }
   }
 
@@ -386,6 +402,18 @@ window.BSR_CONFIG = {
     var h = Math.floor(m / 60);
     if (h < 48) return h + ' h ' + (m % 60) + ' min ago';
     return Math.floor(h / 24) + ' days ago';
+  }
+  // Days since the shown BSR was read from Amazon (null = unknown).
+  function rankAge(s) {
+    var t = Date.parse(s.bsr_checked_at || s.last_checked || '');
+    return isNaN(t) ? null : Math.max(0, (Date.now() - t) / DAY);
+  }
+  function rankAgeText(d) {
+    if (d === null) return 'Rank check time unknown';
+    var h = Math.floor(d * 24);
+    if (h < 1) return 'Rank checked under 1 hour ago';
+    if (h < 48) return 'Rank checked ' + h + (h === 1 ? ' hour ago' : ' hours ago');
+    return 'Rank checked ' + Math.floor(d) + ' days ago';
   }
   function clock(ms) {
     var s = Math.max(0, Math.round(ms / 1000));
@@ -456,6 +484,10 @@ window.BSR_CONFIG = {
         var a = ageDays(s.date_first_available);
         if (a === null || a > state.maxAge) return false;
       }
+      if (state.maxChecked) {
+        var c = rankAge(s);
+        if (c === null || c > state.maxChecked) return false;
+      }
       if (q) {
         var hay = [s.title, s.brand, s.asin].join(' ').toLowerCase();
         if (hay.indexOf(q) === -1) return false;
@@ -492,8 +524,11 @@ window.BSR_CONFIG = {
     var best = all.slice().sort(function (a, b) { return a.bsr - b.bsr; })[0];
     var newest = all.map(function (s) { return s.date_first_available; }).filter(Boolean).sort().pop();
     var fresh = all.filter(function (s) { var a = ageDays(s.date_first_available); return a !== null && a <= 7; }).length;
+    var checkedToday = all.filter(function (s) { var c = rankAge(s); return c !== null && c <= 1; }).length;
+    var stale = all.filter(function (s) { var c = rankAge(s); return c === null || c > cfg.staleDays; }).length;
     var tiles = [
       ['Shirts with BSR', num(all.length), state.data && state.data.stats ? num(state.data.stats.watching || 0) + ' new uploads on watch' : ''],
+      ['Checked in 24 h', num(checkedToday), num(stale) + ' over ' + cfg.staleDays + ' days old'],
       ['Best BSR', best ? '#' + num(best.bsr) : '-', best ? best.brand || best.asin : ''],
       ['Median BSR', ranks.length ? '#' + compact(median(ranks)) : '-', ranks.filter(function (r) { return r <= 100000; }).length + ' under 100k'],
       ['Avg price', prices.length ? '$' + (prices.reduce(function (a, b) { return a + b; }, 0) / prices.length).toFixed(2) : '-', prices.length ? '$' + Math.min.apply(null, prices).toFixed(2) + ' - $' + Math.max.apply(null, prices).toFixed(2) : ''],
@@ -509,6 +544,9 @@ window.BSR_CONFIG = {
   function card(s) {
     var url = safeUrl(s.url) || 'https://www.amazon.com/dp/' + encodeURIComponent(s.asin);
     var age = ageDays(s.date_first_available);
+    var checked = rankAge(s);
+    var old = checked === null || checked > cfg.staleDays;
+    var checkedAt = Date.parse(s.bsr_checked_at || s.last_checked || '');
     var tr = trend(s);
     var trendHtml = tr
       ? sparkline(tr.points) + '<span class="' + (tr.pct >= 0 ? 'bsr-up' : 'bsr-down') + '">' +
@@ -529,6 +567,8 @@ window.BSR_CONFIG = {
         '<div class="bsr-brandline">' + esc(s.brand || 'Unknown brand') + '</div>' +
         '<h3 class="bsr-name"><a href="' + esc(url) + '" target="_blank" rel="noopener nofollow" title="' + esc(s.title) + '">' + esc(s.title || s.asin) + '</a></h3>' +
         '<div class="bsr-rankline"><b>#' + num(s.bsr) + '</b> in ' + esc(s.bsr_category || 'Amazon') + (sub ? '<br>' + sub : '') + '</div>' +
+        '<div class="bsr-checked' + (old ? ' is-old' : '') + '"' + (isNaN(checkedAt) ? '' : ' title="' + esc(new Date(checkedAt).toUTCString()) + '"') + '>' +
+          rankAgeText(checked) + (old ? ' - may have changed' : '') + '</div>' +
         '<div class="bsr-meta"><span class="bsr-price">' + esc(s.price || '-') + '</span>' +
           '<span title="Date First Available">' + fmtDay(s.date_first_available) + (age !== null ? ' &#183; ' + age + 'd' : '') + '</span></div>' +
         '<div class="bsr-trend">' + trendHtml + '</div>' +
@@ -636,6 +676,7 @@ window.BSR_CONFIG = {
   });
   $('bsr-max').addEventListener('change', function (e) { state.maxBsr = +e.target.value; savePrefs(); render(); });
   $('bsr-age').addEventListener('change', function (e) { state.maxAge = +e.target.value; savePrefs(); render(); });
+  $('bsr-checked').addEventListener('change', function (e) { state.maxChecked = +e.target.value; savePrefs(); render(); });
   $('bsr-auto').addEventListener('change', function (e) { state.auto = e.target.checked; savePrefs(); renderClock(); });
   $('bsr-refresh').addEventListener('click', function () { load(true); });
   $('bsr-grid').addEventListener('click', function (e) {
@@ -656,6 +697,7 @@ window.BSR_CONFIG = {
   // Restore controls from prefs, then start.
   $('bsr-max').value = String(state.maxBsr);
   $('bsr-age').value = String(state.maxAge);
+  $('bsr-checked').value = String(state.maxChecked);
   $('bsr-auto').checked = !!state.auto;
   syncSort();
 

@@ -43,6 +43,12 @@
       <option value='30'>Last 30 days</option>
       <option value='90'>Last 90 days</option>
     </select>
+    <select aria-label='Rank checked within' class='bsr-field' id='bsr-checked'>
+      <option value='0'>Rank checked any time</option>
+      <option value='1'>Rank checked in 24 hours</option>
+      <option value='3'>Rank checked in 3 days</option>
+      <option value='7'>Rank checked in 7 days</option>
+    </select>
   </section>
 
   <p aria-live='polite' class='bsr-count' id='bsr-count'>&#8203;</p>
@@ -55,7 +61,7 @@
   <div class='bsr-empty' hidden='hidden' id='bsr-empty'>&#8203;</div>
 
   <footer class='bsr-foot'>
-    Scraped every 4 hours by GitHub Actions &#183; BSR is a snapshot, lower is better &#183;
+    Scraped every 4 hours by GitHub Actions &#183; BSR is a snapshot from the time shown on each card, lower is better &#183;
     <a href='https://www.amazon.com/s?k=funny+shirt&amp;rh=p_6%3AATVPDKIKX0DER&amp;s=date-desc-rank' rel='nofollow noopener' target='_blank'>Source search</a>
   </footer>
   <div aria-live='polite' class='bsr-toast' id='bsr-toast' role='status'>&#8203;</div>
