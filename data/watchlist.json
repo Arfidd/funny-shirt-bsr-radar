@@ -1,179 +1,8 @@
 {
-  "last_updated": "2026-12-31T01:04:37Z",
+  "last_updated": "2026-12-31T12:03:34Z",
   "watch_days": 3.0,
-  "count": 215,
+  "count": 360,
   "items": [
-    {
-      "asin": "B0HXLJSYT9",
-      "first_seen": "2026-12-28T03:34:16Z",
-      "title": "Women's Funny Dancer I Came. I Saw I Forgot The Choreo V-Neck T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/61iwjetySlL._AC_UL320_.jpg",
-      "price": "$18.99",
-      "price_value": 18.99,
-      "url": "https://www.amazon.com/dp/B0HXLJSYT9",
-      "search_position": 14,
-      "sponsored": false,
-      "brand": "Simple quote I Came. I Saw. I Forgot The Choreo.",
-      "bsr": null,
-      "bsr_category": null,
-      "sub_ranks": [],
-      "date_first_available": "2026-12-24",
-      "date_first_available_raw": "December 24, 2026",
-      "last_checked": "2026-12-28T03:34:44Z",
-      "checks": 1
-    },
-    {
-      "asin": "B0HX1ZHXTK",
-      "first_seen": "2026-12-28T03:34:16Z",
-      "title": "Women's Feral Sisters Society Funny Sibling Saying Humor Typography V-Neck T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71OC1Zo6CAL._AC_UL320_.jpg",
-      "price": "$15.18",
-      "price_value": 15.18,
-      "url": "https://www.amazon.com/dp/B0HX1ZHXTK",
-      "search_position": 24,
-      "sponsored": false,
-      "brand": "Feral Sisters Society Sister Humor Typography",
-      "bsr": null,
-      "bsr_category": null,
-      "sub_ranks": [],
-      "date_first_available": "2026-12-20",
-      "date_first_available_raw": "December 20, 2026",
-      "last_checked": "2026-12-28T03:34:54Z",
-      "checks": 1
-    },
-    {
-      "asin": "B0HX1WTKW7",
-      "first_seen": "2026-12-28T03:34:16Z",
-      "title": "Women's Bring It On 2027 Funny New Years Eve Party Celebration V-Neck T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/710ZecxNCRL._AC_UL320_.jpg",
-      "price": "$18.99",
-      "price_value": 18.99,
-      "url": "https://www.amazon.com/dp/B0HX1WTKW7",
-      "search_position": 25,
-      "sponsored": false,
-      "brand": "Heartfelt Type Studio",
-      "bsr": null,
-      "bsr_category": null,
-      "sub_ranks": [],
-      "date_first_available": "2026-12-20",
-      "date_first_available_raw": "December 20, 2026",
-      "last_checked": "2026-12-28T03:35:02Z",
-      "checks": 1
-    },
-    {
-      "asin": "B0HVYQMT1Y",
-      "first_seen": "2026-12-28T03:34:16Z",
-      "title": "Women's No Boxing Today Funny Boxer Boxing Practice Training V-Neck T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/61M+H5nCQGL._AC_UL320_.jpg",
-      "price": "$18.99",
-      "price_value": 18.99,
-      "url": "https://www.amazon.com/dp/B0HVYQMT1Y",
-      "search_position": 82,
-      "sponsored": false,
-      "brand": "Funny Boxing Boxer Disappointed Athlete",
-      "bsr": null,
-      "bsr_category": null,
-      "sub_ranks": [],
-      "date_first_available": "2026-12-13",
-      "date_first_available_raw": "December 13, 2026",
-      "last_checked": "2026-12-28T03:35:08Z",
-      "checks": 1
-    },
-    {
-      "asin": "B0HVJJHCJC",
-      "first_seen": "2026-12-28T03:34:16Z",
-      "title": "Men's Arriba Abajo Al Centro Pa' Dentro Tequila Fiesta Mexican T-Shirt",
-      "brand": "Mademark",
-      "image": "https://m.media-amazon.com/images/I/71-XNAIbQzL._AC_UL320_.jpg",
-      "price": "$12.99",
-      "price_value": 12.99,
-      "url": "https://www.amazon.com/dp/B0HVJJHCJC",
-      "search_position": 95,
-      "sponsored": false,
-      "bsr": null,
-      "bsr_category": null,
-      "sub_ranks": [],
-      "date_first_available": "2026-12-10",
-      "date_first_available_raw": "December 10, 2026",
-      "last_checked": "2026-12-28T03:35:22Z",
-      "checks": 1
-    },
-    {
-      "asin": "B0HTZ6SBMC",
-      "first_seen": "2026-12-28T03:34:16Z",
-      "title": "Women's It's A Kamryn Thing You Wouldn't Understand Kamryn Name V-Neck T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/61xUhhjGDcL._AC_UL320_.jpg",
-      "price": "$19.99",
-      "price_value": 19.99,
-      "url": "https://www.amazon.com/dp/B0HTZ6SBMC",
-      "search_position": 137,
-      "sponsored": false,
-      "brand": "First Name Pride Designs",
-      "bsr": null,
-      "bsr_category": null,
-      "sub_ranks": [],
-      "date_first_available": "2026-12-05",
-      "date_first_available_raw": "December 5, 2026",
-      "last_checked": "2026-12-28T03:35:41Z",
-      "checks": 1
-    },
-    {
-      "asin": "B0HTYC1KSQ",
-      "first_seen": "2026-12-28T03:34:16Z",
-      "title": "Dachshund Doxie Dog Napping Shirt Dachshund Doxie Dog Long Sleeve T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71RqQOYWV8L._AC_UL320_.jpg",
-      "price": "$19.99",
-      "price_value": 19.99,
-      "url": "https://www.amazon.com/dp/B0HTYC1KSQ",
-      "search_position": null,
-      "sponsored": false,
-      "brand": "Funny Dog Lover Tee For Dog Owner",
-      "bsr": null,
-      "bsr_category": null,
-      "sub_ranks": [],
-      "date_first_available": "2026-12-05",
-      "date_first_available_raw": "December 5, 2026",
-      "last_checked": "2026-12-28T03:35:52Z",
-      "checks": 1
-    },
-    {
-      "asin": "B0HTR21H6Y",
-      "first_seen": "2026-12-28T03:34:16Z",
-      "title": "Men's I'm A Toe-Tal Freak Feet Painted Toes Funny Inappropriate T-Shirt",
-      "brand": "Mademark",
-      "image": "https://m.media-amazon.com/images/I/61tH+uq0vkL._AC_UL320_.jpg",
-      "price": "$12.99",
-      "price_value": 12.99,
-      "url": "https://www.amazon.com/dp/B0HTR21H6Y",
-      "search_position": null,
-      "sponsored": false,
-      "bsr": null,
-      "bsr_category": null,
-      "sub_ranks": [],
-      "date_first_available": "2026-12-03",
-      "date_first_available_raw": "December 3, 2026",
-      "last_checked": "2026-12-28T03:36:02Z",
-      "checks": 1
-    },
-    {
-      "asin": "B0HTQCT9NM",
-      "first_seen": "2026-12-28T03:34:16Z",
-      "title": "2027 Same Me Less Patience Funny New Year Sarcastic Retro Long Sleeve T-Shirt",
-      "image": "https://m.media-amazon.com/images/I/71eRA6KnQkL._AC_UL320_.jpg",
-      "price": "$19.99",
-      "price_value": 19.99,
-      "url": "https://www.amazon.com/dp/B0HTQCT9NM",
-      "search_position": null,
-      "sponsored": false,
-      "brand": "Funny Introvert & New Year Humor Apparel",
-      "bsr": null,
-      "bsr_category": null,
-      "sub_ranks": [],
-      "date_first_available": "2026-12-03",
-      "date_first_available_raw": "December 3, 2026",
-      "last_checked": "2026-12-28T03:36:10Z",
-      "checks": 1
-    },
     {
       "asin": "B0HY2W5DW3",
       "first_seen": "2026-12-28T12:35:55Z",
@@ -2770,7 +2599,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HXZVBSB1",
-      "search_position": 3,
+      "search_position": 4,
       "sponsored": false,
       "brand": "Tough Guy Retro Co",
       "bsr": null,
@@ -2779,7 +2608,10 @@
       "date_first_available": "2026-12-27",
       "date_first_available_raw": "December 27, 2026",
       "last_checked": "2026-12-29T00:20:26Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXR818YQ",
@@ -2789,7 +2621,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HXR818YQ",
-      "search_position": 9,
+      "search_position": 10,
       "sponsored": false,
       "brand": "Funny Goose Classroom Humor",
       "bsr": null,
@@ -2798,7 +2630,11 @@
       "date_first_available": "2026-12-25",
       "date_first_available_raw": "December 25, 2026",
       "last_checked": "2026-12-29T00:20:40Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny",
+        "jobs"
+      ]
     },
     {
       "asin": "B0HX9G4BZC",
@@ -2808,7 +2644,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HX9G4BZC",
-      "search_position": 22,
+      "search_position": 24,
       "sponsored": false,
       "brand": "Beam Me Up Jesus Funny Cat Tee",
       "bsr": null,
@@ -2817,7 +2653,10 @@
       "date_first_available": "2026-12-22",
       "date_first_available_raw": "December 22, 2026",
       "last_checked": "2026-12-29T00:20:47Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HW8C2ZMD",
@@ -2827,7 +2666,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HW8C2ZMD",
-      "search_position": 62,
+      "search_position": 64,
       "sponsored": false,
       "brand": "Cupid Lifting Weights Romantic Valentine Gym Tees",
       "bsr": null,
@@ -2836,7 +2675,10 @@
       "date_first_available": "2026-12-15",
       "date_first_available_raw": "December 15, 2026",
       "last_checked": "2026-12-29T00:21:09Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HW2SPP2R",
@@ -2846,7 +2688,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HW2SPP2R",
-      "search_position": 73,
+      "search_position": 76,
       "sponsored": false,
       "brand": "We Saw That Funny Santa Jesus Christmas Retro 80s",
       "bsr": null,
@@ -2855,7 +2697,10 @@
       "date_first_available": "2026-12-14",
       "date_first_available_raw": "December 14, 2026",
       "last_checked": "2026-12-29T00:21:25Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVYGBWYV",
@@ -2865,7 +2710,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HVYGBWYV",
-      "search_position": 81,
+      "search_position": 86,
       "sponsored": false,
       "brand": "Funny Skeleton Gym Workout Meme Tops ..",
       "bsr": null,
@@ -2874,7 +2719,10 @@
       "date_first_available": "2026-12-13",
       "date_first_available_raw": "December 13, 2026",
       "last_checked": "2026-12-29T00:21:33Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVXZ2X9V",
@@ -2885,7 +2733,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HVXZ2X9V",
-      "search_position": 89,
+      "search_position": 93,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -2893,7 +2741,10 @@
       "date_first_available": "2026-12-13",
       "date_first_available_raw": "December 13, 2026",
       "last_checked": "2026-12-29T00:21:40Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVXC59VR",
@@ -2903,7 +2754,7 @@
       "price": "$19.94",
       "price_value": 19.94,
       "url": "https://www.amazon.com/dp/B0HVXC59VR",
-      "search_position": 92,
+      "search_position": 96,
       "sponsored": false,
       "brand": "New Year's Eve Raccoon Opossum Skunk Selfie Shirt",
       "bsr": null,
@@ -2912,7 +2763,10 @@
       "date_first_available": "2026-12-13",
       "date_first_available_raw": "December 13, 2026",
       "last_checked": "2026-12-29T00:21:47Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVKCSBV2",
@@ -2922,7 +2776,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HVKCSBV2",
-      "search_position": 111,
+      "search_position": 118,
       "sponsored": false,
       "brand": "Bruh It's My Birthday Colorful Drip Graffiti",
       "bsr": null,
@@ -2931,7 +2785,10 @@
       "date_first_available": "2026-12-10",
       "date_first_available_raw": "December 10, 2026",
       "last_checked": "2026-12-29T00:22:12Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVHQX9BX",
@@ -2941,7 +2798,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HVHQX9BX",
-      "search_position": 116,
+      "search_position": 123,
       "sponsored": false,
       "brand": "Raccoon Katana Art and Martial Arts Gifts",
       "bsr": null,
@@ -2950,7 +2807,10 @@
       "date_first_available": "2026-12-10",
       "date_first_available_raw": "December 10, 2026",
       "last_checked": "2026-12-29T00:22:22Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HV9YCJTG",
@@ -2960,7 +2820,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0HV9YCJTG",
-      "search_position": 125,
+      "search_position": 133,
       "sponsored": false,
       "brand": "Funny 67 New Year 67 New Year's 2027",
       "bsr": null,
@@ -2969,7 +2829,10 @@
       "date_first_available": "2026-12-08",
       "date_first_available_raw": "December 8, 2026",
       "last_checked": "2026-12-29T00:22:40Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HV25HZV7",
@@ -2979,7 +2842,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HV25HZV7",
-      "search_position": 135,
+      "search_position": 143,
       "sponsored": false,
       "brand": "New Year Same Silly Goose Cute Goose New Years Eve",
       "bsr": null,
@@ -2988,7 +2851,10 @@
       "date_first_available": "2026-12-06",
       "date_first_available_raw": "December 6, 2026",
       "last_checked": "2026-12-29T00:22:48Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HY2N9YR3",
@@ -2999,7 +2865,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0HY2N9YR3",
-      "search_position": 2,
+      "search_position": 3,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3007,7 +2873,11 @@
       "date_first_available": "2026-12-28",
       "date_first_available_raw": "December 28, 2026",
       "last_checked": "2026-12-29T11:47:33Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny",
+        "jobs"
+      ]
     },
     {
       "asin": "B0HXZ4CGYF",
@@ -3018,7 +2888,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HXZ4CGYF",
-      "search_position": 4,
+      "search_position": 5,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3026,7 +2896,10 @@
       "date_first_available": "2026-12-27",
       "date_first_available_raw": "December 27, 2026",
       "last_checked": "2026-12-29T11:47:44Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXR7C6ZW",
@@ -3036,7 +2909,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HXR7C6ZW",
-      "search_position": 11,
+      "search_position": 12,
       "sponsored": false,
       "brand": "Boujee New Year Glam Leopard Champagne Sweater",
       "bsr": null,
@@ -3045,7 +2918,10 @@
       "date_first_available": "2026-12-25",
       "date_first_available_raw": "December 25, 2026",
       "last_checked": "2026-12-29T11:47:50Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXR63P92",
@@ -3055,7 +2931,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HXR63P92",
-      "search_position": 12,
+      "search_position": 13,
       "sponsored": false,
       "brand": "Boujee New Year Glam Leopard Champagne Sweater",
       "bsr": null,
@@ -3064,7 +2940,10 @@
       "date_first_available": "2026-12-25",
       "date_first_available_raw": "December 25, 2026",
       "last_checked": "2026-12-29T11:47:59Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXHRKRB7",
@@ -3075,7 +2954,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HXHRKRB7",
-      "search_position": 15,
+      "search_position": 17,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3083,7 +2962,10 @@
       "date_first_available": "2026-12-23",
       "date_first_available_raw": "December 23, 2026",
       "last_checked": "2026-12-29T11:48:06Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXDBF2HH",
@@ -3094,7 +2976,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HXDBF2HH",
-      "search_position": 19,
+      "search_position": 21,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3102,7 +2984,10 @@
       "date_first_available": "2026-12-23",
       "date_first_available_raw": "December 23, 2026",
       "last_checked": "2026-12-29T11:48:16Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HX1Q9XVS",
@@ -3131,7 +3016,7 @@
       "price": "$18.99",
       "price_value": 18.99,
       "url": "https://www.amazon.com/dp/B0HWTG74L7",
-      "search_position": 31,
+      "search_position": 34,
       "sponsored": false,
       "brand": "Kawaii Sleepy Kitty Foodie Puns Introvert Humor",
       "bsr": null,
@@ -3140,7 +3025,10 @@
       "date_first_available": "2026-12-18",
       "date_first_available_raw": "December 18, 2026",
       "last_checked": "2026-12-29T11:48:42Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HWL957GZ",
@@ -3150,7 +3038,7 @@
       "price": "$29.99",
       "price_value": 29.99,
       "url": "https://www.amazon.com/dp/B0HWL957GZ",
-      "search_position": 45,
+      "search_position": 48,
       "sponsored": false,
       "brand": "Funny Tita Aunt For Mother's Day",
       "bsr": null,
@@ -3159,7 +3047,10 @@
       "date_first_available": "2026-12-17",
       "date_first_available_raw": "December 17, 2026",
       "last_checked": "2026-12-29T11:49:02Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HW2YV4F4",
@@ -3169,7 +3060,7 @@
       "price": "$18.95",
       "price_value": 18.95,
       "url": "https://www.amazon.com/dp/B0HW2YV4F4",
-      "search_position": 67,
+      "search_position": 70,
       "sponsored": false,
       "brand": "Do I Look Retired Funny Retirement Shirt",
       "bsr": null,
@@ -3178,7 +3069,10 @@
       "date_first_available": "2026-12-14",
       "date_first_available_raw": "December 14, 2026",
       "last_checked": "2026-12-29T11:49:11Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVYZS91M",
@@ -3189,7 +3083,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HVYZS91M",
-      "search_position": 80,
+      "search_position": 85,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3197,7 +3091,10 @@
       "date_first_available": "2026-12-14",
       "date_first_available_raw": "December 14, 2026",
       "last_checked": "2026-12-29T11:49:28Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVQZ3MKP",
@@ -3207,7 +3104,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HVQZ3MKP",
-      "search_position": 102,
+      "search_position": 108,
       "sponsored": false,
       "brand": "Trash Panda New Year Eve Raccoon Opossum Skunk Tee",
       "bsr": null,
@@ -3216,7 +3113,10 @@
       "date_first_available": "2026-12-12",
       "date_first_available_raw": "December 12, 2026",
       "last_checked": "2026-12-29T11:49:37Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXTD9CC3",
@@ -3226,7 +3126,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HXTD9CC3",
-      "search_position": 8,
+      "search_position": 9,
       "sponsored": false,
       "brand": "O-Fish-Ally Retired 2027 Fishing Outfits",
       "bsr": null,
@@ -3235,7 +3135,10 @@
       "date_first_available": "2026-12-25",
       "date_first_available_raw": "December 25, 2026",
       "last_checked": "2026-12-29T19:18:14Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXHXVWTB",
@@ -3245,7 +3148,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HXHXVWTB",
-      "search_position": 16,
+      "search_position": 18,
       "sponsored": false,
       "brand": "Funny D20 RPG Tabletop Gaming Roleplaying Game",
       "bsr": null,
@@ -3254,7 +3157,10 @@
       "date_first_available": "2026-12-23",
       "date_first_available_raw": "December 23, 2026",
       "last_checked": "2026-12-29T19:18:32Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXCC2BF2",
@@ -3284,7 +3190,7 @@
       "price": "$22.91",
       "price_value": 22.91,
       "url": "https://www.amazon.com/dp/B0HW8TRBZM",
-      "search_position": 60,
+      "search_position": 62,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3292,7 +3198,10 @@
       "date_first_available": "2026-12-15",
       "date_first_available_raw": "December 15, 2026",
       "last_checked": "2026-12-29T19:19:16Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HW8T14J5",
@@ -3321,7 +3230,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HW854WMB",
-      "search_position": 63,
+      "search_position": 65,
       "sponsored": false,
       "brand": "Proud Veteran American Shirt",
       "bsr": null,
@@ -3330,7 +3239,10 @@
       "date_first_available": "2026-12-15",
       "date_first_available_raw": "December 15, 2026",
       "last_checked": "2026-12-29T19:19:35Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVZQV5ZC",
@@ -3359,7 +3271,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HVPMSYRP",
-      "search_position": null,
+      "search_position": 112,
       "sponsored": false,
       "brand": "Faith-Based Easter Resurrection Tee for Men Women",
       "bsr": null,
@@ -3368,7 +3280,10 @@
       "date_first_available": "2026-12-11",
       "date_first_available_raw": "December 11, 2026",
       "last_checked": "2026-12-29T19:20:08Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HV9JDTLM",
@@ -3379,7 +3294,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HV9JDTLM",
-      "search_position": 123,
+      "search_position": 131,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3387,7 +3302,10 @@
       "date_first_available": "2026-12-09",
       "date_first_available_raw": "December 9, 2026",
       "last_checked": "2026-12-29T19:20:15Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HTYPCFHG",
@@ -3398,7 +3316,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HTYPCFHG",
-      "search_position": 144,
+      "search_position": null,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3417,7 +3335,7 @@
       "price": "$14.99",
       "price_value": 14.99,
       "url": "https://www.amazon.com/dp/B0HWWSKQDD",
-      "search_position": 30,
+      "search_position": 33,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3425,7 +3343,10 @@
       "date_first_available": "2026-12-19",
       "date_first_available_raw": "December 19, 2026",
       "last_checked": "2026-12-30T00:59:54Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HWR3D31N",
@@ -3435,7 +3356,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HWR3D31N",
-      "search_position": 33,
+      "search_position": 37,
       "sponsored": false,
       "brand": "Inappropriate Funny Sarcastic Medieval Knight Tees",
       "bsr": null,
@@ -3444,7 +3365,10 @@
       "date_first_available": "2026-12-18",
       "date_first_available_raw": "December 18, 2026",
       "last_checked": "2026-12-30T01:00:03Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HWP1W2XQ",
@@ -3455,7 +3379,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HWP1W2XQ",
-      "search_position": 39,
+      "search_position": 43,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3463,7 +3387,10 @@
       "date_first_available": "2026-12-18",
       "date_first_available_raw": "December 18, 2026",
       "last_checked": "2026-12-30T01:00:11Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HWJ6BFSX",
@@ -3474,7 +3401,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HWJ6BFSX",
-      "search_position": 53,
+      "search_position": 57,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3482,7 +3409,10 @@
       "date_first_available": "2026-12-17",
       "date_first_available_raw": "December 17, 2026",
       "last_checked": "2026-12-30T01:00:21Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVW8XM7L",
@@ -3492,7 +3422,7 @@
       "price": "$17.68",
       "price_value": 17.68,
       "url": "https://www.amazon.com/dp/B0HVW8XM7L",
-      "search_position": 94,
+      "search_position": 98,
       "sponsored": false,
       "brand": "Funny Whatever You Do Don't Fall for Me Nurse",
       "bsr": null,
@@ -3501,7 +3431,10 @@
       "date_first_available": "2026-12-13",
       "date_first_available_raw": "December 13, 2026",
       "last_checked": "2026-12-30T01:00:29Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HV4FPJXF",
@@ -3511,7 +3444,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HV4FPJXF",
-      "search_position": 131,
+      "search_position": 138,
       "sponsored": false,
       "brand": "Funny Rat Howling At Moon Animal Humor",
       "bsr": null,
@@ -3520,7 +3453,10 @@
       "date_first_available": "2026-12-07",
       "date_first_available_raw": "December 7, 2026",
       "last_checked": "2026-12-30T01:00:50Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXH8QH5C",
@@ -3530,7 +3466,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HXH8QH5C",
-      "search_position": 17,
+      "search_position": 19,
       "sponsored": false,
       "brand": "Vina Sovann Designs",
       "bsr": null,
@@ -3539,7 +3475,10 @@
       "date_first_available": "2026-12-23",
       "date_first_available_raw": "December 23, 2026",
       "last_checked": "2026-12-30T11:23:58Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HX9JF589",
@@ -3568,7 +3507,7 @@
       "price": "$22.99",
       "price_value": 22.99,
       "url": "https://www.amazon.com/dp/B0HX12XJSY",
-      "search_position": 29,
+      "search_position": 32,
       "sponsored": false,
       "brand": "Funny New Year Celebrations Fun Party Design",
       "bsr": null,
@@ -3577,7 +3516,10 @@
       "date_first_available": "2026-12-20",
       "date_first_available_raw": "December 20, 2026",
       "last_checked": "2026-12-30T11:24:15Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HWMXW6LN",
@@ -3587,7 +3529,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HWMXW6LN",
-      "search_position": 41,
+      "search_position": null,
       "sponsored": false,
       "brand": "Horse Cartoon Farm Animal Humor",
       "bsr": null,
@@ -3606,7 +3548,7 @@
       "price": "$17.95",
       "price_value": 17.95,
       "url": "https://www.amazon.com/dp/B0HWGPW5PJ",
-      "search_position": 55,
+      "search_position": null,
       "sponsored": false,
       "brand": "Crimson Horizon Studio",
       "bsr": null,
@@ -3625,7 +3567,7 @@
       "price": "$29.99",
       "price_value": 29.99,
       "url": "https://www.amazon.com/dp/B0HWBJ2P3R",
-      "search_position": 59,
+      "search_position": null,
       "sponsored": false,
       "brand": "Girl Version Of My Dad Funny Daughter Designs",
       "bsr": null,
@@ -3645,7 +3587,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HW63VSK5",
-      "search_position": 65,
+      "search_position": null,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3682,7 +3624,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0HVQMFS7K",
-      "search_position": 103,
+      "search_position": 109,
       "sponsored": false,
       "brand": "Gerald The Garden Gnome",
       "bsr": null,
@@ -3691,7 +3633,10 @@
       "date_first_available": "2026-12-11",
       "date_first_available_raw": "December 11, 2026",
       "last_checked": "2026-12-30T11:25:19Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVP6X595",
@@ -3701,7 +3646,7 @@
       "price": "$18.95",
       "price_value": 18.95,
       "url": "https://www.amazon.com/dp/B0HVP6X595",
-      "search_position": 106,
+      "search_position": 113,
       "sponsored": false,
       "brand": "Inappropriate Country Cow Dirty Sayings Gag Gifts",
       "bsr": null,
@@ -3710,7 +3655,10 @@
       "date_first_available": "2026-12-11",
       "date_first_available_raw": "December 11, 2026",
       "last_checked": "2026-12-30T11:25:28Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HV9HHH9F",
@@ -3720,7 +3668,7 @@
       "price": "$24.99",
       "price_value": 24.99,
       "url": "https://www.amazon.com/dp/B0HV9HHH9F",
-      "search_position": 128,
+      "search_position": 135,
       "sponsored": false,
       "brand": "Surf's Up",
       "bsr": null,
@@ -3729,7 +3677,10 @@
       "date_first_available": "2026-12-08",
       "date_first_available_raw": "December 8, 2026",
       "last_checked": "2026-12-30T11:25:34Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HYB39MCY",
@@ -3748,7 +3699,11 @@
       "date_first_available": "2026-12-30",
       "date_first_available_raw": "December 30, 2026",
       "last_checked": "2026-12-30T18:47:55Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "dogs",
+        "funny"
+      ]
     },
     {
       "asin": "B0HXY9GJFZ",
@@ -3758,7 +3713,7 @@
       "price": "$20.99",
       "price_value": 20.99,
       "url": "https://www.amazon.com/dp/B0HXY9GJFZ",
-      "search_position": 5,
+      "search_position": 6,
       "sponsored": false,
       "brand": "pun hiztory",
       "bsr": null,
@@ -3767,7 +3722,10 @@
       "date_first_available": "2026-12-27",
       "date_first_available_raw": "December 27, 2026",
       "last_checked": "2026-12-30T18:48:02Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HX2WTM7W",
@@ -3777,7 +3735,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HX2WTM7W",
-      "search_position": null,
+      "search_position": 26,
       "sponsored": false,
       "brand": "My Red Mare Has Opinions",
       "bsr": null,
@@ -3786,7 +3744,10 @@
       "date_first_available": "2026-12-21",
       "date_first_available_raw": "December 21, 2026",
       "last_checked": "2026-12-30T18:48:11Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HWPP7QWG",
@@ -3797,7 +3758,7 @@
       "price": "$24.99",
       "price_value": 24.99,
       "url": "https://www.amazon.com/dp/B0HWPP7QWG",
-      "search_position": 38,
+      "search_position": 42,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3805,7 +3766,10 @@
       "date_first_available": "2026-12-18",
       "date_first_available_raw": "December 18, 2026",
       "last_checked": "2026-12-30T18:48:26Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HW2FB95Q",
@@ -3815,7 +3779,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HW2FB95Q",
-      "search_position": 72,
+      "search_position": 75,
       "sponsored": false,
       "brand": "Funny No Hockey Today Tee",
       "bsr": null,
@@ -3824,7 +3788,10 @@
       "date_first_available": "2026-12-14",
       "date_first_available_raw": "December 14, 2026",
       "last_checked": "2026-12-30T18:48:43Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HV59XVFQ",
@@ -3835,7 +3802,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HV59XVFQ",
-      "search_position": 129,
+      "search_position": 136,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3843,7 +3810,10 @@
       "date_first_available": "2026-12-07",
       "date_first_available_raw": "December 7, 2026",
       "last_checked": "2026-12-30T18:48:51Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXR55RVT",
@@ -3853,7 +3823,7 @@
       "price": "$21.99",
       "price_value": 21.99,
       "url": "https://www.amazon.com/dp/B0HXR55RVT",
-      "search_position": 10,
+      "search_position": 11,
       "sponsored": false,
       "brand": "Aged Mare Not For Tee",
       "bsr": null,
@@ -3862,7 +3832,10 @@
       "date_first_available": "2026-12-25",
       "date_first_available_raw": "December 25, 2026",
       "last_checked": "2026-12-31T00:50:10Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HXF2SXD8",
@@ -3873,7 +3846,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HXF2SXD8",
-      "search_position": 18,
+      "search_position": 20,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3881,7 +3854,10 @@
       "date_first_available": "2026-12-23",
       "date_first_available_raw": "December 23, 2026",
       "last_checked": "2026-12-31T00:50:19Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HWN51FLS",
@@ -3892,7 +3868,7 @@
       "price": "$19.90",
       "price_value": 19.9,
       "url": "https://www.amazon.com/dp/B0HWN51FLS",
-      "search_position": 40,
+      "search_position": 44,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3900,7 +3876,10 @@
       "date_first_available": "2026-12-17",
       "date_first_available_raw": "December 17, 2026",
       "last_checked": "2026-12-31T00:50:42Z",
-      "checks": 1
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
     },
     {
       "asin": "B0HVXY3Y7Q",
@@ -3910,7 +3889,7 @@
       "price": "$19.99",
       "price_value": 19.99,
       "url": "https://www.amazon.com/dp/B0HVXY3Y7Q",
-      "search_position": 88,
+      "search_position": null,
       "sponsored": false,
       "brand": "Funny Trash Panda New Years Eve Party Humor",
       "bsr": null,
@@ -3930,7 +3909,7 @@
       "price": "$12.99",
       "price_value": 12.99,
       "url": "https://www.amazon.com/dp/B0HV3XQZMY",
-      "search_position": 133,
+      "search_position": 140,
       "sponsored": false,
       "bsr": null,
       "bsr_category": null,
@@ -3938,7 +3917,2742 @@
       "date_first_available": "2026-12-07",
       "date_first_available_raw": "December 7, 2026",
       "last_checked": "2026-12-31T00:51:28Z",
+      "checks": 1,
+      "found_in": [
+        "funny"
+      ]
+    },
+    {
+      "asin": "B0HY6SSS4D",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "I Have to Make Weird Noises Or I'll Die Funny Bird Performance T-Shirt",
+      "brand": "T-Shirts by Irregulariteez",
+      "image": "https://m.media-amazon.com/images/I/61YrLsF2AAL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HY6SSS4D",
+      "search_position": 2,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:50:15Z",
       "checks": 1
+    },
+    {
+      "asin": "B0HXLD8VM3",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "Level 50 Unlocked Crackly Knees 50th Birthday Funny Age Joke T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/61FLHYY9QML._AC_UL320_.jpg",
+      "price": "$12.99",
+      "price_value": 12.99,
+      "url": "https://www.amazon.com/dp/B0HXLD8VM3",
+      "search_position": 15,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-24",
+      "date_first_available_raw": "December 24, 2026",
+      "last_checked": "2026-12-31T11:57:00Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HWS9SFWM",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "Women's Im Not Distracted Im On A Side Quest Cat Knight V-Neck T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71Q0DMLT6gL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HWS9SFWM",
+      "search_position": 35,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HWLZMMW5",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "Sup, My Nilla Vanilla Orchid Funny Meme Vanilla Bean T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/61bJFk3K1GL._AC_UL320_.jpg",
+      "price": "$12.99",
+      "price_value": 12.99,
+      "url": "https://www.amazon.com/dp/B0HWLZMMW5",
+      "search_position": 45,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HW86Y7N2",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "Men's Eat Sleep Sports Repeat Funny Sport Athlete Athletic Game Performance T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61hgO5tFptL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HW86Y7N2",
+      "search_position": 66,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HW7VVZJ9",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "MRI Tech Gifts Funny The Magnet is Always On Radiology Premium Tri-Blend T-Shirt",
+      "brand": "MRI Technologist Gifts",
+      "image": "https://m.media-amazon.com/images/I/71Fucz5H-aL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HW7VVZJ9",
+      "search_position": 67,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HW1D912G",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "Funny Frog Meme for Nap Lovers - A Very Full Schedule Performance T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71LAl6bMH3L._AC_UL320_.jpg",
+      "price": "$16.99",
+      "price_value": 16.99,
+      "url": "https://www.amazon.com/dp/B0HW1D912G",
+      "search_position": 79,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HVZBBRDG",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "Men's Numismatist Coin Collector Funny Coin Collecting Humor T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/61cW6RZiy1L._AC_UL320_.jpg",
+      "price": "$12.99",
+      "price_value": 12.99,
+      "url": "https://www.amazon.com/dp/B0HVZBBRDG",
+      "search_position": 81,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HVZ8XGF1",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "Women's Van Life-trovert Funny Definition Vanlife Nomad Van V-Neck T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/616kdwLHm-L._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HVZ8XGF1",
+      "search_position": 83,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HVV46PB5",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "Women's I Forget What Eight was for Funny Retro V-Neck T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61VFyet7SGL._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HVV46PB5",
+      "search_position": 105,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HVV2HXBZ",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "Women's I Can't Be The Only Weird One Some of You Need to Step It Up V-Neck T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61ZyJZqC+GL._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HVV2HXBZ",
+      "search_position": 106,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HV1YXX8R",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "funny"
+      ],
+      "title": "Dragon Lanterns Chinese Lunar New Year Funny China T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/61b1WpKZibL._AC_UL320_.jpg",
+      "price": "$12.99",
+      "price_value": 12.99,
+      "url": "https://www.amazon.com/dp/B0HV1YXX8R",
+      "search_position": 141,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYKC1WR5",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Funny Love at First Touchdown 2027 Valentine's Day Football Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61qUlrkPxVL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKC1WR5",
+      "search_position": 1,
+      "sponsored": false,
+      "brand": "Retro Cool Football Lover design for man and woman",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:49:50Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKN56Y3",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Funny Love at First Touchdown 2027 Valentine's Day Football Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61iSIUImF0L._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKN56Y3",
+      "search_position": 2,
+      "sponsored": false,
+      "brand": "Retro Cool Football Lover design for man and woman",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:50:23Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKFLVNJ",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Valentine Goose On The Loose Funny Valentine's Day Lover Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61VkEY1Qg+L._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKFLVNJ",
+      "search_position": 3,
+      "sponsored": false,
+      "brand": "Funny Goose Lover Humor for Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:50:43Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYK79SJR",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "More Than Snacks and Naps Funny Valentine's Day Couple Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61-zaQV3P5L._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYK79SJR",
+      "search_position": 4,
+      "sponsored": false,
+      "brand": "Funny Love Humor for Couple Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:51:18Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKM5D88",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "More Than Snacks and Naps Funny Valentine's Day Couple Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61z8ICUlEUL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKM5D88",
+      "search_position": 5,
+      "sponsored": false,
+      "brand": "Funny Love Humor for Couple Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:51:31Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKLBVHM",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Single Like The Last Sock Funny Anti Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61fyfhqA4LL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKLBVHM",
+      "search_position": 6,
+      "sponsored": false,
+      "brand": "Funny Anti Love Humor for Single Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:52:04Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKNTTFR",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Valentine Goose On The Loose Funny Valentine's Day Lover Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61i4muvg9uL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKNTTFR",
+      "search_position": 7,
+      "sponsored": false,
+      "brand": "Funny Goose Lover Humor for Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:52:32Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKBQMS4",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "More Than Snacks and Naps Funny Valentine's Day Couple Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61Xe8BwlccL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKBQMS4",
+      "search_position": 8,
+      "sponsored": false,
+      "brand": "Funny Love Humor for Couple Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:53:09Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKL6C8B",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Valentine Goose On The Loose Funny Valentine's Day Lover Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61K8oa+qIWL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKL6C8B",
+      "search_position": 9,
+      "sponsored": false,
+      "brand": "Funny Goose Lover Humor for Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:53:42Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKHBXM5",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Single Like The Last Sock Funny Anti Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61q7mATv8XL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKHBXM5",
+      "search_position": 10,
+      "sponsored": false,
+      "brand": "Funny Anti Love Humor for Single Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:54:19Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKJGZDB",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "My Valentines Can't Sit Still Funny Teacher Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61hxgHNRV6L._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKJGZDB",
+      "search_position": 11,
+      "sponsored": false,
+      "brand": "Funny School Teacher Humor for Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:54:58Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYK95DBS",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "My Valentines Can't Sit Still Funny Teacher Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/618wmaEWjEL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYK95DBS",
+      "search_position": 12,
+      "sponsored": false,
+      "brand": "Funny School Teacher Humor for Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:55:32Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKQJMCJ",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "My Valentines Can't Sit Still Funny Teacher Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61fiOEBfufL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKQJMCJ",
+      "search_position": 13,
+      "sponsored": false,
+      "brand": "Funny School Teacher Humor for Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:56:07Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYKDBHGN",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Single Like The Last Sock Funny Anti Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/615q7WeRShL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYKDBHGN",
+      "search_position": 14,
+      "sponsored": false,
+      "brand": "Funny Anti Love Humor for Single Women and Men",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:56:33Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYK8VQCT",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Dad Men Fathers Day Handyman The Fixfather Fix Anything Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61j7n6SmxxL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYK8VQCT",
+      "search_position": 15,
+      "sponsored": false,
+      "brand": "THE FIXFATHER",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:57:07Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYK8WHR7",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "2027 Reed Family Reunion Matching Gathering Celebration Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/71d1taHntwL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYK8WHR7",
+      "search_position": 16,
+      "sponsored": false,
+      "brand": "Best Reed Family Reunion Ever",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:57:41Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYK635B3",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "2027 Reyes Family Reunion Matching Gathering Celebration Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/712pI-IDOiL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYK635B3",
+      "search_position": 17,
+      "sponsored": false,
+      "brand": "Best Reyes Family Reunion Ever",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:58:15Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYJZH7MD",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Valentine's Day Goose with Red Bow and Vintage Love Letter Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/71vyfbMtN-L._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJZH7MD",
+      "search_position": 18,
+      "sponsored": false,
+      "brand": "Vintage Goose Valentines for Coquette Bow Lovers",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:58:49Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYJZG729",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Valentine's Day Teacher Groovy ABC Alphabet I Love You Heart Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/613QO8AqGKL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJZG729",
+      "search_position": 19,
+      "sponsored": false,
+      "brand": "Groovy Alphabet Valentines for Preschool Teachers",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-31",
+      "date_first_available_raw": "December 31, 2026",
+      "last_checked": "2026-12-31T11:59:12Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYJRX6D3",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Heart-Covered Happy Puppy Valentine Animal Lovers Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/717Gk3vKacL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJRX6D3",
+      "search_position": 20,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJ9LJCW",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Funny Emergency Department Emergency Room Nurse ER Nurse Adult & Youth Soccer Jersey",
+      "brand": "Emergency Room Nurse Assistant Appreciation Tee",
+      "image": "https://m.media-amazon.com/images/I/51NCT8maFkL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJ9LJCW",
+      "search_position": 21,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJDLJZ4",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Heart-Spotted Happy Cat Valentine Animal Lovers Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61nycm3X+kL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJDLJZ4",
+      "search_position": 22,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJDPFQ3",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Heart Campfire Adventure Valentine Animal Lovers Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/71hNW5S3Z6L._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJDPFQ3",
+      "search_position": 23,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJL1BYL",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Happy Heart Fishing Adventure Valentine Animal Lovers Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/714vlY9HpVL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJL1BYL",
+      "search_position": 24,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJ3Q36X",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Muscular Heart Lifting Dumbbells Valentine Animal Lovers Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61YTU3Rs-XL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJ3Q36X",
+      "search_position": 25,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJCDJYX",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Toujours French Words Always Valentines Day Couples Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/517eKZrgSoL._AC_UL320_.jpg",
+      "price": "$39.99",
+      "price_value": 39.99,
+      "url": "https://www.amazon.com/dp/B0HYJCDJYX",
+      "search_position": 26,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJJ6MZ2",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Plus Qu'hier Moins Que Demain French Love Quote Valentines Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/51zGEJnJnSL._AC_UL320_.jpg",
+      "price": "$39.99",
+      "price_value": 39.99,
+      "url": "https://www.amazon.com/dp/B0HYJJ6MZ2",
+      "search_position": 27,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJ635T3",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Glossy Heart Cyclist Adventure Valentine Animal Lovers Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/718ZRO5hyHL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJ635T3",
+      "search_position": 28,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYHVD446",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Energetic Running Heart Sticker Valentine Animal Lovers Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/6146pdzUCXL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYHVD446",
+      "search_position": 29,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYHTQST7",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Ma Chérie French Words My Darling Valentines Day Romantic Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/51d71ntSQpL._AC_UL320_.jpg",
+      "price": "$39.99",
+      "price_value": 39.99,
+      "url": "https://www.amazon.com/dp/B0HYHTQST7",
+      "search_position": 30,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJ2DR2C",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Cheerful Heart Hiker Adventure Valentine Animal Lovers Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/71PZLV2I6hL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJ2DR2C",
+      "search_position": 31,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJBGBLX",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Joyful Heart Swimmer Splashing Valentine Animal Lovers Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/71HynILdQJL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJBGBLX",
+      "search_position": 32,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJ4PH4B",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Je T'adore French Words I Adore You Valentines Day Couples Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/51oXoyFuAzL._AC_UL320_.jpg",
+      "price": "$39.99",
+      "price_value": 39.99,
+      "url": "https://www.amazon.com/dp/B0HYJ4PH4B",
+      "search_position": 33,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJCR9DF",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Dad Est 1977 Custom Dad Personalized Husband Father Grandpa Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/51yB5e-C8KL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJCR9DF",
+      "search_position": 34,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYH9J8WR",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "My Valentine Is The Game Day Shirt Funny Raccoon Football Comfort Colors Adult Sweatshirt",
+      "image": "https://m.media-amazon.com/images/I/71rX0A3NU0L._AC_UL320_.jpg",
+      "price": "$35.99",
+      "price_value": 35.99,
+      "url": "https://www.amazon.com/dp/B0HYH9J8WR",
+      "search_position": 35,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYHB38VK",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "My Valentine Is The Game Day Shirt Funny Raccoon Football Performance Hoodie",
+      "image": "https://m.media-amazon.com/images/I/71vzSJv0-aL._AC_UL320_.jpg",
+      "price": "$36.99",
+      "price_value": 36.99,
+      "url": "https://www.amazon.com/dp/B0HYHB38VK",
+      "search_position": 36,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJBGGWY",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Valentines Day Football Boys Kids Men Cute Heart Drip T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/713AqnIpbNL._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HYJBGGWY",
+      "search_position": 37,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYHWM7VC",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Personal Growth Has Been Rescheduled Funny Sloth Plant Humor Adult & Youth Soccer Jersey",
+      "brand": "Blackberry Tee Co.",
+      "image": "https://m.media-amazon.com/images/I/71jXdTbJ6LL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYHWM7VC",
+      "search_position": 38,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJ8R3PW",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Easily Distracted By Tits and Chocolate Funny Valentine Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/71HM0n9JR2L._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJ8R3PW",
+      "search_position": 39,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJ1K85H",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Nothing Scares Me Have Vanuatuan Wife Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61fwr+sBKIL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJ1K85H",
+      "search_position": 40,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJKNZWP",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Nothing Scares Me Have Ukrainian Wife Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61lbXJ5wC+L._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJKNZWP",
+      "search_position": 41,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYHSW3LY",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Nothing Scares Me Have Uruguayan Wife Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61XcOQcok5L._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYHSW3LY",
+      "search_position": 42,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJN2WN2",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Nothing Scares Me Have Yemeni Wife Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61iDWp-2CyL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJN2WN2",
+      "search_position": 43,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYJ2Q63Q",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "holidays"
+      ],
+      "title": "Nothing Scares Me Have Ugandan Wife Valentine's Day Adult & Youth Soccer Jersey",
+      "image": "https://m.media-amazon.com/images/I/61GjVRzTVcL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYJ2Q63Q",
+      "search_position": 44,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYBC7Y59",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Men's Funny Fridge Checking Opossum Snack Lover Humor Performance T-Shirt",
+      "brand": "Happy and Funny Family Designs",
+      "image": "https://m.media-amazon.com/images/I/71zLGsKBlgL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HYBC7Y59",
+      "search_position": 1,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-30",
+      "date_first_available_raw": "December 30, 2026",
+      "last_checked": "2026-12-31T11:49:55Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYBBLVWW",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Rag Dog Sauna Cute Puppy Dog Family Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71KbnE10QGL._AC_UL320_.jpg",
+      "price": "$24.99",
+      "price_value": 24.99,
+      "url": "https://www.amazon.com/dp/B0HYBBLVWW",
+      "search_position": 3,
+      "sponsored": false,
+      "brand": "Dog-Family-Design",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-30",
+      "date_first_available_raw": "December 30, 2026",
+      "last_checked": "2026-12-31T11:50:51Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY9GN5PM",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Alphon Quillmane Learn the Rules Artist Meme T-Shirt",
+      "brand": "Newdlebobs",
+      "image": "https://m.media-amazon.com/images/I/71dLU+d5oDL._AC_UL320_.jpg",
+      "price": "$15.00",
+      "price_value": 15.0,
+      "url": "https://www.amazon.com/dp/B0HY9GN5PM",
+      "search_position": 4,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:51:25Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY9SLFFH",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping",
+        "dogs"
+      ],
+      "title": "Nose First Listening Never | Dog Beagle T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71nrRikme0L._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HY9SLFFH",
+      "search_position": 5,
+      "sponsored": false,
+      "brand": "Retro Dog Lover Gifts For Stubborn Dog Owners",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:51:39Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY8W3XM2",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Men's Every Dog Knows My Schedule - Funny Mail Carrier Performance T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71d7JpbaZQL._AC_UL320_.jpg",
+      "price": "$16.99",
+      "price_value": 16.99,
+      "url": "https://www.amazon.com/dp/B0HY8W3XM2",
+      "search_position": 6,
+      "sponsored": false,
+      "brand": "Postal Route Humor",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:52:10Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY8YGTBT",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Dispatcher and Dog Mom 911 Headset Paw Print Dispatch T-Shirt",
+      "brand": "911 Dispatcher Designs",
+      "image": "https://m.media-amazon.com/images/I/61-RqVmtSoL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HY8YGTBT",
+      "search_position": 7,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:52:41Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY8YGL7N",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Stubby and Opinionated Funny Dachshund Wiener Dog Retro T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/612+omsZgmL._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HY8YGL7N",
+      "search_position": 8,
+      "sponsored": false,
+      "brand": "Copper Ear Studio",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:53:17Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY6FR6RB",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Raise Hell Western Cowboy Chihuahua Charcoal Red Comfort Colors Adult Heavyweight T-Shirt",
+      "brand": "T-Shirts by Irregulariteez",
+      "image": "https://m.media-amazon.com/images/I/71skm6BPRpL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HY6FR6RB",
+      "search_position": 9,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:53:52Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY5C6LGR",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "St Patricks Day Funny Smoking Cat Irish Leprechaun Vintage T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71XFXUoZKAL._AC_UL320_.jpg",
+      "price": "$16.99",
+      "price_value": 16.99,
+      "url": "https://www.amazon.com/dp/B0HY5C6LGR",
+      "search_position": 10,
+      "sponsored": false,
+      "brand": "Lucky Irish Labrador Funny Dog",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:54:29Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY5K9D7Q",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Irish Wolfhound Ireland Shamrock Graphic Tee St Patricks Day Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/716mr5-Q9vL._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HY5K9D7Q",
+      "search_position": 11,
+      "sponsored": false,
+      "brand": "Irish Dog Shamrock Portrait St Patricks Day Tee",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:55:07Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY546MSJ",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Mardi Gras Dachshund Wiener on Wheels Funny Parade Float Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71APr8nENDL._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HY546MSJ",
+      "search_position": 12,
+      "sponsored": false,
+      "brand": "Louisiana Carnival Sausage Dog Jester Artwork",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:55:42Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY4ZJVDB",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Funny Cavalier King Charles Spaniel Chinese New Year 2027 Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71rxy68ILoL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HY4ZJVDB",
+      "search_position": 13,
+      "sponsored": false,
+      "brand": "Cavalier King Charles Spaniel Year Of The Goat",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:56:17Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY55BY6X",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "I Hope This Isn't My Adult Weiner Funny Sarcastic Saying Men T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/615ENngeSeL._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HY55BY6X",
+      "search_position": 14,
+      "sponsored": false,
+      "brand": "Funny Sarcastic Saying Quote Gag Gifts",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:56:39Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY51S4K6",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Funny Dog Slogan Dog Snout Dog Friends T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61UsnUrmR1L._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HY51S4K6",
+      "search_position": 15,
+      "sponsored": false,
+      "brand": "Bark Treat Apparel for Men & Women",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:57:17Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY49B8N7",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Men's Boykin Spaniel Vintage Duck Hunting Sporting Dog Artwork Performance T-Shirt",
+      "brand": "Tronic Tees",
+      "image": "https://m.media-amazon.com/images/I/71P6E-HYkvL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HY49B8N7",
+      "search_position": 16,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-28",
+      "date_first_available_raw": "December 28, 2026",
+      "last_checked": "2026-12-31T11:57:49Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY44YM15",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Santa Bring My Pomeranian Treats Cute Christmas Dog Lover Long Sleeve T-Shirt",
+      "brand": "Mocking Merch",
+      "image": "https://m.media-amazon.com/images/I/71PlhYtCrCL._AC_UL320_.jpg",
+      "price": "$21.95",
+      "price_value": 21.95,
+      "url": "https://www.amazon.com/dp/B0HY44YM15",
+      "search_position": 17,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-28",
+      "date_first_available_raw": "December 28, 2026",
+      "last_checked": "2026-12-31T11:58:20Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY42CY6C",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Cavalier King Charles Spaniel All You Need is Love and a Dog Long Sleeve T-Shirt",
+      "brand": "Cavalier King Charles Spaniel Lovers",
+      "image": "https://m.media-amazon.com/images/I/71n1-6HSdOL._AC_UL320_.jpg",
+      "price": "$21.95",
+      "price_value": 21.95,
+      "url": "https://www.amazon.com/dp/B0HY42CY6C",
+      "search_position": 18,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-28",
+      "date_first_available_raw": "December 28, 2026",
+      "last_checked": "2026-12-31T11:58:57Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY42LNS5",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Santa Bring My Springer Spaniel Treats Cute Xmas Dog Lover Long Sleeve T-Shirt",
+      "brand": "Mocking Merch",
+      "image": "https://m.media-amazon.com/images/I/71GYJCn7CYL._AC_UL320_.jpg",
+      "price": "$21.95",
+      "price_value": 21.95,
+      "url": "https://www.amazon.com/dp/B0HY42LNS5",
+      "search_position": 19,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY45RF2F",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Best Dog Mom Ever Cute Rottweiler Lover Rainy Day Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71abpD0f6pL._AC_UL320_.jpg",
+      "price": "$21.95",
+      "price_value": 21.95,
+      "url": "https://www.amazon.com/dp/B0HY45RF2F",
+      "search_position": 20,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY4BBR7X",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Rottweiler I Believe in Santa Paws Cute Christmas Dog Long Sleeve T-Shirt",
+      "brand": "Mocking Merch",
+      "image": "https://m.media-amazon.com/images/I/71HCfRtIqkL._AC_UL320_.jpg",
+      "price": "$21.95",
+      "price_value": 21.95,
+      "url": "https://www.amazon.com/dp/B0HY4BBR7X",
+      "search_position": 21,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY421VMQ",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Santa Bring My Pomeranian Treats Funny Christmas Puppy Dog Long Sleeve T-Shirt",
+      "brand": "Mocking Merch",
+      "image": "https://m.media-amazon.com/images/I/71PlhYtCrCL._AC_UL320_.jpg",
+      "price": "$21.95",
+      "price_value": 21.95,
+      "url": "https://www.amazon.com/dp/B0HY421VMQ",
+      "search_position": 22,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY48NBHQ",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Funny Corgi Design for Men Women Kids Pet Dog Corgi Lovers Comfort Colors Adult Heavyweight T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71OD9qv7wzL._AC_UL320_.jpg",
+      "price": "$23.99",
+      "price_value": 23.99,
+      "url": "https://www.amazon.com/dp/B0HY48NBHQ",
+      "search_position": 23,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY3LT9Z5",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "1977 Dog Lover Papa Knees Click When Walking Birthday T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71fkEIfmULL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HY3LT9Z5",
+      "search_position": 24,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY441Z5Z",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Just a Boy Who Loves Basset Hounds Funny Dog Owner Lover Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71DUKvVDdGL._AC_UL320_.jpg",
+      "price": "$24.99",
+      "price_value": 24.99,
+      "url": "https://www.amazon.com/dp/B0HY441Z5Z",
+      "search_position": 25,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY4GRRQF",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Dachshing to The Pub Funny Dachshund Dog St Patricks Day Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/81dpUH7+cEL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HY4GRRQF",
+      "search_position": 26,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY3GHJS6",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Women's I Don't Walk Make Appearances Funny Shih Tzu Mom Dog Gift V-Neck T-Shirt",
+      "brand": "Funny Shih Tzu Lover Gifts",
+      "image": "https://m.media-amazon.com/images/I/71UmdxcLO5L._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HY3GHJS6",
+      "search_position": 27,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY3WN657",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Belly Rub Gold Medalist Funny Dog Lover Men Women T-Shirt",
+      "brand": "Modern Aesthetic Design Studio",
+      "image": "https://m.media-amazon.com/images/I/61vV9XUOoiL._AC_UL320_.jpg",
+      "price": "$24.97",
+      "price_value": 24.97,
+      "url": "https://www.amazon.com/dp/B0HY3WN657",
+      "search_position": 28,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY3SJTNG",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "You're All Sheep Funny Border Collie Dog in Blue Beanie T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71hltF+xi-L._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HY3SJTNG",
+      "search_position": 29,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY3KHS33",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Funny Maltese Dog Selfie for Valentine's Day Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71EZcR-yCYL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HY3KHS33",
+      "search_position": 30,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY3CV8DS",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Dachshing to The Pub Funny Dachshund Dog St Patricks Day T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71g5v2xUnWL._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HY3CV8DS",
+      "search_position": 31,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY2R7MRT",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Men's Trust Jesus. Walk The Dog. Be Content. Christian Dog Lover T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/61QQ2ct2qbL._AC_UL320_.jpg",
+      "price": "$12.99",
+      "price_value": 12.99,
+      "url": "https://www.amazon.com/dp/B0HY2R7MRT",
+      "search_position": 32,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY1WG49P",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Happy New Year 2027 Dachshund Weiner Dog Puppy Party Family Performance T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71Ia6QrSMoL._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HY1WG49P",
+      "search_position": 33,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY26N4L8",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "St Patricks Day German Shepherd Irish Shamrock Saint Pattys Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71CgnuvgaoL._AC_UL320_.jpg",
+      "price": "$22.99",
+      "price_value": 22.99,
+      "url": "https://www.amazon.com/dp/B0HY26N4L8",
+      "search_position": 34,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY16N3S5",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Women's Corgi Drinking Iced Coffee Funny Dog Meme Corgi Lover Coffee T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/71dmguX390L._AC_UL320_.jpg",
+      "price": "$12.99",
+      "price_value": 12.99,
+      "url": "https://www.amazon.com/dp/B0HY16N3S5",
+      "search_position": 35,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY11N8KN",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Irish Wolfhound Green Fire Clover St Patricks Day Comfort Colors Adult Heavyweight T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/815mM04dRtL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HY11N8KN",
+      "search_position": 36,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXZY2CCC",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping",
+        "dogs"
+      ],
+      "title": "Happy Hour Vizsla Dog Dad Campfire Coffee Funny Camping Premium Tri-Blend T-Shirt",
+      "brand": "CRUDO",
+      "image": "https://m.media-amazon.com/images/I/71rZrc3vWaL._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HXZY2CCC",
+      "search_position": 37,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY19BMDL",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Irish Wolfhound Green Fire Clover St Patricks Day Performance T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/81a6NrVfrEL._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HY19BMDL",
+      "search_position": 38,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXZVBQ6F",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Y'all Need Jesus Funny Dachshund Wiener Dog Christian Humor Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71BeyAqZCKL._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HXZVBQ6F",
+      "search_position": 39,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXZZ3S3M",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Dachshund Valentines Day Heart Lover Dog Valentine Wiener Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71m4HG6+L4L._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HXZZ3S3M",
+      "search_position": 40,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXZYN7G9",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Funny Dachshund Heart Valentine Dog Lover Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71-PRmNscFL._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HXZYN7G9",
+      "search_position": 41,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXZPXP94",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Women's Dachshund Have You Met My Huge Hot Dog Funny Offensive T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/61wIMo09VvL._AC_UL320_.jpg",
+      "price": "$12.99",
+      "price_value": 12.99,
+      "url": "https://www.amazon.com/dp/B0HXZPXP94",
+      "search_position": 42,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXZV7C13",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Chihuahua Drinking Iced Coffee, Hipster Dog Comfort Colors Adult Heavyweight T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/710pPAgPX9L._AC_UL320_.jpg",
+      "price": "$22.99",
+      "price_value": 22.99,
+      "url": "https://www.amazon.com/dp/B0HXZV7C13",
+      "search_position": 43,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXZQ5R1N",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Cavapoo T-Shirt",
+      "brand": "DOG LOVER",
+      "image": "https://m.media-amazon.com/images/I/71PhxsQ9wJL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HXZQ5R1N",
+      "search_position": 44,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXZTZ15J",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Cavapoo Long Sleeve T-Shirt",
+      "brand": "DOG LOVER",
+      "image": "https://m.media-amazon.com/images/I/71QvU8BD9FL._AC_UL320_.jpg",
+      "price": "$24.99",
+      "price_value": 24.99,
+      "url": "https://www.amazon.com/dp/B0HXZTZ15J",
+      "search_position": 45,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXZ93Y6N",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Cavapoo Comfort Colors Adult Heavyweight T-Shirt",
+      "brand": "DOG LOVER",
+      "image": "https://m.media-amazon.com/images/I/71OnrLRCibL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HXZ93Y6N",
+      "search_position": 46,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXZPY9J5",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "dogs"
+      ],
+      "title": "Cavapoo Long Sleeve T-Shirt",
+      "brand": "DOG LOVER",
+      "image": "https://m.media-amazon.com/images/I/71uBig9FC7L._AC_UL320_.jpg",
+      "price": "$24.99",
+      "price_value": 24.99,
+      "url": "https://www.amazon.com/dp/B0HXZPY9J5",
+      "search_position": 47,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HY54P933",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Women's Retro Valentine Coquette Bow Love XOXO Distressed V-Neck T-Shirt",
+      "brand": "Fetinista",
+      "image": "https://m.media-amazon.com/images/I/61N-vOejZVL._AC_UL320_.jpg",
+      "price": "$16.99",
+      "price_value": 16.99,
+      "url": "https://www.amazon.com/dp/B0HY54P933",
+      "search_position": 1,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:50:01Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY53KXF6",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Women's Funny Duck Playing Recorder Musical Animal Meme Humor V-Neck T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71mg0TBOwmL._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HY53KXF6",
+      "search_position": 2,
+      "sponsored": false,
+      "brand": "Therapeutic Quack Orchestra",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:50:30Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY4QS2M4",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Teacher 100 Days of School Raccoon Knight Dragon Performance T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71Cj37V6avL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HY4QS2M4",
+      "search_position": 3,
+      "sponsored": false,
+      "brand": "Medieval Critter Designs",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:51:01Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY13RVSQ",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "You Can Count On Me But Only Up to 15 Funny Leg Amputee Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71flA+IXjjL._AC_UL320_.jpg",
+      "price": "$22.95",
+      "price_value": 22.95,
+      "url": "https://www.amazon.com/dp/B0HY13RVSQ",
+      "search_position": 5,
+      "sponsored": false,
+      "brand": "Abacus Number Joke Below Knee Gifts",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:51:47Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXZ8W92D",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "100 Days of School Cute Silly Goose Duck Teacher Kids Boys Performance T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71wxOymLJQL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HXZ8W92D",
+      "search_position": 6,
+      "sponsored": false,
+      "brand": "100 Days of School Cute Goose Classroom",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:52:16Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXZGWRFG",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Men's Chinese New Year Teacher Dumplings Performance T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71qBvIDtRkL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HXZGWRFG",
+      "search_position": 7,
+      "sponsored": false,
+      "brand": "Chinese New Year Designs by K",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:52:52Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXYR4XTF",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Last Seen At Work 2027 Funny Retirement Forest Creature Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71+2N5QWSrL._AC_UL320_.jpg",
+      "price": "$22.99",
+      "price_value": 22.99,
+      "url": "https://www.amazon.com/dp/B0HXYR4XTF",
+      "search_position": 8,
+      "sponsored": false,
+      "brand": "Quiet Timber Folk",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:53:27Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXYQ8TBS",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "We Do Science Not Sandwiches Funny Science Parkinsons T-Shirt",
+      "brand": "Funny Science Shirts Co.",
+      "image": "https://m.media-amazon.com/images/I/71flHGSeLwL._AC_UL320_.jpg",
+      "price": "$22.99",
+      "price_value": 22.99,
+      "url": "https://www.amazon.com/dp/B0HXYQ8TBS",
+      "search_position": 9,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:54:02Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXYGG5GP",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Funny I Tackled 100 Days of School Football Helmet Boys Kids Performance T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71a6kCRt8HL._AC_UL320_.jpg",
+      "price": "$20.99",
+      "price_value": 20.99,
+      "url": "https://www.amazon.com/dp/B0HXYGG5GP",
+      "search_position": 10,
+      "sponsored": false,
+      "brand": "100th Day of School Dabbing Football Player Kids",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:54:40Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXY3QT59",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Being in Love is Not A Fever Funny School Nurse T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61mkWyBJoHL._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HXY3QT59",
+      "search_position": 11,
+      "sponsored": false,
+      "brand": "Dry Wit Supply Co.",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:55:17Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXXXF3DF",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "18 Valentines Zero Names Funny Pre-K Teacher T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/61pPyUCI6mL._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HXXXF3DF",
+      "search_position": 12,
+      "sponsored": false,
+      "brand": "Dry Wit Supply Co.",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:55:52Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXXN3R35",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "My Class is Turtley Smart Teacher Valentines Funny Turtle Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/613Za8Ont7L._AC_UL320_.jpg",
+      "price": "$22.99",
+      "price_value": 22.99,
+      "url": "https://www.amazon.com/dp/B0HXXN3R35",
+      "search_position": 13,
+      "sponsored": false,
+      "brand": "Chalk And Chuckle Tees",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:56:23Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXX81CH5",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Bruh It's Been 100 Days Funny 100th Day of School Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71oE8I-epwL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HXX81CH5",
+      "search_position": 14,
+      "sponsored": false,
+      "brand": "100 School Days Humor for 2027",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-26",
+      "date_first_available_raw": "December 26, 2026",
+      "last_checked": "2026-12-31T11:56:47Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXWX3B1J",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Funny I was Told There Would Be Sea Stacks Oregon Coast T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71EIYJv5MDL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HXWX3B1J",
+      "search_position": 15,
+      "sponsored": false,
+      "brand": "Shore & Sea Outing Humor",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-26",
+      "date_first_available_raw": "December 26, 2026",
+      "last_checked": "2026-12-31T11:57:25Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXW1ZMJ8",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "What Doesn't Kill You Mutates and Tries Again Funny Science T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71H4u9kj4RL._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HXW1ZMJ8",
+      "search_position": 16,
+      "sponsored": false,
+      "brand": "Funny Microbiology Biology Genetics Science Humor",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-26",
+      "date_first_available_raw": "December 26, 2026",
+      "last_checked": "2026-12-31T11:57:57Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXTFBGZT",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "It's Only Been 100 Days Funny Goose 100th Day of School Premium Tri-Blend T-Shirt",
+      "brand": "Happy 100 Days Of School Teacher Student",
+      "image": "https://m.media-amazon.com/images/I/61T2C3t+-iL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HXTFBGZT",
+      "search_position": 17,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-26",
+      "date_first_available_raw": "December 26, 2026",
+      "last_checked": "2026-12-31T11:58:29Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXPYBDFV",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Cute Teaching Tiny Humans Teacher Christian Preschool Faith Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71VjEupZYQL._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HXPYBDFV",
+      "search_position": 19,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXPVPWRS",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Women's My Ride is a Monster School Bus Funny Monster Truck Boys V-Neck T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71KNpWqZVhL._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HXPVPWRS",
+      "search_position": 20,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXMXHF6M",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Funny Cats Lover Book Teacher Mother Day Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71EZ3hJeHGL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HXMXHF6M",
+      "search_position": 21,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXLYYB2D",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Pure Happiness Drummer Drum Kit Snare St Patricks Day T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/7110QqNB1uL._AC_UL320_.jpg",
+      "price": "$15.99",
+      "price_value": 15.99,
+      "url": "https://www.amazon.com/dp/B0HXLYYB2D",
+      "search_position": 22,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXLLVBNW",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Women's Cute Reading Cats Book Lover Gifts Cat Mom Librarian Teacher V-Neck T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71Zyv61-pAL._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HXLLVBNW",
+      "search_position": 23,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXK48N3Y",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Funny Jesus Let Me Guess New Year New You Christian 2027 Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71joMixRFLL._AC_UL320_.jpg",
+      "price": "$23.99",
+      "price_value": 23.99,
+      "url": "https://www.amazon.com/dp/B0HXK48N3Y",
+      "search_position": 25,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXGR5SFG",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Guys Trip Funny Washington Crossing the Delaware Painting Comfort Colors Adult Heavyweight T-Shirt",
+      "brand": "Best Medieval Memes Apparel",
+      "image": "https://m.media-amazon.com/images/I/71rOO2LcAAL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HXGR5SFG",
+      "search_position": 26,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXHYN3RS",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "Kids 100 Days Y'all Teacher or Student 100th Day of School Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71h6D8+nFiL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HXHYN3RS",
+      "search_position": 27,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXJ52MHF",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "jobs"
+      ],
+      "title": "The Swim Team May Have Been Cut Funny Vasectomy T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71REZ8V4ZJL._AC_UL320_.jpg",
+      "price": "$18.95",
+      "price_value": 18.95,
+      "url": "https://www.amazon.com/dp/B0HXJ52MHF",
+      "search_position": 28,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HYGQV7HC",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Guadalupe Mountains National Park Texas Black Bear Hiking Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/815cgS6XmaL._AC_UL320_.jpg",
+      "price": "$29.99",
+      "price_value": 29.99,
+      "url": "https://www.amazon.com/dp/B0HYGQV7HC",
+      "search_position": 1,
+      "sponsored": false,
+      "brand": "KAEDAM Designs: National Parks",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-30",
+      "date_first_available_raw": "December 30, 2026",
+      "last_checked": "2026-12-31T11:50:09Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYD6LMJV",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Off Road Dad Shirt Funny Dad Said Shortcut We're Winching Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71WhoyMAHOL._AC_UL320_.jpg",
+      "price": "$24.99",
+      "price_value": 24.99,
+      "url": "https://www.amazon.com/dp/B0HYD6LMJV",
+      "search_position": 2,
+      "sponsored": false,
+      "brand": "Off Road Dad Gifts",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-30",
+      "date_first_available_raw": "December 30, 2026",
+      "last_checked": "2026-12-31T11:50:37Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HYD135HP",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Elephant Muay Thai Camp Thailand Thai Boxing Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/81jENwQebCL._AC_UL320_.jpg",
+      "price": "$24.99",
+      "price_value": 24.99,
+      "url": "https://www.amazon.com/dp/B0HYD135HP",
+      "search_position": 3,
+      "sponsored": false,
+      "brand": "Thailand Fight Camp Gifts for Thai Boxers",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-30",
+      "date_first_available_raw": "December 30, 2026",
+      "last_checked": "2026-12-31T11:51:08Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY99BDNG",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Cam 4 03:09 AM Catch Me If You Cam. Deer Trail Funny T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/71N3oQIjg1L._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HY99BDNG",
+      "search_position": 5,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:51:56Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY9D581V",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Rec Cam 12 12:01 Am 19f Funny Deer Trail Cam Hunting T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/71FiesriTjL._AC_UL320_.jpg",
+      "price": "$13.99",
+      "price_value": 13.99,
+      "url": "https://www.amazon.com/dp/B0HY9D581V",
+      "search_position": 6,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:52:26Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY5GWLF1",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Camping Mode On Funny Camper Outdoor Adventure Comfort Colors Adult Heavyweight T-Shirt",
+      "brand": "SH Clothing Gifts",
+      "image": "https://m.media-amazon.com/images/I/61a+xsuukuL._AC_UL320_.jpg",
+      "price": "$23.99",
+      "price_value": 23.99,
+      "url": "https://www.amazon.com/dp/B0HY5GWLF1",
+      "search_position": 7,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-29",
+      "date_first_available_raw": "December 29, 2026",
+      "last_checked": "2026-12-31T11:53:01Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY3ZVR76",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "I Go Outside to Do Less - Laid-Back Camping Humor T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71klOtWdBeL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HY3ZVR76",
+      "search_position": 8,
+      "sponsored": false,
+      "brand": "Leisurely Outdoors",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-28",
+      "date_first_available_raw": "December 28, 2026",
+      "last_checked": "2026-12-31T11:53:35Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY3CQ9S1",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Funny Hiking Camping Joke Long Sleeve T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71cwA-HQq8L._AC_UL320_.jpg",
+      "price": "$24.99",
+      "price_value": 24.99,
+      "url": "https://www.amazon.com/dp/B0HY3CQ9S1",
+      "search_position": 10,
+      "sponsored": false,
+      "brand": "Camping Hiking Jokes",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-28",
+      "date_first_available_raw": "December 28, 2026",
+      "last_checked": "2026-12-31T11:54:49Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY2WW2WB",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Support Wildlife Raise Two Boys Fox Kits Funny Parent Humor T-Shirt",
+      "brand": "Mademark",
+      "image": "https://m.media-amazon.com/images/I/71s7pQBCVCL._AC_UL320_.jpg",
+      "price": "$12.99",
+      "price_value": 12.99,
+      "url": "https://www.amazon.com/dp/B0HY2WW2WB",
+      "search_position": 11,
+      "sponsored": false,
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-28",
+      "date_first_available_raw": "December 28, 2026",
+      "last_checked": "2026-12-31T11:55:25Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HY1M7LDS",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Funny I was Told There Would Be Telescopes Star Party T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71pD-URwcJL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HY1M7LDS",
+      "search_position": 12,
+      "sponsored": false,
+      "brand": "Night Sky Humor",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-28",
+      "date_first_available_raw": "December 28, 2026",
+      "last_checked": "2026-12-31T11:55:59Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXZQPSNY",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Funny Dog Pulling a Cart in Japan Autumn Forest Art Men Kids T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71O4e81ETWL._AC_UL320_.jpg",
+      "price": "$14.99",
+      "price_value": 14.99,
+      "url": "https://www.amazon.com/dp/B0HXZQPSNY",
+      "search_position": 14,
+      "sponsored": false,
+      "brand": "Kawaii Vintage Japanese Ukiyo-e Animal 90s Graphic",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:56:53Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXZG4GFG",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "That's Not A Bear, It's Dad Snoring Funny Camping Family Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71HzTJ3amDL._AC_UL320_.jpg",
+      "price": "$22.99",
+      "price_value": 22.99,
+      "url": "https://www.amazon.com/dp/B0HXZG4GFG",
+      "search_position": 15,
+      "sponsored": false,
+      "brand": "Lantern Ridge Co",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:57:32Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXZH48M2",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Queen of The Campground Funny Camper Mom Camping Trailer Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71YNxhvt--L._AC_UL320_.jpg",
+      "price": "$22.99",
+      "price_value": 22.99,
+      "url": "https://www.amazon.com/dp/B0HXZH48M2",
+      "search_position": 16,
+      "sponsored": false,
+      "brand": "Lantern Ridge Co",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:58:06Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXZ4G6F8",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Came for The S'Mores Funny Camping Campfire Snack Lover Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71UXCVQU15L._AC_UL320_.jpg",
+      "price": "$22.99",
+      "price_value": 22.99,
+      "url": "https://www.amazon.com/dp/B0HXZ4G6F8",
+      "search_position": 17,
+      "sponsored": false,
+      "brand": "Lantern Ridge Co",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:58:39Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXZ27VY1",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Campfire Before Conference Calls Mountain Camping T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/711Tv6P42TL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HXZ27VY1",
+      "search_position": 18,
+      "sponsored": false,
+      "brand": "Funny Camping Work Life",
+      "bsr": null,
+      "bsr_category": null,
+      "sub_ranks": [],
+      "date_first_available": "2026-12-27",
+      "date_first_available_raw": "December 27, 2026",
+      "last_checked": "2026-12-31T11:59:03Z",
+      "checks": 1
+    },
+    {
+      "asin": "B0HXYY32GJ",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Acoustic Guitar and Camp Fire T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71bRB19da1L._AC_UL320_.jpg",
+      "price": "$24.99",
+      "price_value": 24.99,
+      "url": "https://www.amazon.com/dp/B0HXYY32GJ",
+      "search_position": 19,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXYVNNQK",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Im Into Fitness Fit'ness Deer in My Freezer Hunting T-Shirt",
+      "brand": "Funny I'm Into Fitness Fit'ness Deer In My Freezer",
+      "image": "https://m.media-amazon.com/images/I/71yriBG3xFL._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HXYVNNQK",
+      "search_position": 20,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXYNW6F5",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Hiking Bigfoot and Camping Trip T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71R13vaoxjL._AC_UL320_.jpg",
+      "price": "$24.99",
+      "price_value": 24.99,
+      "url": "https://www.amazon.com/dp/B0HXYNW6F5",
+      "search_position": 21,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXXDTQN4",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Camping Lake T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71S80NRz+fL._AC_UL320_.jpg",
+      "price": "$24.99",
+      "price_value": 24.99,
+      "url": "https://www.amazon.com/dp/B0HXXDTQN4",
+      "search_position": 22,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXX7778Q",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Funny RV Travel Motorhome Camping Road Trips Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71g9HKPaOiL._AC_UL320_.jpg",
+      "price": "$21.99",
+      "price_value": 21.99,
+      "url": "https://www.amazon.com/dp/B0HXX7778Q",
+      "search_position": 23,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXWL6FSY",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Smiling in the Forest Campfire Woodland Pines T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71gWnES7xUL._AC_UL320_.jpg",
+      "price": "$18.99",
+      "price_value": 18.99,
+      "url": "https://www.amazon.com/dp/B0HXWL6FSY",
+      "search_position": 24,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXVC7P8P",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Women's Bryce Canyon National Park Utah Vintage Hoodoos Hiking V-Neck T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/714mTbMbEJL._AC_UL320_.jpg",
+      "price": "$16.95",
+      "price_value": 16.95,
+      "url": "https://www.amazon.com/dp/B0HXVC7P8P",
+      "search_position": 25,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXW2SS7M",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Women's Biscayne National Park Florida Vintage Pelican Hiking V-Neck T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71HQAwU7N2L._AC_UL320_.jpg",
+      "price": "$16.95",
+      "price_value": 16.95,
+      "url": "https://www.amazon.com/dp/B0HXW2SS7M",
+      "search_position": 26,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXRKGZGL",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "I Destroy Silence Funny French Horn Player Marching Band Premium Tri-Blend T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71Wme0h1PBL._AC_UL320_.jpg",
+      "price": "$19.99",
+      "price_value": 19.99,
+      "url": "https://www.amazon.com/dp/B0HXRKGZGL",
+      "search_position": 27,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXRBTCXT",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "Carlsbad Caverns National Park Explore The Caves New Mexico T-Shirt",
+      "brand": "Carlsbad Caverns National Park Souvenir New Mexico",
+      "image": "https://m.media-amazon.com/images/I/71Tq8l9t4uL._AC_UL320_.jpg",
+      "price": "$17.99",
+      "price_value": 17.99,
+      "url": "https://www.amazon.com/dp/B0HXRBTCXT",
+      "search_position": 28,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXQVJ1ZM",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "All Animals are Pettable Some Only Once Vintage Camping T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/810BhCT6-3L._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HXQVJ1ZM",
+      "search_position": 29,
+      "sponsored": false
+    },
+    {
+      "asin": "B0HXQVFVGX",
+      "first_seen": "2026-12-31T11:41:52Z",
+      "found_in": [
+        "camping"
+      ],
+      "title": "I'm A Leader Until There's A Spider Funny Raccoon Camping T-Shirt",
+      "image": "https://m.media-amazon.com/images/I/71G2iL-QUuL._AC_UL320_.jpg",
+      "price": "$13.38",
+      "price_value": 13.38,
+      "url": "https://www.amazon.com/dp/B0HXQVFVGX",
+      "search_position": 30,
+      "sponsored": false
     }
   ]
 }
