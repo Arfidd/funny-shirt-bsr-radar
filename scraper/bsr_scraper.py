@@ -35,6 +35,7 @@ from playwright.sync_api import TimeoutError as PlaywrightTimeout
 from playwright.sync_api import sync_playwright
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from niches import MAIN, classify, load_niches, search_term, search_url  # noqa: E402
 from parsers import AMAZON, is_captcha_page, parse_product_page, parse_search_results  # noqa: E402
 
 SEARCH_URL = "https://www.amazon.com/s?k=funny+shirt&rh=p_6%3AATVPDKIKX0DER&s=date-desc-rank&dc"
@@ -262,13 +263,13 @@ def last_tried(rec):
     return max(rec.get("last_checked") or "", rec.get("last_attempt") or "")
 
 
-def build_queue(tracked, limit, top=0, top_before=""):
+def build_queue(tracked, limit, top=0, top_before="", new=0):
     """Order the product visits for one run.
 
     1. the `top` best-ranked shirts not tried since `top_before`
     2. listings whose page was missing last time (confirm, then drop)
-    3. never-tried listings, in search order
-    4. everything else, longest-untried first
+    3. never-tried listings, in search order (at most `new` of them, 0 = no cap)
+    4. everything else, longest-untried first, then the rest of the new ones
 
     Sorting on the last *attempt* sends a listing that fails to the back of the
     queue, so it cannot stop every following run at the same place.
@@ -278,7 +279,7 @@ def build_queue(tracked, limit, top=0, top_before=""):
     missing = [r for r in records if r.get("misses")]
     fresh = sorted((r for r in records if not last_tried(r)), key=lambda r: r.get("search_position") or 9999)
     seen = sorted((r for r in records if last_tried(r)), key=last_tried)
-    queue = list({r["asin"]: r for r in ranked + missing + fresh + seen}.values())
+    queue = list({r["asin"]: r for r in ranked + missing + fresh[: new or None] + seen + fresh}.values())
     return queue[:limit] if limit else queue
 
 
@@ -299,8 +300,37 @@ def prune(tracked, now, keep_days, watch_days):
 # Run
 # --------------------------------------------------------------------------
 
+def searches(args, niches, today):
+    """(niche id, url, pages) for every search of this run, the main one first."""
+    found = [(MAIN, args.url, args.pages)]
+    for niche in niches:
+        term = search_term(niche, today)
+        if term and args.niche_pages:
+            found.append((niche["id"], search_url(args.url, term), args.niche_pages))
+    return found
+
+
+def tag(records, niches):
+    """Refresh the niche tags of every record and return the tab list for the dashboard."""
+    for rec in records:
+        rec["niches"] = classify(rec, niches)
+    return [{"id": n["id"], "label": n["label"]} for n in niches]
+
+
+def retag(path):
+    """Re-apply niches.json to the saved shirts without visiting Amazon."""
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    payload["niches"] = tag(payload["shirts"], load_niches())
+    write_json(path, payload)
+    log(f"retagged {len(payload['shirts'])} shirts")
+    return 0
+
+
 def run(args):
+    if args.retag:
+        return retag(args.out)
     started = utc_now()
+    niches = load_niches()
     tracked = load_records(args.watchlist, "items")
     tracked.update(load_records(args.out, "shirts"))
     stats = {"search_results": 0, "new_listings": 0, "checked": 0, "with_bsr": 0, "no_bsr": 0, "removed": 0, "blocked": False}
@@ -314,39 +344,50 @@ def run(args):
             for rec in tracked.values():
                 rec["search_position"] = None
             seen = set()
-            for n in range(1, args.pages + 1):
-                url = page_url(args.url, n)
-                log(f"search page {n}: {url}")
-                try:
-                    html = fetch_with_retry(
-                        session, url, 'div[data-component-type="s-search-result"]', args.backoff, AMAZON + "/"
-                    )
-                except Blocked:
-                    stats["blocked"] = True
-                    dump_debug(args.debug_dir, f"search_p{n}_blocked", session.page.content())
-                    log("search page blocked by robot check; keeping previous data", "warning")
+            for source, base, pages in searches(args, niches, datetime.now(timezone.utc).date()):
+                position = 0
+                for n in range(1, pages + 1):
+                    if seen:
+                        polite_sleep(args.min_delay, args.max_delay)
+                    url = page_url(base, n)
+                    log(f"{source} search, page {n}: {url}")
+                    try:
+                        html = fetch_with_retry(
+                            session, url, 'div[data-component-type="s-search-result"]', args.backoff, AMAZON + "/"
+                        )
+                    except Blocked:
+                        stats["blocked"] = True
+                        dump_debug(args.debug_dir, f"search_{source}_p{n}_blocked", session.page.content())
+                        log("search page blocked by robot check; keeping previous data", "warning")
+                        break
+                    found = parse_search_results(html)
+                    log(f"  {len(found)} cards")
+                    if not found:
+                        dump_debug(args.debug_dir, f"search_{source}_p{n}", html)
+                        break
+                    for card in found:
+                        if card["sponsored"] and not args.include_sponsored:
+                            continue
+                        # Niche searches also return unrelated shirts: don't spend visits on them.
+                        if source != MAIN and card["asin"] not in tracked and not classify({**card, "found_in": [source]}, niches):
+                            continue
+                        position += 1
+                        if card["asin"] not in tracked:
+                            tracked[card["asin"]] = {"asin": card["asin"], "first_seen": started, "found_in": []}
+                            stats["new_listings"] += 1
+                        rec = tracked[card["asin"]]
+                        rec["found_in"] = sorted({*rec.get("found_in", [MAIN]), source})
+                        if card["asin"] not in seen:
+                            seen.add(card["asin"])
+                            card["search_position"] = position
+                            absorb_card(rec, card)
+                if stats["blocked"]:
                     break
-                found = parse_search_results(html)
-                log(f"  {len(found)} cards")
-                if not found:
-                    dump_debug(args.debug_dir, f"search_p{n}", html)
-                    break
-                for card in found:
-                    if card["asin"] in seen or (card["sponsored"] and not args.include_sponsored):
-                        continue
-                    seen.add(card["asin"])
-                    card["search_position"] = len(seen)
-                    if card["asin"] not in tracked:
-                        tracked[card["asin"]] = {"asin": card["asin"], "first_seen": started}
-                        stats["new_listings"] += 1
-                    absorb_card(tracked[card["asin"]], card)
-                if n < args.pages:
-                    polite_sleep(args.min_delay, args.max_delay)
             stats["search_results"] = len(seen)
 
             # 2) Product pages, within the per-run budget
             top_before = (datetime.now(timezone.utc) - timedelta(hours=args.top_hours)).strftime("%Y-%m-%dT%H:%M:%SZ")
-            queue = [] if stats["blocked"] else build_queue(tracked, args.max_products, args.top_products, top_before)
+            queue = [] if stats["blocked"] else build_queue(tracked, args.max_products, args.top_products, top_before, args.new_products)
             refused = 0  # robot checks in a row
             log(f"checking {len(queue)} product pages ({stats['new_listings']} new, {len(tracked)} tracked)")
             for i, rec in enumerate(queue, 1):
@@ -414,6 +455,7 @@ def run(args):
             "source_url": args.url,
             "count": len(shirts),
             "stats": stats,
+            "niches": tag(shirts, niches),
             "shirts": shirts,
         },
     )
@@ -430,6 +472,9 @@ def parse_args(argv=None):
     p.add_argument("--pages", type=int, default=int(env("BSR_PAGES", "3")), help="search result pages to read")
     p.add_argument("--max-products", type=int, default=int(env("BSR_MAX_PRODUCTS", "150")), help="product page visits per run (0 = no cap)")
     p.add_argument("--top-products", type=int, default=int(env("BSR_TOP_PRODUCTS", "50")), help="visits reserved for the best-ranked shirts")
+    p.add_argument("--new-products", type=int, default=int(env("BSR_NEW_PRODUCTS", "70")), help="visits for new listings before older ones get a turn (0 = no cap)")
+    p.add_argument("--niche-pages", type=int, default=int(env("BSR_NICHE_PAGES", "1")), help="result pages per niche search in niches.json (0 = off)")
+    p.add_argument("--retag", action="store_true", help="only re-apply niches.json to the saved shirts")
     p.add_argument("--top-hours", type=float, default=float(env("BSR_TOP_HOURS", "12")), help="re-check a best-ranked shirt once its rank is this old")
     p.add_argument("--watch-days", type=float, default=float(env("BSR_WATCH_DAYS", "3")), help="re-check no-BSR listings this long")
     p.add_argument("--keep-days", type=float, default=float(env("BSR_KEEP_DAYS", "14")), help="keep BSR shirts this long")

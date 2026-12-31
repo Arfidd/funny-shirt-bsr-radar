@@ -15,21 +15,21 @@
   if (!root) return;
   function $(id) { return document.getElementById(id); }
 
-  var PREF_KEY = 'bsr-radar-prefs';
+  var PREF_KEY = 'merch-trends-prefs';
   var DAY = 86400000;
   var state = {
     data: null, stamp: null, loading: false, nextPoll: 0, failures: 0,
-    sort: 'bsr', q: '', maxBsr: 0, maxAge: 0, maxChecked: 0, auto: true
+    sort: 'bsr', q: '', maxBsr: 1000000, maxAge: 0, maxChecked: 0, niche: 'all', auto: true
   };
 
   // ---------- prefs (per-viewer convenience only) ----------
   try {
     var saved = JSON.parse(localStorage.getItem(PREF_KEY) || '{}');
-    ['sort', 'maxBsr', 'maxAge', 'maxChecked', 'auto'].forEach(function (k) { if (k in saved) state[k] = saved[k]; });
+    ['sort', 'maxBsr', 'maxAge', 'maxChecked', 'niche', 'auto'].forEach(function (k) { if (k in saved) state[k] = saved[k]; });
   } catch (e) { /* storage blocked */ }
   function savePrefs() {
     try {
-      localStorage.setItem(PREF_KEY, JSON.stringify({ sort: state.sort, maxBsr: state.maxBsr, maxAge: state.maxAge, maxChecked: state.maxChecked, auto: state.auto }));
+      localStorage.setItem(PREF_KEY, JSON.stringify({ sort: state.sort, maxBsr: state.maxBsr, maxAge: state.maxAge, maxChecked: state.maxChecked, niche: state.niche, auto: state.auto }));
     } catch (e) { /* ignore */ }
   }
 
@@ -141,10 +141,36 @@
     return ((state.data && state.data.shirts) || []).filter(function (s) { return s && s.bsr > 0; });
   }
 
-  function visible() {
+  // Same design = same brand and same title once the fit and garment words are gone.
+  function designKey(s) {
+    var t = String(s.title || s.asin).toLowerCase().replace(/[\u2018\u2019]/g, "'")
+      .replace(/^(women's|womens|men's|mens|kids|youth|boys|girls|toddler)\s+/, '')
+      .replace(/\s+(v-neck t-shirt|long sleeve t-shirt|raglan baseball tee|t-shirt|tank top|pullover hoodie|zip hoodie|sweatshirt)$/, '');
+    return String(s.brand || '').toLowerCase() + '|' + t;
+  }
+  // One entry per design: its best-ranked listing, with the others in .versions.
+  function designs() {
+    if (state.designs) return state.designs;
+    var groups = {};
+    shirts().forEach(function (s) {
+      var k = '$' + designKey(s);
+      (groups[k] = groups[k] || []).push(s);
+    });
+    state.designs = Object.keys(groups).map(function (k) {
+      var g = groups[k].sort(function (a, b) { return a.bsr - b.bsr; });
+      var niches = [].concat.apply([], g.map(function (s) { return s.niches || []; }));
+      return Object.assign({}, g[0], { niches: niches, versions: g.slice(1) });
+    });
+    return state.designs;
+  }
+  function inNiche(s, id) { return id === 'all' || s.niches.indexOf(id) !== -1; }
+  function niches() { return (state.data && state.data.niches) || []; }
+
+  // Designs passing every filter except the niche tab; anyRank also skips the BSR limit.
+  function matching(anyRank) {
     var q = state.q.trim().toLowerCase();
-    var list = shirts().filter(function (s) {
-      if (state.maxBsr && s.bsr > state.maxBsr) return false;
+    return designs().filter(function (s) {
+      if (!anyRank && state.maxBsr && s.bsr > state.maxBsr) return false;
       if (state.maxAge) {
         var a = ageDays(s.date_first_available);
         if (a === null || a > state.maxAge) return false;
@@ -154,11 +180,14 @@
         if (c === null || c > state.maxChecked) return false;
       }
       if (q) {
-        var hay = [s.title, s.brand, s.asin].join(' ').toLowerCase();
+        var hay = [s.title, s.brand, s.asin].concat(s.versions.map(function (v) { return v.asin; })).join(' ').toLowerCase();
         if (hay.indexOf(q) === -1) return false;
       }
       return true;
     });
+  }
+
+  function sorted(list) {
     var byPos = function (a, b) { return (a.search_position || 0) - (b.search_position || 0); };
     var cmp = {
       bsr: function (a, b) { return a.bsr - b.bsr || byPos(a, b); },
@@ -222,6 +251,15 @@
       return '#' + num(r.rank) + ' in ' + esc(r.category);
     }).join(' &#183; ');
     var img = safeUrl(s.image);
+    var versions = s.versions.length
+      ? '<div class="bsr-versions"><span>+' + s.versions.length + (s.versions.length === 1 ? ' version' : ' versions') + '</span>' +
+        s.versions.slice(0, 4).map(function (v) {
+          var u = safeUrl(v.url) || 'https://www.amazon.com/dp/' + encodeURIComponent(v.asin), i = safeUrl(v.image);
+          var label = '#' + num(v.bsr) + (v.price ? ', ' + v.price : '') + ' - ' + v.title;
+          return '<a href="' + esc(u) + '" target="_blank" rel="noopener nofollow" title="' + esc(label) + '" aria-label="' + esc(label) + '">' +
+            (i ? '<img src="' + esc(i) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '#' + compact(v.bsr)) + '</a>';
+        }).join('') + '</div>'
+      : '';
     return '<article class="bsr-card">' +
       '<a class="bsr-thumb" href="' + esc(url) + '" target="_blank" rel="noopener nofollow">' +
         (img ? '<img src="' + esc(img) + '" alt="' + esc(s.title) + '" loading="lazy" referrerpolicy="no-referrer">' : '') +
@@ -236,7 +274,7 @@
           rankAgeText(checked) + (old ? ' - may have changed' : '') + '</div>' +
         '<div class="bsr-meta"><span class="bsr-price">' + esc(s.price || '-') + '</span>' +
           '<span title="Date First Available">' + fmtDay(s.date_first_available) + (age !== null ? ' &#183; ' + age + 'd' : '') + '</span></div>' +
-        '<div class="bsr-trend">' + trendHtml + '</div>' +
+        '<div class="bsr-trend">' + trendHtml + '</div>' + versions +
         '<div class="bsr-actions">' +
           '<button class="bsr-btn" type="button" data-copy="' + esc(s.asin) + '">Copy ASIN</button>' +
           '<a class="bsr-btn bsr-btn-primary" href="' + esc(url) + '" target="_blank" rel="noopener nofollow">Amazon &#8599;</a>' +
@@ -245,8 +283,13 @@
   }
 
   function render() {
-    var list = visible();
-    var total = shirts().length;
+    var tabs = niches();
+    if (!tabs.some(function (n) { return n.id === state.niche; })) state.niche = 'all';
+    var pool = matching(false);
+    var list = sorted(pool.filter(function (s) { return inNiche(s, state.niche); }));
+    var total = designs().filter(function (s) { return inNiche(s, state.niche); }).length;
+    var weak = state.maxBsr ? matching(true).filter(function (s) { return inNiche(s, state.niche); }).length - list.length : 0;
+    renderTabs(tabs, pool);
     var grid = $('bsr-grid'), empty = $('bsr-empty');
     renderStats();
     grid.innerHTML = list.map(card).join('');
@@ -256,8 +299,19 @@
         ? 'No shirts match these filters.'
         : 'No shirts with a BSR yet - the next scrape will fill this in.';
     }
-    $('bsr-count').textContent = total ? 'Showing ' + list.length + ' of ' + total + ' shirts' : '';
+    $('bsr-count').innerHTML = !total ? '' : 'Showing ' + num(list.length) + ' of ' + num(total) + ' designs' +
+      (weak ? ' &#183; ' + num(weak) + ' ranked worse than ' + compact(state.maxBsr) + ' hidden <button class="bsr-link" data-show-weak="1" type="button">Show them</button>' : '');
     syncSort();
+  }
+
+  function renderTabs(tabs, pool) {
+    var el = $('bsr-niches');
+    el.hidden = !tabs.length;
+    el.innerHTML = [{ id: 'all', label: 'All shirts' }].concat(tabs).map(function (n) {
+      var c = pool.filter(function (s) { return inNiche(s, n.id); }).length;
+      return '<button type="button" data-niche="' + esc(n.id) + '" aria-pressed="' + (n.id === state.niche) + '">' +
+        esc(n.label) + ' <span>' + num(c) + '</span></button>';
+    }).join('');
   }
 
   function syncSort() {
@@ -300,6 +354,7 @@
         var changed = data.last_updated !== state.stamp;
         var hadData = !!state.stamp;
         state.data = data;
+        state.designs = null;
         state.stamp = data.last_updated || null;
         state.failures = 0;
         notice('');
@@ -331,6 +386,22 @@
     var b = e.target.closest('button[data-sort]');
     if (!b) return;
     state.sort = b.getAttribute('data-sort');
+    savePrefs();
+    render();
+  });
+  $('bsr-niches').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-niche]');
+    if (!b) return;
+    state.niche = b.getAttribute('data-niche');
+    savePrefs();
+    render();
+    var on = $('bsr-niches').querySelector('[aria-pressed="true"]');
+    if (on) on.focus({ preventScroll: true });
+  });
+  $('bsr-count').addEventListener('click', function (e) {
+    if (!e.target.closest('[data-show-weak]')) return;
+    state.maxBsr = 0;
+    $('bsr-max').value = '0';
     savePrefs();
     render();
   });

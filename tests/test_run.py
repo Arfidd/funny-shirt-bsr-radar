@@ -88,6 +88,24 @@ class Run(unittest.TestCase):
         self.run_once()
         self.assertEqual(FakeSession.visits[0], "S02")  # next run starts somewhere else
 
+    def test_niche_searches_add_only_matching_shirts(self):
+        def cards(html):
+            return [{"asin": a, "title": title, "brand": "", "image": "", "price": "", "price_value": None, "url": "", "sponsored": False, "search_position": 1}
+                    for a, title in (("DOG", "Corgi Dog Tee"), ("OTHER", "Plain Tee"), ("S05", "Plain Tee"))]
+
+        def get(session, url, *_):
+            return "dogs" if "k=dog" in url else FakeSession.original(session, url)
+
+        FakeSession.original = FakeSession.get
+        with mock.patch.object(bs, "parse_search_results", lambda html: cards(html) if html == "dogs" else []), mock.patch.object(FakeSession, "get", get), \
+                mock.patch(f"{__name__}.PRODUCT", PRODUCT.replace(">Shirt<", ">Corgi Dog Tee<")):
+            data = self.run_once()
+        found = {s["asin"]: s for s in data["shirts"]}
+        self.assertNotIn("OTHER", found)
+        self.assertEqual(found["DOG"]["niches"], ["dogs"])
+        self.assertEqual(found["S05"]["found_in"], ["dogs", "funny"])
+        self.assertEqual([n["id"] for n in data["niches"]][:2], ["funny", "holidays"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -37,6 +37,18 @@ sale, so a single pass usually finds no ranked shirts. Instead, each run:
    to its `bsr_history` on every later check (this powers the sparkline and "Top movers");
 4. drops no-BSR listings after `--watch-days` (3) and ranked shirts after `--keep-days` (14).
 
+## Niches
+
+`scraper/niches.json` defines the dashboard tabs. A shirt gets a tab when its title or
+brand matches the niche's keywords (it can have several). Niches with a `search` also add
+one results page (`--niche-pages`) of new listings; `daily` terms rotate and `until` terms
+follow the calendar. New listings get at most `--new-products` (70) of a run's visits, so
+extra searches don't add product visits or starve the re-checks. The tabs come from the JSON,
+so editing niches needs no new Blogger theme. Run `python scraper/bsr_scraper.py --retag` to
+apply keyword changes to the saved shirts without visiting Amazon.
+
+## When Amazon refuses a page
+
 If Amazon serves a robot check or its 503 "dogs" page for two listings in a row, the run
 stops, keeps every record's last known values, and adds a warning to the Action log.
 `last_updated` only moves when at least one product page was actually checked.
@@ -93,6 +105,8 @@ Config keys: `dataUrl`, `pollMinutes` (how often the page re-checks the JSON, de
 keeps its NEW tag), `staleDays` (ranks checked longer ago than this are flagged as old).
 
 Dashboard behaviour:
+- Listings of one design (same brand and title, any colour, fit or garment) share a card, with
+  links to the other versions. Shirts ranked above 1M are hidden until the viewer changes the BSR filter.
 - It polls every `pollMinutes` while the tab is visible, checks again when you come
   back to the tab, and shows a toast when a new scrape arrives.
 - After failed fetches it backs off, up to 4× the interval, and keeps showing the last good data.

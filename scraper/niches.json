@@ -1,0 +1,95 @@
+{
+  "_help": "One entry per dashboard tab. 'match' is a regular expression tested on title + brand. 'search' (optional) adds an Amazon search: one term, 'daily' = a different term each day, or 'until' = the first term whose MM-DD has not passed.",
+  "niches": [
+    {
+      "id": "funny",
+      "label": "Funny",
+      "match": "funny|humou?r(?:ous)?|sarcas(?:m|tic)|hilarious|jokes?|memes?|parody|puns?"
+    },
+    {
+      "id": "holidays",
+      "label": "Holidays",
+      "match": "christmas|xmas|santa|new years?|nye|valentines?|valentine'?s|st\\.? ?patrick'?s?|patricks|shamrock|irish|easter|(?:mother|father)'?s day|memorial day|(?:4th|fourth) of july|independence day|halloween|thanksgiving|hanukkah|holidays?|mardi gras|cinco de mayo|juneteenth",
+      "search": {
+        "until": [
+          [
+            "02-07",
+            "valentines day shirt"
+          ],
+          [
+            "03-10",
+            "st patricks day shirt"
+          ],
+          [
+            "04-01",
+            "easter shirt"
+          ],
+          [
+            "05-05",
+            "mothers day shirt"
+          ],
+          [
+            "06-14",
+            "fathers day shirt"
+          ],
+          [
+            "06-28",
+            "4th of july shirt"
+          ],
+          [
+            "10-24",
+            "halloween shirt"
+          ],
+          [
+            "11-18",
+            "thanksgiving shirt"
+          ],
+          [
+            "12-15",
+            "christmas shirt"
+          ],
+          [
+            "12-27",
+            "new year shirt"
+          ],
+          [
+            "12-31",
+            "valentines day shirt"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "family",
+      "label": "Family",
+      "match": "mom|moms|mommy|mama|mum|mothers?|dad|dads|daddy|papa|fathers?|grand(?:ma|pa|mother|father|parents?|son|daughter|kids?)s?|nana|gigi|sisters?|brothers?|siblings?|daughters?|sons?|aunts?|aunties?|uncles?|cousins?|famil(?:y|ies)|wife|husband|parents?"
+    },
+    {
+      "id": "dogs",
+      "label": "Dogs",
+      "match": "dogs?|pupp(?:y|ies)|pups?|doggo|canine|k-?9|poodles?|(?:golden|labrador) retrievers?|labradors?|corgis?|dachshunds?|pugs?|bulldogs?|frenchies?|pit ?bulls?|beagles?|collies?|huskys?|huskies|shih tzus?|chihuahuas?|rottweilers?|german shepherds?|schnauzers?|great danes?|(?:golden|berne|sheepa|cocka)doodles?|dalmatians?|boxers? dogs?|yorkies?|terriers?",
+      "search": "dog lover shirt"
+    },
+    {
+      "id": "jobs",
+      "label": "Jobs",
+      "match": "nurs(?:e|es|ing)|teach(?:er|ers|ing)|doctors?|engineers?|electricians?|plumbers?|mechanics?|welders?|truckers?|truck drivers?|firefighters?|police|paramedics?|emt|lawyers?|attorneys?|accountants?|programmers?|developers?|therapists?|psychologists?|psychiatrists?|pharmacists?|dentists?|dental|hygienists?|vets?|veterinarians?|librarians?|chefs?|bartenders?|baristas?|farmers?|carpenters?|contractors?|pilots?|scientists?|coach(?:es)?|principals?|nicu|icu|radiolog\\w*|social workers?|barbers?|hair ?(?:stylist|dresser)s?|realtors?|office|boss|cowork\\w*|employees?|jobs?",
+      "search": {
+        "daily": [
+          "nurse shirt",
+          "teacher shirt",
+          "mechanic shirt",
+          "firefighter shirt",
+          "truck driver shirt",
+          "engineer shirt"
+        ]
+      }
+    },
+    {
+      "id": "camping",
+      "label": "Camping",
+      "match": "camp(?:s|er|ers|ing|fires?|sites?|grounds?)?|rv|hik(?:e|er|ers|ing)|outdoors?|glamping|bonfires?|s'?mores?|national parks?|backpack(?:er|ing)",
+      "search": "camping shirt"
+    }
+  ]
+}
