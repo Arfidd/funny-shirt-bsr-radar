@@ -90,7 +90,7 @@ def theme_xml(css, markup, js, cfg):
 
 
 def gadget_html(css, markup, js, cfg):
-    return f"""<!-- BSR Radar gadget: Layout > Add a Gadget > HTML/JavaScript, paste everything below. -->
+    return f"""<!-- Merch Trends gadget: Layout > Add a Gadget > HTML/JavaScript, paste everything below. -->
 <style>
 {css}
 </style>
@@ -111,7 +111,7 @@ def preview_html(css, markup, js, cfg):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BSR Radar Preview</title>
+<title>Merch Trends Preview</title>
 {FONTS.replace("&amp;", "&")}
 <style>
 {css}

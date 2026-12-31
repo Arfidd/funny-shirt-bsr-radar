@@ -1,4 +1,4 @@
-/* BSR Radar dashboard - every rule is scoped to #bsr-app so the gadget
+/* Merch Trends dashboard - every rule is scoped to #bsr-app so the gadget
    version can sit inside any Blogger theme without clashing. */
 #bsr-app {
   --bsr-bg: #f6f7f9;

@@ -1,4 +1,4 @@
-# Funny Shirt BSR Radar
+# Merch Trends
 
 A two-part Amazon research tool:
 

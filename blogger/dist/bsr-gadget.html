@@ -1,6 +1,6 @@
-<!-- BSR Radar gadget: Layout > Add a Gadget > HTML/JavaScript, paste everything below. -->
+<!-- Merch Trends gadget: Layout > Add a Gadget > HTML/JavaScript, paste everything below. -->
 <style>
-/* BSR Radar dashboard - every rule is scoped to #bsr-app so the gadget
+/* Merch Trends dashboard - every rule is scoped to #bsr-app so the gadget
    version can sit inside any Blogger theme without clashing. */
 #bsr-app {
   --bsr-bg: #f6f7f9;
@@ -220,8 +220,8 @@
     <div class='bsr-brand'>
       <span aria-hidden='true' class='bsr-logo'>BSR</span>
       <div>
-        <h1 class='bsr-title'>Funny Shirt BSR Radar</h1>
-        <p class='bsr-subtitle'>Newest Amazon-sold &#8220;funny shirt&#8221; listings that already carry a Best Sellers Rank</p>
+        <h1 class='bsr-title'>Merch Trends</h1>
+        <p class='bsr-subtitle'>New Amazon shirts that already have a Best Sellers Rank</p>
       </div>
     </div>
     <div class='bsr-status'>
@@ -278,8 +278,7 @@
   <div class='bsr-empty' hidden='hidden' id='bsr-empty'>&#8203;</div>
 
   <footer class='bsr-foot'>
-    Scraped every 4 hours by GitHub Actions &#183; BSR is a snapshot from the time shown on each card, lower is better &#183;
-    <a href='https://www.amazon.com/s?k=funny+shirt&amp;rh=p_6%3AATVPDKIKX0DER&amp;s=date-desc-rank' rel='nofollow noopener' target='_blank'>Source search</a>
+    Scraped every 4 hours by GitHub Actions &#183; BSR is a snapshot from the time shown on each card, lower is better
   </footer>
   <div aria-live='polite' class='bsr-toast' id='bsr-toast' role='status'>&#8203;</div>
 </div>
@@ -294,7 +293,7 @@ window.BSR_CONFIG = {
 };
 </script>
 <script>
-/* BSR Radar dashboard: fetches bsr_shirts.json, polls for new scrapes,
+/* Merch Trends dashboard: fetches bsr_shirts.json, polls for new scrapes,
    sorts/filters client-side. Configure through window.BSR_CONFIG. */
 (function () {
   'use strict';

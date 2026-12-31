@@ -1,4 +1,4 @@
-/* BSR Radar dashboard: fetches bsr_shirts.json, polls for new scrapes,
+/* Merch Trends dashboard: fetches bsr_shirts.json, polls for new scrapes,
    sorts/filters client-side. Configure through window.BSR_CONFIG. */
 (function () {
   'use strict';
