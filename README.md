@@ -102,9 +102,11 @@ Or edit `blogger/config.json` and run `python blogger/build.py`. You can also ed
 
 Config keys: `dataUrl`, `pollMinutes` (how often the page re-checks the JSON, default 10),
 `scrapeHours` (used for the "next scrape due" tooltip), `newDays` (how many days a listing
-keeps its NEW tag), `staleDays` (ranks checked longer ago than this are flagged as old).
+keeps its NEW tag), `staleDays` (ranks checked longer ago than this are flagged as old), `strongBsr` (ranks up to this get the yellow tag).
 
 Dashboard behaviour:
+- **Rising now** shows the four biggest rank improvements (5% or more, ranked under 1M, checked within `staleDays`).
+- **Saved** shirts are kept in the visitor's browser, with a copy of the card in case the shirt is dropped later.
 - Listings of one design (same brand and title, any colour, fit or garment) share a card, with
   links to the other versions. Shirts ranked above 1M are hidden until the viewer changes the BSR filter.
 - It polls every `pollMinutes` while the tab is visible, checks again when you come

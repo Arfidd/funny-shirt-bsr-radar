@@ -3,240 +3,225 @@
 <html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.0.0' b:version='3' expr:dir='data:blog.languageDirection' lang='en' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
 <head>
   <meta content='width=device-width, initial-scale=1' name='viewport'/>
-  <meta content='#0e1015' name='theme-color'/>
+  <meta content='#15161a' name='theme-color'/>
   <b:include data='blog' name='all-head-content'/>
   <title><data:view.title.escaped/></title>
+  <link href='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2211%22%20fill%3D%22%23ffd02e%22/%3E%3Cpath%20d%3D%22M17%209%209%2012.5%204%2021l7%204.2%202.5-2.6V39h21V22.6l2.5%202.6%207-4.2-5-8.5L31%209c-1.5%204.2-12.5%204.2-14%200Z%22%20fill%3D%22%2315161a%22/%3E%3Cpath%20d%3D%22M17.5%2032.5%2022.5%2027l3.5%203.2%206-7.2M27.2%2022.7l5-.2.3%205%22%20fill%3D%22none%22%20stroke%3D%22%23ffd02e%22%20stroke-width%3D%222.6%22/%3E%3C/svg%3E' rel='icon' type='image/svg+xml'/>
   <link href='https://fonts.googleapis.com' rel='preconnect'/>
   <link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
-  <link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap' rel='stylesheet'/>
+  <link href='https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&amp;display=swap' rel='stylesheet'/>
 <b:skin version='1.0.0'><![CDATA[
 /* Merch Trends dashboard - every rule is scoped to #bsr-app so the gadget
-   version can sit inside any Blogger theme without clashing. */
+   version can sit inside any Blogger theme without clashing.
+   Look: clothing labels. Black header, price-tag yellow, ranks on swing tags. */
 #bsr-app {
-  --bsr-bg: #f6f7f9;
+  --bsr-tag: #ffd02e;
+  --bsr-black: #15161a;
+  --bsr-bg: #f1f2f4;
+  --bsr-head: #15161a;
   --bsr-panel: #ffffff;
-  --bsr-panel-2: #f0f2f5;
-  --bsr-line: #e2e5ea;
-  --bsr-ink: #14171f;
-  --bsr-ink-2: #4a5263;
-  --bsr-ink-3: #7b8394;
-  --bsr-accent: #ff7a1a;
-  --bsr-accent-ink: #ffffff;
-  --bsr-good: #12a150;
-  --bsr-good-ink: #0b7a3b;
-  --bsr-old-ink: #a14a00;
-  --bsr-bad: #d64545;
-  --bsr-hot: #ff5a1f;
-  --bsr-strong: #f0a020;
-  --bsr-ok: #2f7de1;
-  --bsr-slow: #7b61d9;
-  --bsr-cold: #8a93a3;
-  --bsr-radius: 14px;
-  --bsr-shadow: 0 1px 2px rgba(16, 24, 40, .06), 0 4px 14px rgba(16, 24, 40, .06);
-  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bsr-panel-2: #e7e9ec;
+  --bsr-line: #dcdfe4;
+  --bsr-ink: #15161a;
+  --bsr-ink-2: #474b55;
+  --bsr-ink-3: #666b77;
+  --bsr-good: #0b7a3b;
+  --bsr-bad: #b93232;
+  --bsr-old: #96500a;
+  --bsr-focus: #15161a;
+  --bsr-radius: 12px;
+  font-family: Archivo, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color: var(--bsr-ink);
   background: var(--bsr-bg);
-  border-radius: var(--bsr-radius);
-  padding: 20px;
+  border-radius: 16px;
+  padding: 16px;
+  font-size: 14px;
   line-height: 1.45;
-  box-sizing: border-box;
 }
 @media (prefers-color-scheme: dark) {
   #bsr-app:not([data-theme="light"]) {
-    --bsr-bg: #0e1015;
-    --bsr-panel: #161922;
-    --bsr-panel-2: #1d212c;
-    --bsr-line: #272c39;
-    --bsr-ink: #eef0f4;
-    --bsr-ink-2: #b4bac7;
-    --bsr-ink-3: #808899;
-  --bsr-good-ink: #4cc98a;
-  --bsr-old-ink: #f0a35c;
-    --bsr-shadow: 0 1px 2px rgba(0, 0, 0, .4);
+    --bsr-bg: #0f1013;
+    --bsr-head: #1a1c21;
+    --bsr-panel: #1a1c21;
+    --bsr-panel-2: #26292f;
+    --bsr-line: #2e3138;
+    --bsr-ink: #f3f4f6;
+    --bsr-ink-2: #c0c4cd;
+    --bsr-ink-3: #969ba7;
+    --bsr-good: #55cf90;
+    --bsr-bad: #ff8a80;
+    --bsr-old: #f0a860;
+    --bsr-focus: #ffd02e;
   }
-}
-#bsr-app[data-theme="dark"] {
-  --bsr-bg: #0e1015;
-  --bsr-panel: #161922;
-  --bsr-panel-2: #1d212c;
-  --bsr-line: #272c39;
-  --bsr-ink: #eef0f4;
-  --bsr-ink-2: #b4bac7;
-  --bsr-ink-3: #808899;
-  --bsr-good-ink: #4cc98a;
-  --bsr-old-ink: #f0a35c;
-  --bsr-shadow: 0 1px 2px rgba(0, 0, 0, .4);
 }
 #bsr-app *, #bsr-app *::before, #bsr-app *::after { box-sizing: border-box; }
 #bsr-app [hidden] { display: none !important; }
 #bsr-app button, #bsr-app input, #bsr-app select { font: inherit; color: inherit; }
 #bsr-app a { color: inherit; }
+#bsr-app :focus-visible { outline: 3px solid var(--bsr-focus); outline-offset: 2px; }
 
 /* Header */
 #bsr-app .bsr-top {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-  gap: 14px 20px; margin-bottom: 18px;
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 20px 24px;
+  padding: 22px 24px 20px; margin-bottom: 18px; border-radius: 16px; background: var(--bsr-head); color: #f3f4f6;
 }
-#bsr-app .bsr-brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
-#bsr-app .bsr-logo {
-  flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px;
-  background: var(--bsr-accent); color: var(--bsr-accent-ink); font-weight: 800; font-size: 13px; letter-spacing: .04em;
-}
-#bsr-app .bsr-title { margin: 0; font-size: 20px; font-weight: 750; letter-spacing: -.01em; line-height: 1.2; }
-#bsr-app .bsr-subtitle { margin: 2px 0 0; color: var(--bsr-ink-3); font-size: 13px; }
-#bsr-app .bsr-status {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
-  font-size: 13px; color: var(--bsr-ink-2);
-}
-#bsr-app .bsr-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--bsr-cold); flex: none; }
-#bsr-app .bsr-dot[data-state="ok"] { background: var(--bsr-good); box-shadow: 0 0 0 4px rgba(18, 161, 80, .15); }
-#bsr-app .bsr-dot[data-state="loading"] { background: var(--bsr-strong); animation: bsr-pulse 1s infinite alternate; }
-#bsr-app .bsr-dot[data-state="error"] { background: var(--bsr-bad); }
+#bsr-app .bsr-top :focus-visible { outline-color: var(--bsr-tag); }
+#bsr-app .bsr-brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+#bsr-app .bsr-logo { flex: none; display: block; width: 52px; height: 52px; }
+#bsr-app .bsr-title { margin: 0; font-size: 28px; font-weight: 800; font-stretch: 118%; letter-spacing: -.015em; line-height: 1.1; color: #fff; }
+#bsr-app .bsr-subtitle { margin: 4px 0 0; color: #b9bdc7; font-size: 14px; }
+#bsr-app .bsr-status { display: flex; align-items: center; gap: 10px; font-size: 13px; color: #b9bdc7; }
+#bsr-app .bsr-dot { width: 9px; height: 9px; border-radius: 50%; background: #969ba7; flex: none; overflow: hidden; }
+#bsr-app .bsr-dot[data-state="ok"] { background: #55cf90; }
+#bsr-app .bsr-dot[data-state="loading"] { background: var(--bsr-tag); animation: bsr-pulse 1s infinite alternate; }
+#bsr-app .bsr-dot[data-state="error"] { background: #ff8a80; }
 @keyframes bsr-pulse { to { opacity: .35; } }
-#bsr-app .bsr-countdown { font-variant-numeric: tabular-nums; color: var(--bsr-ink-3); }
+#bsr-app .bsr-status .bsr-btn { background: transparent; border-color: #4b4f5a; color: #f3f4f6; margin-left: 4px; }
+#bsr-app .bsr-status .bsr-btn:hover { border-color: var(--bsr-tag); }
+#bsr-app .bsr-stats { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-top: 18px; border-top: 1px dashed #4b4f5a; min-height: 74px; }
+#bsr-app .bsr-stat { padding: 0 18px; border-left: 1px solid #353841; min-width: 0; }
+#bsr-app .bsr-stat:first-child { padding-left: 0; border-left: 0; }
+#bsr-app .bsr-stat-value { display: block; font-size: 24px; font-weight: 750; font-stretch: 110%; line-height: 1.15; font-variant-numeric: tabular-nums; color: #fff; }
+#bsr-app .bsr-stat-label { display: block; margin-top: 3px; font-size: 13px; color: #b9bdc7; }
+
+/* Buttons */
 #bsr-app .bsr-btn {
-  display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 9px;
-  border: 1px solid var(--bsr-line); background: var(--bsr-panel); cursor: pointer; font-size: 13px; font-weight: 600;
-  text-decoration: none; transition: border-color .15s, background .15s;
+  display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 6px 13px; border-radius: 8px;
+  border: 1px solid var(--bsr-line); background: var(--bsr-panel); cursor: pointer; font-size: 13px; font-weight: 650;
+  text-decoration: none; white-space: nowrap; transition: border-color .15s, background .15s;
 }
-#bsr-app .bsr-btn:hover { border-color: var(--bsr-accent); }
-#bsr-app .bsr-btn:focus-visible, #bsr-app .bsr-seg button:focus-visible, #bsr-app .bsr-field:focus-visible {
-  outline: 2px solid var(--bsr-accent); outline-offset: 2px;
-}
+#bsr-app .bsr-btn:hover { border-color: var(--bsr-ink); }
 #bsr-app .bsr-btn[disabled] { opacity: .6; cursor: progress; }
-#bsr-app .bsr-btn-primary { background: var(--bsr-accent); border-color: var(--bsr-accent); color: var(--bsr-accent-ink); }
-#bsr-app .bsr-toggle { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; }
-#bsr-app .bsr-toggle input { accent-color: var(--bsr-accent); width: 15px; height: 15px; margin: 0; }
+#bsr-app .bsr-btn-primary { background: var(--bsr-tag); border-color: var(--bsr-tag); color: var(--bsr-black); }
+#bsr-app .bsr-btn-primary:hover { background: #ffdc5e; border-color: var(--bsr-black); }
+#bsr-app .bsr-link { border: 0; background: none; padding: 0; color: var(--bsr-ink); font-weight: 650; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
 
 /* Notice */
-#bsr-app .bsr-notice {
-  margin: 0 0 16px; padding: 10px 14px; border-radius: 10px; font-size: 13px;
-  background: rgba(214, 69, 69, .1); border: 1px solid rgba(214, 69, 69, .35); color: var(--bsr-ink);
-}
-
-/* Stats */
-#bsr-app .bsr-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
-#bsr-app .bsr-stat {
-  background: var(--bsr-panel); border: 1px solid var(--bsr-line); border-radius: 12px; padding: 12px 14px; box-shadow: var(--bsr-shadow);
-}
-#bsr-app .bsr-stat-label { display: block; font-size: 12px; color: var(--bsr-ink-3); text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
-#bsr-app .bsr-stat-value { display: block; margin-top: 4px; font-size: 22px; font-weight: 750; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
-#bsr-app .bsr-stat-note { display: block; font-size: 12px; color: var(--bsr-ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#bsr-app .bsr-notice { margin: 0 0 16px; padding: 10px 14px; border-radius: 10px; font-size: 13px; background: var(--bsr-panel); border: 1px solid var(--bsr-bad); }
 
 /* Niche tabs */
-#bsr-app .bsr-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+#bsr-app .bsr-tabs { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0 4px 20px; border-bottom: 1px solid var(--bsr-line); }
 #bsr-app .bsr-tabs button {
-  border: 1px solid var(--bsr-line); background: var(--bsr-panel); color: var(--bsr-ink-2); border-radius: 999px;
-  padding: 7px 14px; font-size: 13px; font-weight: 600; cursor: pointer;
+  position: relative; border: 0; background: none; padding: 10px 0 12px; font-size: 15px; font-weight: 600; color: var(--bsr-ink-2); cursor: pointer; white-space: nowrap;
 }
-#bsr-app .bsr-tabs button span { margin-left: 3px; color: var(--bsr-ink-3); font-weight: 500; font-variant-numeric: tabular-nums; }
-#bsr-app .bsr-tabs button:hover { border-color: var(--bsr-accent); }
-#bsr-app .bsr-tabs button[aria-pressed="true"], #bsr-app .bsr-tabs button[aria-pressed="true"] span { background: var(--bsr-ink); border-color: var(--bsr-ink); color: var(--bsr-bg); }
-#bsr-app .bsr-tabs button:focus-visible, #bsr-app .bsr-link:focus-visible { outline: 2px solid var(--bsr-accent); outline-offset: 2px; }
-#bsr-app .bsr-link { border: 0; background: none; padding: 0; color: var(--bsr-ink-2); font-weight: 600; text-decoration: underline; cursor: pointer; }
+#bsr-app .bsr-tabs button span { margin-left: 3px; font-size: 13px; font-weight: 500; color: var(--bsr-ink-3); font-variant-numeric: tabular-nums; }
+#bsr-app .bsr-tabs button:hover { color: var(--bsr-ink); }
+#bsr-app .bsr-tabs button[aria-pressed="true"] { color: var(--bsr-ink); font-weight: 750; }
+#bsr-app .bsr-tabs button[aria-pressed="true"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 4px; background: var(--bsr-tag); border-radius: 4px 4px 0 0; }
+#bsr-app .bsr-tabs .bsr-tab-saved { margin-left: auto; }
+
+/* Rising now */
+#bsr-app .bsr-rising { margin: 0 4px 24px; }
+#bsr-app .bsr-rising h2 { margin: 0; font-size: 19px; font-weight: 800; font-stretch: 112%; letter-spacing: -.01em; }
+#bsr-app .bsr-rising p { margin: 2px 0 12px; font-size: 13px; color: var(--bsr-ink-3); }
+#bsr-app .bsr-rising-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+#bsr-app .bsr-rise { display: flex; gap: 12px; align-items: center; min-width: 0; padding: 10px; border-radius: var(--bsr-radius); background: var(--bsr-panel); border: 1px solid var(--bsr-line); text-decoration: none; }
+#bsr-app .bsr-rise:hover { border-color: var(--bsr-ink); }
+#bsr-app .bsr-rise img { flex: none; width: 76px; height: 84px; object-fit: contain; background: #fff; border-radius: 7px; }
+#bsr-app .bsr-rise > span { min-width: 0; }
+#bsr-app .bsr-rise b { display: block; font-size: 18px; font-weight: 800; color: var(--bsr-good); line-height: 1.2; font-variant-numeric: tabular-nums; }
+#bsr-app .bsr-rise i { display: block; font-style: normal; font-size: 12px; color: var(--bsr-ink-2); font-variant-numeric: tabular-nums; }
+#bsr-app .bsr-rise em { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 3px; font-style: normal; font-size: 13px; font-weight: 600; line-height: 1.3; }
 
 /* Controls */
-#bsr-app .bsr-controls {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 12px;
-  padding: 10px; background: var(--bsr-panel); border: 1px solid var(--bsr-line); border-radius: 12px;
-}
-#bsr-app .bsr-seg { display: inline-flex; flex-wrap: wrap; background: var(--bsr-panel-2); border-radius: 10px; padding: 3px; gap: 2px; }
-#bsr-app .bsr-seg button {
-  border: 0; background: transparent; padding: 7px 12px; border-radius: 8px; cursor: pointer;
-  font-size: 13px; font-weight: 600; color: var(--bsr-ink-2);
-}
-#bsr-app .bsr-seg button[aria-pressed="true"] { background: var(--bsr-panel); color: var(--bsr-ink); box-shadow: var(--bsr-shadow); }
-#bsr-app .bsr-field {
-  height: 36px; padding: 0 10px; border-radius: 9px; border: 1px solid var(--bsr-line);
-  background: var(--bsr-panel); font-size: 13px; min-width: 0;
-}
-#bsr-app .bsr-search { flex: 1 1 200px; }
-#bsr-app .bsr-count { margin: 0 2px 12px; font-size: 13px; color: var(--bsr-ink-3); }
+#bsr-app .bsr-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 4px 12px; }
+#bsr-app .bsr-seg { display: inline-flex; background: var(--bsr-panel-2); border-radius: 9px; padding: 3px; gap: 2px; }
+#bsr-app .bsr-seg button { border: 0; background: transparent; min-height: 32px; padding: 4px 11px; border-radius: 7px; cursor: pointer; font-size: 13px; font-weight: 600; color: var(--bsr-ink-2); white-space: nowrap; }
+#bsr-app .bsr-seg button[aria-pressed="true"] { background: var(--bsr-black); color: #fff; }
+#bsr-app .bsr-field { height: 38px; padding: 0 10px; border-radius: 9px; border: 1px solid var(--bsr-line); background: var(--bsr-panel); font-size: 13px; min-width: 0; }
+#bsr-app .bsr-field::placeholder { color: var(--bsr-ink-3); opacity: 1; }
+#bsr-app .bsr-search { flex: 1 1 170px; }
+#bsr-app .bsr-count { margin: 0 4px 14px; font-size: 13px; color: var(--bsr-ink-2); }
 
 /* Grid + cards */
-#bsr-app .bsr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
-#bsr-app .bsr-card {
-  position: relative; display: flex; flex-direction: column; min-width: 0;
-  background: var(--bsr-panel); border: 1px solid var(--bsr-line); border-radius: var(--bsr-radius);
-  overflow: hidden; box-shadow: var(--bsr-shadow); transition: transform .15s, border-color .15s;
-}
-#bsr-app .bsr-card:hover { transform: translateY(-2px); border-color: var(--bsr-accent); }
-#bsr-app .bsr-thumb { display: block; aspect-ratio: 1 / 1; background: #fff; }
-#bsr-app .bsr-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+#bsr-app .bsr-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; margin: 0 4px; }
+#bsr-app .bsr-card { position: relative; display: flex; flex-direction: column; min-width: 0; background: var(--bsr-panel); border: 1px solid var(--bsr-line); border-radius: var(--bsr-radius); overflow: hidden; transition: border-color .15s; }
+#bsr-app .bsr-card:hover { border-color: var(--bsr-ink); }
+#bsr-app .bsr-thumb { position: relative; display: block; aspect-ratio: 1 / 1; background: #fff; }
+#bsr-app .bsr-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 12px 12px 4px; object-fit: contain; }
+/* Rank swing tag: pointed left end with a punched hole. */
 #bsr-app .bsr-badge {
-  position: absolute; top: 10px; left: 10px; padding: 4px 9px; border-radius: 999px;
-  font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums; color: #fff; background: var(--bsr-cold);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+  position: absolute; top: 12px; left: 10px; height: 30px; padding: 0 11px 0 27px; display: flex; align-items: center;
+  font-size: 15px; font-weight: 800; font-variant-numeric: tabular-nums; color: #fff; background: var(--bsr-black);
+  clip-path: polygon(11px 0, 100% 0, 100% 100%, 11px 100%, 0 50%);
 }
-#bsr-app .bsr-badge.tier-hot { background: var(--bsr-hot); }
-#bsr-app .bsr-badge.tier-strong { background: var(--bsr-strong); }
-#bsr-app .bsr-badge.tier-ok { background: var(--bsr-ok); }
-#bsr-app .bsr-badge.tier-slow { background: var(--bsr-slow); }
-#bsr-app .bsr-new {
-  position: absolute; top: 10px; right: 10px; padding: 3px 8px; border-radius: 999px;
-  font-size: 11px; font-weight: 800; letter-spacing: .04em; background: var(--bsr-good); color: #fff;
-}
-#bsr-app .bsr-body { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px 14px; flex: 1; }
-#bsr-app .bsr-brandline { font-size: 12px; color: var(--bsr-ink-3); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-#bsr-app .bsr-name {
-  margin: 0; font-size: 14px; font-weight: 600; line-height: 1.35;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
-}
+#bsr-app .bsr-badge::before { content: ""; position: absolute; left: 12px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: #fff; }
+#bsr-app .bsr-badge.is-strong { background: var(--bsr-tag); color: var(--bsr-black); }
+#bsr-app .bsr-save { position: absolute; top: 8px; right: 8px; width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid #dcdfe4; border-radius: 50%; background: #fff; color: #15161a; cursor: pointer; padding: 0; }
+#bsr-app .bsr-save:hover { border-color: #15161a; }
+#bsr-app .bsr-save:focus-visible { outline-color: #15161a; }
+#bsr-app .bsr-save svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+#bsr-app .bsr-save[aria-pressed="true"] { background: #15161a; border-color: #15161a; color: #ffd02e; }
+#bsr-app .bsr-save[aria-pressed="true"] svg { fill: currentColor; }
+#bsr-app .bsr-body { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px 14px; flex: 1; border-top: 1px dashed var(--bsr-line); }
+#bsr-app .bsr-brandline { font-size: 12px; color: var(--bsr-ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#bsr-app .bsr-name { margin: 0; font-size: 15px; font-weight: 650; line-height: 1.3; min-height: 2.6em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 #bsr-app .bsr-name a { text-decoration: none; }
 #bsr-app .bsr-name a:hover { text-decoration: underline; }
-#bsr-app .bsr-rankline { font-size: 12px; color: var(--bsr-ink-2); }
-#bsr-app .bsr-rankline b { color: var(--bsr-ink); }
-#bsr-app .bsr-checked { font-size: 12px; font-weight: 600; color: var(--bsr-good-ink); }
-#bsr-app .bsr-checked.is-old { color: var(--bsr-old-ink); }
-#bsr-app .bsr-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; font-size: 12px; color: var(--bsr-ink-2); }
-#bsr-app .bsr-price { font-weight: 750; color: var(--bsr-ink); font-size: 14px; }
-#bsr-app .bsr-trend { display: flex; align-items: center; gap: 8px; min-height: 26px; font-size: 12px; color: var(--bsr-ink-3); }
+#bsr-app .bsr-meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; font-size: 13px; color: var(--bsr-ink-2); }
+#bsr-app .bsr-price { font-weight: 750; color: var(--bsr-ink); font-size: 16px; }
+#bsr-app .bsr-rankline { font-size: 13px; color: var(--bsr-ink-2); }
+#bsr-app .bsr-new { padding: 1px 6px; border-radius: 5px; font-size: 12px; font-weight: 700; background: var(--bsr-tag); color: var(--bsr-black); }
+#bsr-app .bsr-trend { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 650; white-space: nowrap; }
 #bsr-app .bsr-trend svg { flex: none; }
-#bsr-app .bsr-up { color: var(--bsr-good); font-weight: 700; }
-#bsr-app .bsr-down { color: var(--bsr-bad); font-weight: 700; }
+#bsr-app .bsr-up { color: var(--bsr-good); }
+#bsr-app .bsr-down { color: var(--bsr-bad); }
+#bsr-app .bsr-checked { font-size: 12px; color: var(--bsr-ink-3); }
+#bsr-app .bsr-checked.is-old { color: var(--bsr-old); }
 #bsr-app .bsr-versions { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--bsr-ink-3); }
-#bsr-app .bsr-versions a { display: grid; place-items: center; min-width: 32px; height: 32px; border: 1px solid var(--bsr-line); border-radius: 7px; overflow: hidden; background: #fff; color: #14171f; }
-#bsr-app .bsr-versions a:hover { border-color: var(--bsr-accent); }
-#bsr-app .bsr-versions img { width: 30px; height: 30px; object-fit: contain; display: block; }
+#bsr-app .bsr-versions a { display: grid; place-items: center; min-width: 34px; height: 34px; border: 1px solid var(--bsr-line); border-radius: 7px; overflow: hidden; background: #fff; color: #15161a; }
+#bsr-app .bsr-versions a:hover { border-color: var(--bsr-ink); }
+#bsr-app .bsr-versions img { width: 32px; height: 32px; object-fit: contain; display: block; }
 #bsr-app .bsr-actions { display: flex; gap: 8px; margin-top: auto; padding-top: 6px; }
-#bsr-app .bsr-actions .bsr-btn { flex: 1; justify-content: center; padding: 6px 8px; font-size: 12px; white-space: nowrap; }
+#bsr-app .bsr-actions .bsr-btn { flex: 1 1 auto; padding: 6px 8px; }
 
-#bsr-app .bsr-empty {
-  padding: 40px 20px; text-align: center; color: var(--bsr-ink-3); font-size: 14px;
-  background: var(--bsr-panel); border: 1px dashed var(--bsr-line); border-radius: var(--bsr-radius);
-}
-#bsr-app .bsr-skel { height: 340px; border-radius: var(--bsr-radius); background: linear-gradient(90deg, var(--bsr-panel) 0%, var(--bsr-panel-2) 50%, var(--bsr-panel) 100%); background-size: 200% 100%; animation: bsr-shimmer 1.2s infinite linear; border: 1px solid var(--bsr-line); }
-@keyframes bsr-shimmer { to { background-position: -200% 0; } }
+#bsr-app .bsr-empty { margin: 0 4px; padding: 44px 20px; text-align: center; color: var(--bsr-ink-2); font-size: 15px; background: var(--bsr-panel); border: 1px dashed var(--bsr-line); border-radius: var(--bsr-radius); }
+#bsr-app .bsr-skel { height: 380px; border-radius: var(--bsr-radius); background: var(--bsr-panel); border: 1px solid var(--bsr-line); animation: bsr-pulse 1s infinite alternate; }
 
-#bsr-app .bsr-foot { margin-top: 20px; font-size: 12px; color: var(--bsr-ink-3); text-align: center; }
-#bsr-app .bsr-foot a { color: var(--bsr-ink-2); }
+#bsr-app .bsr-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 32px; margin: 32px 4px 0; padding-top: 16px; border-top: 1px dashed var(--bsr-line); font-size: 13px; color: var(--bsr-ink-3); }
+#bsr-app .bsr-foot p { margin: 0; max-width: 66ch; }
+#bsr-app .bsr-toggle { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; }
+#bsr-app .bsr-toggle input { accent-color: var(--bsr-ink); width: 16px; height: 16px; margin: 0; }
 
 #bsr-app .bsr-toast {
   position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none;
-  background: var(--bsr-ink); color: var(--bsr-bg); padding: 10px 16px; border-radius: 10px; font-size: 13px; font-weight: 600;
+  background: var(--bsr-tag); color: var(--bsr-black); padding: 10px 16px; border-radius: 9px; font-size: 14px; font-weight: 650;
   transition: opacity .2s, transform .2s; z-index: 50; max-width: calc(100vw - 32px);
 }
 #bsr-app .bsr-toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 
+@media (max-width: 900px) {
+  #bsr-app .bsr-rising-row { grid-template-columns: repeat(4, 250px); overflow-x: auto; scrollbar-width: none; margin: 0 -4px; padding: 0 4px; }
+}
 @media (max-width: 640px) {
-  #bsr-app { padding: 14px; border-radius: 0; }
-  #bsr-app .bsr-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  #bsr-app { padding: 10px; border-radius: 0; }
+  #bsr-app .bsr-top { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 16px; }
+  #bsr-app .bsr-logo { width: 46px; height: 46px; }
+  #bsr-app .bsr-title { font-size: 23px; }
+  #bsr-app .bsr-subtitle { font-size: 13px; }
+  #bsr-app .bsr-status .bsr-btn { margin-left: auto; }
+  #bsr-app .bsr-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 0; padding-top: 14px; min-height: 116px; }
+  #bsr-app .bsr-stat { padding: 0 0 0 12px; }
+  #bsr-app .bsr-stat:nth-child(odd) { padding-left: 0; border-left: 0; }
+  #bsr-app .bsr-stat-value { font-size: 20px; }
+  #bsr-app .bsr-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 20px; border-bottom: 0; margin-bottom: 14px; }
   #bsr-app .bsr-tabs button { flex: none; }
-  #bsr-app .bsr-title { font-size: 17px; }
-  #bsr-app .bsr-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  #bsr-app .bsr-stat-value { font-size: 18px; }
+  #bsr-app .bsr-tabs button[aria-pressed="true"]::after { bottom: 3px; border-radius: 4px; }
+  #bsr-app .bsr-seg { display: flex; width: 100%; }
+  #bsr-app .bsr-seg button { flex: 1 1 auto; padding: 4px 4px; }
+  #bsr-app .bsr-field { flex: 1 1 45%; height: 42px; }
+  #bsr-app .bsr-search { flex-basis: 100%; font-size: 16px; }
   #bsr-app .bsr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  #bsr-app .bsr-controls .bsr-seg { width: 100%; }
-  #bsr-app .bsr-seg button { flex: 1; padding: 7px 6px; }
-  #bsr-app .bsr-field { flex: 1 1 45%; }
-  #bsr-app .bsr-search { flex-basis: 100%; }
-}
-@media (max-width: 420px) {
   #bsr-app .bsr-body { padding: 10px 10px 12px; }
-  #bsr-app .bsr-actions { flex-wrap: wrap; gap: 6px; }
-  #bsr-app .bsr-trend span:last-child { display: none; }
+  #bsr-app .bsr-name { font-size: 14px; }
+  #bsr-app .bsr-badge { top: 8px; left: 6px; height: 26px; font-size: 13px; padding: 0 8px 0 23px; }
+  #bsr-app .bsr-save { top: 4px; right: 4px; }
+  #bsr-app .bsr-thumb img { padding-top: 34px; }
+  #bsr-app .bsr-trend svg { display: none; }
+  #bsr-app .bsr-actions { flex-direction: column-reverse; gap: 6px; }
+  #bsr-app .bsr-actions .bsr-btn { min-height: 40px; }
 }
-@media (max-width: 359px) {
+@media (max-width: 339px) {
   #bsr-app .bsr-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -245,21 +230,21 @@
 
 /* ---------- Theme shell ---------- */
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: #f6f7f9; color: #14171f; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-@media (prefers-color-scheme: dark) { body { background: #0e1015; color: #eef0f4; } }
+body { margin: 0; background: #f1f2f4; color: #15161a; font-family: Archivo, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+@media (prefers-color-scheme: dark) { body { background: #0f1013; color: #f3f4f6; } }
 .bsr-shell { max-width: 1320px; margin: 0 auto; padding: 12px 16px 32px; }
 .bsr-blogbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 4px 10px; font-size: 13px; }
 .bsr-blogbar a { color: inherit; opacity: .7; text-decoration: none; font-weight: 600; }
 .bsr-blogbar a:hover { opacity: 1; }
-#bsr-app { padding: 8px 0 0; background: transparent; border-radius: 0; }
-.bsr-home .bsr-posts { display: none; }
+#bsr-app { padding: 4px 0 0; background: transparent; border-radius: 0; }
+.bsr-home .bsr-posts, .bsr-home .bsr-blogbar { display: none; }
 .bsr-item #bsr-app { display: none; }
 .bsr-posts { max-width: 760px; margin: 0 auto; line-height: 1.65; font-size: 16px; }
-.bsr-posts a { color: #ff7a1a; }
+.bsr-posts a { color: inherit; text-decoration-color: #ffd02e; text-decoration-thickness: 2px; }
 .bsr-posts .post-title, .bsr-posts h3.post-title { font-size: 28px; line-height: 1.25; margin: 12px 0; }
 .bsr-posts img, .bsr-posts iframe { max-width: 100%; height: auto; }
 .bsr-posts .post-footer, .bsr-posts .blog-pager { font-size: 13px; opacity: .75; }
-@media (max-width: 640px) { .bsr-shell { padding: 8px 16px 24px; } #bsr-app { padding: 4px 0 0; } }
+@media (max-width: 640px) { .bsr-shell { padding: 8px 10px 24px; } #bsr-app { padding: 4px 0 0; } }
 
 ]]></b:skin>
 </head>
@@ -269,55 +254,62 @@ body { margin: 0; background: #f6f7f9; color: #14171f; font-family: Inter, syste
 <div class='bsr' id='bsr-app'>
   <header class='bsr-top'>
     <div class='bsr-brand'>
-      <span aria-hidden='true' class='bsr-logo'>BSR</span>
+      <svg aria-hidden='true' class='bsr-logo' height='52' viewBox='0 0 48 48' width='52' xmlns='http://www.w3.org/2000/svg'>
+        <rect fill='#ffd02e' height='48' rx='11' width='48'/>
+        <path d='M17 9 9 12.5 4 21l7 4.2 2.5-2.6V39h21V22.6l2.5 2.6 7-4.2-5-8.5L31 9c-1.5 4.2-12.5 4.2-14 0Z' fill='#15161a'/>
+        <path d='M17.5 32.5 22.5 27l3.5 3.2 6-7.2M27.2 22.7l5-.2.3 5' fill='none' stroke='#ffd02e' stroke-linecap='round' stroke-linejoin='round' stroke-width='2.6'/>
+      </svg>
       <div>
         <h1 class='bsr-title'>Merch Trends</h1>
-        <p class='bsr-subtitle'>New Amazon shirts that already have a Best Sellers Rank</p>
+        <p class='bsr-subtitle'>New Amazon shirts that are already selling, for print-on-demand sellers</p>
       </div>
     </div>
     <div class='bsr-status'>
       <span class='bsr-dot' data-state='loading' id='bsr-dot'>&#8203;</span>
       <span id='bsr-updated'>Loading data&#8230;</span>
-      <span class='bsr-countdown' id='bsr-countdown'>&#8203;</span>
-      <label class='bsr-toggle'><input checked='checked' id='bsr-auto' type='checkbox'/> Auto-refresh</label>
-      <button class='bsr-btn' id='bsr-refresh' type='button'>&#8635; Refresh</button>
+      <button class='bsr-btn' id='bsr-refresh' type='button'>Refresh</button>
     </div>
+    <div aria-label='Summary' class='bsr-stats' id='bsr-stats' role='group'>&#8203;</div>
   </header>
 
   <p class='bsr-notice' hidden='hidden' id='bsr-notice'>&#8203;</p>
 
-  <section aria-label='Summary' class='bsr-stats' id='bsr-stats'>&#8203;</section>
-
   <div aria-label='Niche' class='bsr-tabs' hidden='hidden' id='bsr-niches' role='group'>&#8203;</div>
+
+  <section aria-labelledby='bsr-rising-title' class='bsr-rising' hidden='hidden' id='bsr-rising'>
+    <h2 id='bsr-rising-title'>Rising now</h2>
+    <p>Biggest rank improvements since we first checked them</p>
+    <div class='bsr-rising-row' id='bsr-rising-row'>&#8203;</div>
+  </section>
 
   <section aria-label='Sort and filter' class='bsr-controls'>
     <div aria-label='Sort by' class='bsr-seg' id='bsr-sort' role='group'>
-      <button aria-pressed='true' data-sort='bsr' type='button'>Lowest BSR</button>
-      <button aria-pressed='false' data-sort='newest' type='button'>Newest upload</button>
+      <button aria-pressed='true' data-sort='bsr' type='button'>Best rank</button>
+      <button aria-pressed='false' data-sort='newest' type='button'>Newest</button>
       <button aria-pressed='false' data-sort='movers' type='button'>Top movers</button>
       <button aria-pressed='false' data-sort='price' type='button'>Price</button>
     </div>
-    <input aria-label='Search title, brand or ASIN' class='bsr-field bsr-search' id='bsr-q' placeholder='Search title, brand or ASIN' type='search'/>
-    <select aria-label='Maximum BSR' class='bsr-field' id='bsr-max'>
-      <option value='0'>Any BSR</option>
-      <option value='50000'>Under 50k</option>
-      <option value='100000'>Under 100k</option>
-      <option value='250000'>Under 250k</option>
-      <option value='500000'>Under 500k</option>
-      <option value='1000000'>Under 1M</option>
+    <input aria-label='Search title, brand or ASIN' class='bsr-field bsr-search' id='bsr-q' placeholder='Search shirts' type='search'/>
+    <select aria-label='Maximum rank' class='bsr-field' id='bsr-max'>
+      <option value='0'>Any rank</option>
+      <option value='50000'>Rank under 50k</option>
+      <option value='100000'>Rank under 100k</option>
+      <option value='250000'>Rank under 250k</option>
+      <option value='500000'>Rank under 500k</option>
+      <option value='1000000'>Rank under 1M</option>
     </select>
     <select aria-label='Uploaded within' class='bsr-field' id='bsr-age'>
       <option value='0'>Any upload date</option>
-      <option value='3'>Last 3 days</option>
-      <option value='7'>Last 7 days</option>
-      <option value='30'>Last 30 days</option>
-      <option value='90'>Last 90 days</option>
+      <option value='3'>Uploaded in 3 days</option>
+      <option value='7'>Uploaded in 7 days</option>
+      <option value='30'>Uploaded in 30 days</option>
+      <option value='90'>Uploaded in 90 days</option>
     </select>
     <select aria-label='Rank checked within' class='bsr-field' id='bsr-checked'>
-      <option value='0'>Rank checked any time</option>
-      <option value='1'>Rank checked in 24 hours</option>
-      <option value='3'>Rank checked in 3 days</option>
-      <option value='7'>Rank checked in 7 days</option>
+      <option value='0'>Checked any time</option>
+      <option value='1'>Checked in 24 hours</option>
+      <option value='3'>Checked in 3 days</option>
+      <option value='7'>Checked in 7 days</option>
     </select>
   </section>
 
@@ -331,7 +323,8 @@ body { margin: 0; background: #f6f7f9; color: #14171f; font-family: Inter, syste
   <div class='bsr-empty' hidden='hidden' id='bsr-empty'>&#8203;</div>
 
   <footer class='bsr-foot'>
-    Scraped every 4 hours by GitHub Actions &#183; BSR is a snapshot from the time shown on each card, lower is better
+    <p>Best Sellers Rank changes often, and lower is better. Each card shows when its rank was checked. Merch Trends is independent and not affiliated with Amazon.</p>
+    <label class='bsr-toggle'><input checked='checked' id='bsr-auto' type='checkbox'/> Load new data automatically</label>
   </footer>
   <div aria-live='polite' class='bsr-toast' id='bsr-toast' role='status'>&#8203;</div>
 </div>
@@ -362,6 +355,7 @@ window.BSR_CONFIG = {
     pollMinutes: 10,   // how often the page re-checks the JSON
     scrapeHours: 4,    // GitHub Action cadence, used for the "next scrape" hint
     newDays: 3,        // uploads younger than this get a NEW tag
+    strongBsr: 300000, // ranks up to this get the yellow tag
     staleDays: 3       // ranks checked longer ago than this are flagged as old
   }, window.BSR_CONFIG || {});
 
@@ -381,6 +375,14 @@ window.BSR_CONFIG = {
     var saved = JSON.parse(localStorage.getItem(PREF_KEY) || '{}');
     ['sort', 'maxBsr', 'maxAge', 'maxChecked', 'niche', 'auto'].forEach(function (k) { if (k in saved) state[k] = saved[k]; });
   } catch (e) { /* storage blocked */ }
+  // Saved shirts live in this browser only. A copy of the card is kept, so a shirt
+  // stays in the list after the tracker drops it.
+  var SAVED_KEY = 'merch-trends-saved';
+  var savedMap = {};
+  try { savedMap = JSON.parse(localStorage.getItem(SAVED_KEY) || '{}') || {}; } catch (e) { /* storage blocked */ }
+  function storeSaved() {
+    try { localStorage.setItem(SAVED_KEY, JSON.stringify(savedMap)); return true; } catch (e) { return false; }
+  }
   function savePrefs() {
     try {
       localStorage.setItem(PREF_KEY, JSON.stringify({ sort: state.sort, maxBsr: state.maxBsr, maxAge: state.maxAge, maxChecked: state.maxChecked, niche: state.niche, auto: state.auto }));
@@ -434,27 +436,15 @@ window.BSR_CONFIG = {
     if (h < 48) return 'Rank checked ' + h + (h === 1 ? ' hour ago' : ' hours ago');
     return 'Rank checked ' + Math.floor(d) + ' days ago';
   }
-  function clock(ms) {
-    var s = Math.max(0, Math.round(ms / 1000));
-    var m = Math.floor(s / 60);
-    return m + ':' + String(s % 60).padStart(2, '0');
-  }
-  function tier(bsr) {
-    if (bsr <= 50000) return 'hot';
-    if (bsr <= 200000) return 'strong';
-    if (bsr <= 500000) return 'ok';
-    if (bsr <= 1500000) return 'slow';
-    return 'cold';
-  }
   // Relative BSR change from the oldest to the newest history point; positive = improving.
   function trend(s) {
     var h = (s.bsr_history || []).filter(function (p) { return p && p.bsr > 0; });
     if (h.length < 2) return null;
     var first = h[0].bsr, last = h[h.length - 1].bsr;
-    return { from: first, to: last, pct: (first - last) / first, points: h };
+    return { from: first, to: last, pct: (first - last) / first, points: h, first: h[0].t, last: h[h.length - 1].t };
   }
   function sparkline(points) {
-    var w = 84, hgt = 24, pad = 2;
+    var w = 56, hgt = 22, pad = 2;
     var vals = points.map(function (p) { return Math.log10(p.bsr); });
     var min = Math.min.apply(null, vals), max = Math.max.apply(null, vals);
     var span = max - min || 1;
@@ -468,13 +458,6 @@ window.BSR_CONFIG = {
       '<path d="' + d + '" fill="none" stroke="' + (improving ? 'var(--bsr-good)' : 'var(--bsr-bad)') +
       '" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   }
-  function median(arr) {
-    if (!arr.length) return null;
-    var a = arr.slice().sort(function (x, y) { return x - y; });
-    var mid = a.length >> 1;
-    return a.length % 2 ? a[mid] : Math.round((a[mid - 1] + a[mid]) / 2);
-  }
-
   var toastTimer;
   function toast(msg) {
     var el = $('bsr-toast');
@@ -513,9 +496,23 @@ window.BSR_CONFIG = {
     state.designs = Object.keys(groups).map(function (k) {
       var g = groups[k].sort(function (a, b) { return a.bsr - b.bsr; });
       var niches = [].concat.apply([], g.map(function (s) { return s.niches || []; }));
-      return Object.assign({}, g[0], { niches: niches, versions: g.slice(1) });
+      return Object.assign({}, g[0], { key: k.slice(1), niches: niches, versions: g.slice(1) });
     });
     return state.designs;
+  }
+  function savedList() {
+    var live = {};
+    designs().forEach(function (s) { live[s.key] = s; });
+    var q = state.q.trim().toLowerCase();
+    return Object.keys(savedMap).map(function (k) {
+      return live[k] || Object.assign({}, savedMap[k], { key: k, niches: [], versions: [], gone: true });
+    }).filter(function (s) { return !q || [s.title, s.brand, s.asin].join(' ').toLowerCase().indexOf(q) !== -1; });
+  }
+  function rising(niche) {
+    return designs().map(function (s) { return { s: s, t: trend(s) }; }).filter(function (x) {
+      var c = rankAge(x.s);
+      return x.t && x.t.pct >= 0.05 && inNiche(x.s, niche) && x.s.bsr <= 1000000 && c !== null && c <= cfg.staleDays;
+    }).sort(function (a, b) { return b.t.pct - a.t.pct; }).slice(0, 4);
   }
   function inNiche(s, id) { return id === 'all' || s.niches.indexOf(id) !== -1; }
   function niches() { return (state.data && state.data.niches) || []; }
@@ -567,27 +564,34 @@ window.BSR_CONFIG = {
   // ---------- render ----------
   function renderStats() {
     var all = shirts();
-    var ranks = all.map(function (s) { return s.bsr; });
     var prices = all.map(function (s) { return s.price_value; }).filter(function (p) { return p > 0; });
-    var best = all.slice().sort(function (a, b) { return a.bsr - b.bsr; })[0];
-    var newest = all.map(function (s) { return s.date_first_available; }).filter(Boolean).sort().pop();
-    var fresh = all.filter(function (s) { var a = ageDays(s.date_first_available); return a !== null && a <= 7; }).length;
+    var best = all.reduce(function (m, s) { return !m || s.bsr < m.bsr ? s : m; }, null);
     var checkedToday = all.filter(function (s) { var c = rankAge(s); return c !== null && c <= 1; }).length;
-    var stale = all.filter(function (s) { var c = rankAge(s); return c === null || c > cfg.staleDays; }).length;
-    var tiles = [
-      ['Shirts with BSR', num(all.length), state.data && state.data.stats ? num(state.data.stats.watching || 0) + ' new uploads on watch' : ''],
-      ['Checked in 24 h', num(checkedToday), num(stale) + ' over ' + cfg.staleDays + ' days old'],
-      ['Best BSR', best ? '#' + num(best.bsr) : '-', best ? best.brand || best.asin : ''],
-      ['Median BSR', ranks.length ? '#' + compact(median(ranks)) : '-', ranks.filter(function (r) { return r <= 100000; }).length + ' under 100k'],
-      ['Avg price', prices.length ? '$' + (prices.reduce(function (a, b) { return a + b; }, 0) / prices.length).toFixed(2) : '-', prices.length ? '$' + Math.min.apply(null, prices).toFixed(2) + ' - $' + Math.max.apply(null, prices).toFixed(2) : ''],
-      ['Newest upload', newest ? fmtDay(newest) : '-', fresh + ' uploaded in last 7 days']
+    var stats = [
+      [num(designs().length), 'designs with a rank'],
+      [best ? '#' + num(best.bsr) : '-', 'best rank'],
+      [prices.length ? '$' + (prices.reduce(function (a, b) { return a + b; }, 0) / prices.length).toFixed(2) : '-', 'average price'],
+      [num(checkedToday), 'ranks checked in 24 hours']
     ];
-    $('bsr-stats').innerHTML = tiles.map(function (t) {
-      return '<div class="bsr-stat"><span class="bsr-stat-label">' + esc(t[0]) + '</span>' +
-        '<span class="bsr-stat-value">' + esc(t[1]) + '</span>' +
-        '<span class="bsr-stat-note">' + esc(t[2] || ' ') + '</span></div>';
+    $('bsr-stats').innerHTML = stats.map(function (s) {
+      return '<div class="bsr-stat"><span class="bsr-stat-value">' + esc(s[0]) + '</span><span class="bsr-stat-label">' + esc(s[1]) + '</span></div>';
     }).join('');
   }
+
+  function renderRising() {
+    var list = state.niche === 'saved' || state.q.trim() ? [] : rising(state.niche);
+    $('bsr-rising').hidden = list.length < 2;
+    $('bsr-rising-row').innerHTML = list.map(function (x) {
+      var s = x.s, days = Math.round((Date.parse(x.t.last) - Date.parse(x.t.first)) / DAY);
+      var url = safeUrl(s.url) || 'https://www.amazon.com/dp/' + encodeURIComponent(s.asin), img = safeUrl(s.image);
+      return '<a class="bsr-rise" href="' + esc(url) + '" target="_blank" rel="noopener nofollow" title="' + esc(s.title) + '">' +
+        (img ? '<img src="' + esc(img) + '" alt="" referrerpolicy="no-referrer">' : '') +
+        '<span><b>#' + num(s.bsr) + '</b><i>from #' + compact(x.t.from) + (days >= 1 ? ' in ' + days + (days === 1 ? ' day' : ' days') : '') + '</i>' +
+        '<em>' + esc(s.title) + '</em></span></a>';
+    }).join('');
+  }
+
+  var HEART = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20.5 4.2 12.7a4.9 4.9 0 0 1 6.9-6.9l.9.9.9-.9a4.9 4.9 0 0 1 6.9 6.9Z"/></svg>';
 
   function card(s) {
     var url = safeUrl(s.url) || 'https://www.amazon.com/dp/' + encodeURIComponent(s.asin);
@@ -596,14 +600,12 @@ window.BSR_CONFIG = {
     var old = checked === null || checked > cfg.staleDays;
     var checkedAt = Date.parse(s.bsr_checked_at || s.last_checked || '');
     var tr = trend(s);
-    var trendHtml = tr
-      ? sparkline(tr.points) + '<span class="' + (tr.pct >= 0 ? 'bsr-up' : 'bsr-down') + '">' +
-        (tr.pct >= 0 ? '▲ ' : '▼ ') + Math.abs(tr.pct * 100).toFixed(0) + '%</span>' +
-        '<span>from #' + compact(tr.from) + '</span>'
-      : '<span>Tracking since ' + (s.first_seen ? ago(Date.parse(s.first_seen)) : 'this run') + '</span>';
+    var trendHtml = !tr || tr.from === tr.to ? '' : '<div class="bsr-trend">' + sparkline(tr.points) +
+      '<span class="' + (tr.pct > 0 ? 'bsr-up">&#9650; up' : 'bsr-down">&#9660; down') + ' from #' + compact(tr.from) + '</span></div>';
     var sub = (s.sub_ranks || []).slice(0, 2).map(function (r) {
       return '#' + num(r.rank) + ' in ' + esc(r.category);
-    }).join(' &#183; ');
+    }).join('<br>');
+    var isSaved = !!savedMap[s.key];
     var img = safeUrl(s.image);
     var versions = s.versions.length
       ? '<div class="bsr-versions"><span>+' + s.versions.length + (s.versions.length === 1 ? ' version' : ' versions') + '</span>' +
@@ -618,52 +620,59 @@ window.BSR_CONFIG = {
       '<a class="bsr-thumb" href="' + esc(url) + '" target="_blank" rel="noopener nofollow">' +
         (img ? '<img src="' + esc(img) + '" alt="' + esc(s.title) + '" loading="lazy" referrerpolicy="no-referrer">' : '') +
       '</a>' +
-      '<span class="bsr-badge tier-' + tier(s.bsr) + '" title="Best Sellers Rank">#' + num(s.bsr) + '</span>' +
-      (age !== null && age <= cfg.newDays ? '<span class="bsr-new">NEW</span>' : '') +
+      '<span class="bsr-badge' + (s.bsr <= cfg.strongBsr ? ' is-strong' : '') + '" title="Best Sellers Rank in ' + esc(s.bsr_category || 'Amazon') + '">#' + num(s.bsr) + '</span>' +
+      '<button class="bsr-save" type="button" data-save="' + esc(s.key) + '" aria-pressed="' + isSaved + '" aria-label="Save ' + esc(s.title) + '">' + HEART + '</button>' +
       '<div class="bsr-body">' +
         '<div class="bsr-brandline">' + esc(s.brand || 'Unknown brand') + '</div>' +
         '<h3 class="bsr-name"><a href="' + esc(url) + '" target="_blank" rel="noopener nofollow" title="' + esc(s.title) + '">' + esc(s.title || s.asin) + '</a></h3>' +
-        '<div class="bsr-rankline"><b>#' + num(s.bsr) + '</b> in ' + esc(s.bsr_category || 'Amazon') + (sub ? '<br>' + sub : '') + '</div>' +
+        '<div class="bsr-meta"><span class="bsr-price">' + esc(s.price || 'No price') + '</span>' +
+          '<span title="Date first available on Amazon">' + (age !== null && age <= cfg.newDays ? '<span class="bsr-new">New</span> ' : '') + fmtDay(s.date_first_available) + '</span></div>' +
+        (sub ? '<div class="bsr-rankline">' + sub + '</div>' : '') +
+        trendHtml +
         '<div class="bsr-checked' + (old ? ' is-old' : '') + '"' + (isNaN(checkedAt) ? '' : ' title="' + esc(new Date(checkedAt).toUTCString()) + '"') + '>' +
-          rankAgeText(checked) + (old ? ' - may have changed' : '') + '</div>' +
-        '<div class="bsr-meta"><span class="bsr-price">' + esc(s.price || '-') + '</span>' +
-          '<span title="Date First Available">' + fmtDay(s.date_first_available) + (age !== null ? ' &#183; ' + age + 'd' : '') + '</span></div>' +
-        '<div class="bsr-trend">' + trendHtml + '</div>' + versions +
+          rankAgeText(checked) + (s.gone ? ', no longer tracked' : old ? ', may have changed' : '') + '</div>' +
+        versions +
         '<div class="bsr-actions">' +
           '<button class="bsr-btn" type="button" data-copy="' + esc(s.asin) + '">Copy ASIN</button>' +
-          '<a class="bsr-btn bsr-btn-primary" href="' + esc(url) + '" target="_blank" rel="noopener nofollow">Amazon &#8599;</a>' +
+          '<a class="bsr-btn bsr-btn-primary" href="' + esc(url) + '" target="_blank" rel="noopener nofollow">View listing</a>' +
         '</div>' +
       '</div></article>';
   }
 
   function render() {
-    var tabs = niches();
-    if (!tabs.some(function (n) { return n.id === state.niche; })) state.niche = 'all';
+    var tabs = niches(), onSaved = state.niche === 'saved';
+    if (!onSaved && !tabs.some(function (n) { return n.id === state.niche; })) state.niche = 'all';
+    var here = function (s) { return inNiche(s, state.niche); };
     var pool = matching(false);
-    var list = sorted(pool.filter(function (s) { return inNiche(s, state.niche); }));
-    var total = designs().filter(function (s) { return inNiche(s, state.niche); }).length;
-    var weak = state.maxBsr ? matching(true).filter(function (s) { return inNiche(s, state.niche); }).length - list.length : 0;
-    renderTabs(tabs, pool);
+    var list = sorted(onSaved ? savedList() : pool.filter(here));
+    var total = onSaved ? Object.keys(savedMap).length : designs().filter(here).length;
+    var weak = !onSaved && state.maxBsr ? matching(true).filter(here).length - list.length : 0;
     var grid = $('bsr-grid'), empty = $('bsr-empty');
+    ['bsr-max', 'bsr-age', 'bsr-checked'].forEach(function (id) { $(id).hidden = onSaved; });
     renderStats();
+    renderTabs(tabs, pool);
+    renderRising();
     grid.innerHTML = list.map(card).join('');
     empty.hidden = list.length > 0;
     if (!list.length) {
-      empty.textContent = total
-        ? 'No shirts match these filters.'
-        : 'No shirts with a BSR yet - the next scrape will fill this in.';
+      empty.textContent = onSaved && !total
+        ? 'Nothing saved yet. Tap the heart on a shirt to keep it here, in this browser.'
+        : total ? 'No shirts match these filters. Try a higher rank limit or another niche.'
+        : 'No ranked shirts here yet. New ones appear after their first sale.';
     }
-    $('bsr-count').innerHTML = !total ? '' : 'Showing ' + num(list.length) + ' of ' + num(total) + ' designs' +
-      (weak ? ' &#183; ' + num(weak) + ' ranked worse than ' + compact(state.maxBsr) + ' hidden <button class="bsr-link" data-show-weak="1" type="button">Show them</button>' : '');
+    $('bsr-count').innerHTML = !total ? '' : onSaved
+      ? num(total) + (total === 1 ? ' saved shirt' : ' saved shirts') + ', kept in this browser'
+      : 'Showing ' + num(list.length) + ' of ' + num(total) + ' designs' +
+        (weak ? '. ' + num(weak) + ' ranked worse than ' + compact(state.maxBsr) + ' are hidden. <button class="bsr-link" data-show-weak="1" type="button">Show them</button>' : '');
     syncSort();
   }
 
   function renderTabs(tabs, pool) {
     var el = $('bsr-niches');
     el.hidden = !tabs.length;
-    el.innerHTML = [{ id: 'all', label: 'All shirts' }].concat(tabs).map(function (n) {
-      var c = pool.filter(function (s) { return inNiche(s, n.id); }).length;
-      return '<button type="button" data-niche="' + esc(n.id) + '" aria-pressed="' + (n.id === state.niche) + '">' +
+    el.innerHTML = [{ id: 'all', label: 'All shirts' }].concat(tabs, [{ id: 'saved', label: 'Saved' }]).map(function (n) {
+      var c = n.id === 'saved' ? Object.keys(savedMap).length : pool.filter(function (s) { return inNiche(s, n.id); }).length;
+      return '<button type="button"' + (n.id === 'saved' ? ' class="bsr-tab-saved"' : '') + ' data-niche="' + esc(n.id) + '" aria-pressed="' + (n.id === state.niche) + '">' +
         esc(n.label) + ' <span>' + num(c) + '</span></button>';
     }).join('');
   }
@@ -675,14 +684,13 @@ window.BSR_CONFIG = {
   }
 
   function renderClock() {
-    var upd = $('bsr-updated'), cd = $('bsr-countdown');
+    var upd = $('bsr-updated');
     if (state.stamp) {
       var t = Date.parse(state.stamp);
       var next = t + cfg.scrapeHours * 3600000;
       upd.textContent = 'Updated ' + ago(t);
       upd.title = new Date(t).toUTCString() + ' | next scrape due ' + new Date(next).toUTCString();
     }
-    cd.textContent = state.auto && !state.loading && state.nextPoll ? 'next check ' + clock(state.nextPoll - Date.now()) : '';
   }
 
   // ---------- fetching ----------
@@ -759,6 +767,25 @@ window.BSR_CONFIG = {
     savePrefs();
     render();
   });
+  function toggleSave(btn) {
+    var key = btn.getAttribute('data-save'), was = savedMap[key];
+    if (was) delete savedMap[key];
+    else {
+      var s = designs().filter(function (d) { return d.key === key; })[0];
+      if (!s) return;
+      savedMap[key] = {};
+      ['asin', 'title', 'brand', 'image', 'url', 'price', 'price_value', 'bsr', 'bsr_category', 'sub_ranks', 'date_first_available', 'bsr_checked_at']
+        .forEach(function (f) { savedMap[key][f] = s[f]; });
+    }
+    if (!storeSaved()) {
+      if (was) savedMap[key] = was; else delete savedMap[key];
+      return toast('Your browser is blocking saved shirts');
+    }
+    toast(was ? 'Removed from Saved' : 'Saved');
+    if (state.niche === 'saved') return render();
+    btn.setAttribute('aria-pressed', String(!was));
+    $('bsr-niches').querySelector('[data-niche="saved"] span').textContent = num(Object.keys(savedMap).length);
+  }
   var qTimer;
   $('bsr-q').addEventListener('input', function (e) {
     clearTimeout(qTimer);
@@ -770,6 +797,8 @@ window.BSR_CONFIG = {
   $('bsr-auto').addEventListener('change', function (e) { state.auto = e.target.checked; savePrefs(); renderClock(); });
   $('bsr-refresh').addEventListener('click', function () { load(true); });
   $('bsr-grid').addEventListener('click', function (e) {
+    var heart = e.target.closest('[data-save]');
+    if (heart) return toggleSave(heart);
     var b = e.target.closest('[data-copy]');
     if (!b) return;
     var asin = b.getAttribute('data-copy');

@@ -8,6 +8,7 @@
     pollMinutes: 10,   // how often the page re-checks the JSON
     scrapeHours: 4,    // GitHub Action cadence, used for the "next scrape" hint
     newDays: 3,        // uploads younger than this get a NEW tag
+    strongBsr: 300000, // ranks up to this get the yellow tag
     staleDays: 3       // ranks checked longer ago than this are flagged as old
   }, window.BSR_CONFIG || {});
 
@@ -27,6 +28,14 @@
     var saved = JSON.parse(localStorage.getItem(PREF_KEY) || '{}');
     ['sort', 'maxBsr', 'maxAge', 'maxChecked', 'niche', 'auto'].forEach(function (k) { if (k in saved) state[k] = saved[k]; });
   } catch (e) { /* storage blocked */ }
+  // Saved shirts live in this browser only. A copy of the card is kept, so a shirt
+  // stays in the list after the tracker drops it.
+  var SAVED_KEY = 'merch-trends-saved';
+  var savedMap = {};
+  try { savedMap = JSON.parse(localStorage.getItem(SAVED_KEY) || '{}') || {}; } catch (e) { /* storage blocked */ }
+  function storeSaved() {
+    try { localStorage.setItem(SAVED_KEY, JSON.stringify(savedMap)); return true; } catch (e) { return false; }
+  }
   function savePrefs() {
     try {
       localStorage.setItem(PREF_KEY, JSON.stringify({ sort: state.sort, maxBsr: state.maxBsr, maxAge: state.maxAge, maxChecked: state.maxChecked, niche: state.niche, auto: state.auto }));
@@ -80,27 +89,15 @@
     if (h < 48) return 'Rank checked ' + h + (h === 1 ? ' hour ago' : ' hours ago');
     return 'Rank checked ' + Math.floor(d) + ' days ago';
   }
-  function clock(ms) {
-    var s = Math.max(0, Math.round(ms / 1000));
-    var m = Math.floor(s / 60);
-    return m + ':' + String(s % 60).padStart(2, '0');
-  }
-  function tier(bsr) {
-    if (bsr <= 50000) return 'hot';
-    if (bsr <= 200000) return 'strong';
-    if (bsr <= 500000) return 'ok';
-    if (bsr <= 1500000) return 'slow';
-    return 'cold';
-  }
   // Relative BSR change from the oldest to the newest history point; positive = improving.
   function trend(s) {
     var h = (s.bsr_history || []).filter(function (p) { return p && p.bsr > 0; });
     if (h.length < 2) return null;
     var first = h[0].bsr, last = h[h.length - 1].bsr;
-    return { from: first, to: last, pct: (first - last) / first, points: h };
+    return { from: first, to: last, pct: (first - last) / first, points: h, first: h[0].t, last: h[h.length - 1].t };
   }
   function sparkline(points) {
-    var w = 84, hgt = 24, pad = 2;
+    var w = 56, hgt = 22, pad = 2;
     var vals = points.map(function (p) { return Math.log10(p.bsr); });
     var min = Math.min.apply(null, vals), max = Math.max.apply(null, vals);
     var span = max - min || 1;
@@ -114,13 +111,6 @@
       '<path d="' + d + '" fill="none" stroke="' + (improving ? 'var(--bsr-good)' : 'var(--bsr-bad)') +
       '" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   }
-  function median(arr) {
-    if (!arr.length) return null;
-    var a = arr.slice().sort(function (x, y) { return x - y; });
-    var mid = a.length >> 1;
-    return a.length % 2 ? a[mid] : Math.round((a[mid - 1] + a[mid]) / 2);
-  }
-
   var toastTimer;
   function toast(msg) {
     var el = $('bsr-toast');
@@ -159,9 +149,23 @@
     state.designs = Object.keys(groups).map(function (k) {
       var g = groups[k].sort(function (a, b) { return a.bsr - b.bsr; });
       var niches = [].concat.apply([], g.map(function (s) { return s.niches || []; }));
-      return Object.assign({}, g[0], { niches: niches, versions: g.slice(1) });
+      return Object.assign({}, g[0], { key: k.slice(1), niches: niches, versions: g.slice(1) });
     });
     return state.designs;
+  }
+  function savedList() {
+    var live = {};
+    designs().forEach(function (s) { live[s.key] = s; });
+    var q = state.q.trim().toLowerCase();
+    return Object.keys(savedMap).map(function (k) {
+      return live[k] || Object.assign({}, savedMap[k], { key: k, niches: [], versions: [], gone: true });
+    }).filter(function (s) { return !q || [s.title, s.brand, s.asin].join(' ').toLowerCase().indexOf(q) !== -1; });
+  }
+  function rising(niche) {
+    return designs().map(function (s) { return { s: s, t: trend(s) }; }).filter(function (x) {
+      var c = rankAge(x.s);
+      return x.t && x.t.pct >= 0.05 && inNiche(x.s, niche) && x.s.bsr <= 1000000 && c !== null && c <= cfg.staleDays;
+    }).sort(function (a, b) { return b.t.pct - a.t.pct; }).slice(0, 4);
   }
   function inNiche(s, id) { return id === 'all' || s.niches.indexOf(id) !== -1; }
   function niches() { return (state.data && state.data.niches) || []; }
@@ -213,27 +217,34 @@
   // ---------- render ----------
   function renderStats() {
     var all = shirts();
-    var ranks = all.map(function (s) { return s.bsr; });
     var prices = all.map(function (s) { return s.price_value; }).filter(function (p) { return p > 0; });
-    var best = all.slice().sort(function (a, b) { return a.bsr - b.bsr; })[0];
-    var newest = all.map(function (s) { return s.date_first_available; }).filter(Boolean).sort().pop();
-    var fresh = all.filter(function (s) { var a = ageDays(s.date_first_available); return a !== null && a <= 7; }).length;
+    var best = all.reduce(function (m, s) { return !m || s.bsr < m.bsr ? s : m; }, null);
     var checkedToday = all.filter(function (s) { var c = rankAge(s); return c !== null && c <= 1; }).length;
-    var stale = all.filter(function (s) { var c = rankAge(s); return c === null || c > cfg.staleDays; }).length;
-    var tiles = [
-      ['Shirts with BSR', num(all.length), state.data && state.data.stats ? num(state.data.stats.watching || 0) + ' new uploads on watch' : ''],
-      ['Checked in 24 h', num(checkedToday), num(stale) + ' over ' + cfg.staleDays + ' days old'],
-      ['Best BSR', best ? '#' + num(best.bsr) : '-', best ? best.brand || best.asin : ''],
-      ['Median BSR', ranks.length ? '#' + compact(median(ranks)) : '-', ranks.filter(function (r) { return r <= 100000; }).length + ' under 100k'],
-      ['Avg price', prices.length ? '$' + (prices.reduce(function (a, b) { return a + b; }, 0) / prices.length).toFixed(2) : '-', prices.length ? '$' + Math.min.apply(null, prices).toFixed(2) + ' - $' + Math.max.apply(null, prices).toFixed(2) : ''],
-      ['Newest upload', newest ? fmtDay(newest) : '-', fresh + ' uploaded in last 7 days']
+    var stats = [
+      [num(designs().length), 'designs with a rank'],
+      [best ? '#' + num(best.bsr) : '-', 'best rank'],
+      [prices.length ? '$' + (prices.reduce(function (a, b) { return a + b; }, 0) / prices.length).toFixed(2) : '-', 'average price'],
+      [num(checkedToday), 'ranks checked in 24 hours']
     ];
-    $('bsr-stats').innerHTML = tiles.map(function (t) {
-      return '<div class="bsr-stat"><span class="bsr-stat-label">' + esc(t[0]) + '</span>' +
-        '<span class="bsr-stat-value">' + esc(t[1]) + '</span>' +
-        '<span class="bsr-stat-note">' + esc(t[2] || ' ') + '</span></div>';
+    $('bsr-stats').innerHTML = stats.map(function (s) {
+      return '<div class="bsr-stat"><span class="bsr-stat-value">' + esc(s[0]) + '</span><span class="bsr-stat-label">' + esc(s[1]) + '</span></div>';
     }).join('');
   }
+
+  function renderRising() {
+    var list = state.niche === 'saved' || state.q.trim() ? [] : rising(state.niche);
+    $('bsr-rising').hidden = list.length < 2;
+    $('bsr-rising-row').innerHTML = list.map(function (x) {
+      var s = x.s, days = Math.round((Date.parse(x.t.last) - Date.parse(x.t.first)) / DAY);
+      var url = safeUrl(s.url) || 'https://www.amazon.com/dp/' + encodeURIComponent(s.asin), img = safeUrl(s.image);
+      return '<a class="bsr-rise" href="' + esc(url) + '" target="_blank" rel="noopener nofollow" title="' + esc(s.title) + '">' +
+        (img ? '<img src="' + esc(img) + '" alt="" referrerpolicy="no-referrer">' : '') +
+        '<span><b>#' + num(s.bsr) + '</b><i>from #' + compact(x.t.from) + (days >= 1 ? ' in ' + days + (days === 1 ? ' day' : ' days') : '') + '</i>' +
+        '<em>' + esc(s.title) + '</em></span></a>';
+    }).join('');
+  }
+
+  var HEART = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20.5 4.2 12.7a4.9 4.9 0 0 1 6.9-6.9l.9.9.9-.9a4.9 4.9 0 0 1 6.9 6.9Z"/></svg>';
 
   function card(s) {
     var url = safeUrl(s.url) || 'https://www.amazon.com/dp/' + encodeURIComponent(s.asin);
@@ -242,14 +253,12 @@
     var old = checked === null || checked > cfg.staleDays;
     var checkedAt = Date.parse(s.bsr_checked_at || s.last_checked || '');
     var tr = trend(s);
-    var trendHtml = tr
-      ? sparkline(tr.points) + '<span class="' + (tr.pct >= 0 ? 'bsr-up' : 'bsr-down') + '">' +
-        (tr.pct >= 0 ? '▲ ' : '▼ ') + Math.abs(tr.pct * 100).toFixed(0) + '%</span>' +
-        '<span>from #' + compact(tr.from) + '</span>'
-      : '<span>Tracking since ' + (s.first_seen ? ago(Date.parse(s.first_seen)) : 'this run') + '</span>';
+    var trendHtml = !tr || tr.from === tr.to ? '' : '<div class="bsr-trend">' + sparkline(tr.points) +
+      '<span class="' + (tr.pct > 0 ? 'bsr-up">&#9650; up' : 'bsr-down">&#9660; down') + ' from #' + compact(tr.from) + '</span></div>';
     var sub = (s.sub_ranks || []).slice(0, 2).map(function (r) {
       return '#' + num(r.rank) + ' in ' + esc(r.category);
-    }).join(' &#183; ');
+    }).join('<br>');
+    var isSaved = !!savedMap[s.key];
     var img = safeUrl(s.image);
     var versions = s.versions.length
       ? '<div class="bsr-versions"><span>+' + s.versions.length + (s.versions.length === 1 ? ' version' : ' versions') + '</span>' +
@@ -264,52 +273,59 @@
       '<a class="bsr-thumb" href="' + esc(url) + '" target="_blank" rel="noopener nofollow">' +
         (img ? '<img src="' + esc(img) + '" alt="' + esc(s.title) + '" loading="lazy" referrerpolicy="no-referrer">' : '') +
       '</a>' +
-      '<span class="bsr-badge tier-' + tier(s.bsr) + '" title="Best Sellers Rank">#' + num(s.bsr) + '</span>' +
-      (age !== null && age <= cfg.newDays ? '<span class="bsr-new">NEW</span>' : '') +
+      '<span class="bsr-badge' + (s.bsr <= cfg.strongBsr ? ' is-strong' : '') + '" title="Best Sellers Rank in ' + esc(s.bsr_category || 'Amazon') + '">#' + num(s.bsr) + '</span>' +
+      '<button class="bsr-save" type="button" data-save="' + esc(s.key) + '" aria-pressed="' + isSaved + '" aria-label="Save ' + esc(s.title) + '">' + HEART + '</button>' +
       '<div class="bsr-body">' +
         '<div class="bsr-brandline">' + esc(s.brand || 'Unknown brand') + '</div>' +
         '<h3 class="bsr-name"><a href="' + esc(url) + '" target="_blank" rel="noopener nofollow" title="' + esc(s.title) + '">' + esc(s.title || s.asin) + '</a></h3>' +
-        '<div class="bsr-rankline"><b>#' + num(s.bsr) + '</b> in ' + esc(s.bsr_category || 'Amazon') + (sub ? '<br>' + sub : '') + '</div>' +
+        '<div class="bsr-meta"><span class="bsr-price">' + esc(s.price || 'No price') + '</span>' +
+          '<span title="Date first available on Amazon">' + (age !== null && age <= cfg.newDays ? '<span class="bsr-new">New</span> ' : '') + fmtDay(s.date_first_available) + '</span></div>' +
+        (sub ? '<div class="bsr-rankline">' + sub + '</div>' : '') +
+        trendHtml +
         '<div class="bsr-checked' + (old ? ' is-old' : '') + '"' + (isNaN(checkedAt) ? '' : ' title="' + esc(new Date(checkedAt).toUTCString()) + '"') + '>' +
-          rankAgeText(checked) + (old ? ' - may have changed' : '') + '</div>' +
-        '<div class="bsr-meta"><span class="bsr-price">' + esc(s.price || '-') + '</span>' +
-          '<span title="Date First Available">' + fmtDay(s.date_first_available) + (age !== null ? ' &#183; ' + age + 'd' : '') + '</span></div>' +
-        '<div class="bsr-trend">' + trendHtml + '</div>' + versions +
+          rankAgeText(checked) + (s.gone ? ', no longer tracked' : old ? ', may have changed' : '') + '</div>' +
+        versions +
         '<div class="bsr-actions">' +
           '<button class="bsr-btn" type="button" data-copy="' + esc(s.asin) + '">Copy ASIN</button>' +
-          '<a class="bsr-btn bsr-btn-primary" href="' + esc(url) + '" target="_blank" rel="noopener nofollow">Amazon &#8599;</a>' +
+          '<a class="bsr-btn bsr-btn-primary" href="' + esc(url) + '" target="_blank" rel="noopener nofollow">View listing</a>' +
         '</div>' +
       '</div></article>';
   }
 
   function render() {
-    var tabs = niches();
-    if (!tabs.some(function (n) { return n.id === state.niche; })) state.niche = 'all';
+    var tabs = niches(), onSaved = state.niche === 'saved';
+    if (!onSaved && !tabs.some(function (n) { return n.id === state.niche; })) state.niche = 'all';
+    var here = function (s) { return inNiche(s, state.niche); };
     var pool = matching(false);
-    var list = sorted(pool.filter(function (s) { return inNiche(s, state.niche); }));
-    var total = designs().filter(function (s) { return inNiche(s, state.niche); }).length;
-    var weak = state.maxBsr ? matching(true).filter(function (s) { return inNiche(s, state.niche); }).length - list.length : 0;
-    renderTabs(tabs, pool);
+    var list = sorted(onSaved ? savedList() : pool.filter(here));
+    var total = onSaved ? Object.keys(savedMap).length : designs().filter(here).length;
+    var weak = !onSaved && state.maxBsr ? matching(true).filter(here).length - list.length : 0;
     var grid = $('bsr-grid'), empty = $('bsr-empty');
+    ['bsr-max', 'bsr-age', 'bsr-checked'].forEach(function (id) { $(id).hidden = onSaved; });
     renderStats();
+    renderTabs(tabs, pool);
+    renderRising();
     grid.innerHTML = list.map(card).join('');
     empty.hidden = list.length > 0;
     if (!list.length) {
-      empty.textContent = total
-        ? 'No shirts match these filters.'
-        : 'No shirts with a BSR yet - the next scrape will fill this in.';
+      empty.textContent = onSaved && !total
+        ? 'Nothing saved yet. Tap the heart on a shirt to keep it here, in this browser.'
+        : total ? 'No shirts match these filters. Try a higher rank limit or another niche.'
+        : 'No ranked shirts here yet. New ones appear after their first sale.';
     }
-    $('bsr-count').innerHTML = !total ? '' : 'Showing ' + num(list.length) + ' of ' + num(total) + ' designs' +
-      (weak ? ' &#183; ' + num(weak) + ' ranked worse than ' + compact(state.maxBsr) + ' hidden <button class="bsr-link" data-show-weak="1" type="button">Show them</button>' : '');
+    $('bsr-count').innerHTML = !total ? '' : onSaved
+      ? num(total) + (total === 1 ? ' saved shirt' : ' saved shirts') + ', kept in this browser'
+      : 'Showing ' + num(list.length) + ' of ' + num(total) + ' designs' +
+        (weak ? '. ' + num(weak) + ' ranked worse than ' + compact(state.maxBsr) + ' are hidden. <button class="bsr-link" data-show-weak="1" type="button">Show them</button>' : '');
     syncSort();
   }
 
   function renderTabs(tabs, pool) {
     var el = $('bsr-niches');
     el.hidden = !tabs.length;
-    el.innerHTML = [{ id: 'all', label: 'All shirts' }].concat(tabs).map(function (n) {
-      var c = pool.filter(function (s) { return inNiche(s, n.id); }).length;
-      return '<button type="button" data-niche="' + esc(n.id) + '" aria-pressed="' + (n.id === state.niche) + '">' +
+    el.innerHTML = [{ id: 'all', label: 'All shirts' }].concat(tabs, [{ id: 'saved', label: 'Saved' }]).map(function (n) {
+      var c = n.id === 'saved' ? Object.keys(savedMap).length : pool.filter(function (s) { return inNiche(s, n.id); }).length;
+      return '<button type="button"' + (n.id === 'saved' ? ' class="bsr-tab-saved"' : '') + ' data-niche="' + esc(n.id) + '" aria-pressed="' + (n.id === state.niche) + '">' +
         esc(n.label) + ' <span>' + num(c) + '</span></button>';
     }).join('');
   }
@@ -321,14 +337,13 @@
   }
 
   function renderClock() {
-    var upd = $('bsr-updated'), cd = $('bsr-countdown');
+    var upd = $('bsr-updated');
     if (state.stamp) {
       var t = Date.parse(state.stamp);
       var next = t + cfg.scrapeHours * 3600000;
       upd.textContent = 'Updated ' + ago(t);
       upd.title = new Date(t).toUTCString() + ' | next scrape due ' + new Date(next).toUTCString();
     }
-    cd.textContent = state.auto && !state.loading && state.nextPoll ? 'next check ' + clock(state.nextPoll - Date.now()) : '';
   }
 
   // ---------- fetching ----------
@@ -405,6 +420,25 @@
     savePrefs();
     render();
   });
+  function toggleSave(btn) {
+    var key = btn.getAttribute('data-save'), was = savedMap[key];
+    if (was) delete savedMap[key];
+    else {
+      var s = designs().filter(function (d) { return d.key === key; })[0];
+      if (!s) return;
+      savedMap[key] = {};
+      ['asin', 'title', 'brand', 'image', 'url', 'price', 'price_value', 'bsr', 'bsr_category', 'sub_ranks', 'date_first_available', 'bsr_checked_at']
+        .forEach(function (f) { savedMap[key][f] = s[f]; });
+    }
+    if (!storeSaved()) {
+      if (was) savedMap[key] = was; else delete savedMap[key];
+      return toast('Your browser is blocking saved shirts');
+    }
+    toast(was ? 'Removed from Saved' : 'Saved');
+    if (state.niche === 'saved') return render();
+    btn.setAttribute('aria-pressed', String(!was));
+    $('bsr-niches').querySelector('[data-niche="saved"] span').textContent = num(Object.keys(savedMap).length);
+  }
   var qTimer;
   $('bsr-q').addEventListener('input', function (e) {
     clearTimeout(qTimer);
@@ -416,6 +450,8 @@
   $('bsr-auto').addEventListener('change', function (e) { state.auto = e.target.checked; savePrefs(); renderClock(); });
   $('bsr-refresh').addEventListener('click', function () { load(true); });
   $('bsr-grid').addEventListener('click', function (e) {
+    var heart = e.target.closest('[data-save]');
+    if (heart) return toggleSave(heart);
     var b = e.target.closest('[data-copy]');
     if (!b) return;
     var asin = b.getAttribute('data-copy');
